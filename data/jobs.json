@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-28T14:16:09.217Z",
+  "updatedAt": "2026-11-29T14:19:16.830Z",
   "jobs": [
     {
       "key": "comeet:zipher/4B.00C:C9.572",
       "title": "Product Designer",
       "location": "Tel Aviv Offices, Tel Aviv-Yafo, IL",
       "url": "https://www.comeet.com/jobs/zipher/4B.00C/product-designer/C9.572",
-      "postedAt": "2026-11-27T18:51:57.000Z",
+      "postedAt": "2026-11-29T14:10:37.000Z",
       "remote": false,
       "description": "Description\nZipher is building the Autonomous Execution Layer for cloud data and AI, a new category we are defining: $50M raised and live in Fortune 500 environments . Our agents run production data and AI workloads on Databricks, Spark, Kubernetes, and AWS, and every customer measures us on the same thing: cost, performance, and reliability . \n We are looking for a Product Designer to own the design of Zipher’s product end to end. You will turn a complex, data-dense platform, where agents make decisions on live production workloads, into an experience that data and engineering leaders understand, trust, and act on . \n What You’ll Do \n • Own product design end to end : from discovery and flows to pixel-perfect UI, shipped to production \n• Make autonomous decisions readable : dashboards, explainability, and controls for data-dense, real-time interfaces \n• Prototype fast and validate with users : research, usability testing, and product analytics drive the decisions \n• Partner with product, R&D, and Solution Engineering: design with the engineers who build it and the customers who use it \n• Build and own Zipher’s design system , and the visual language across the product and the brand \n What You’ll Bring \n • 5+ years of product design for complex B2B SaaS products at leading startups – Must \n• Service in an elite IDF technology or intelligence unit (e.g., 8200, Mamram, Ofek, Matzpen, etc.. ) – Strong advantage \n• A portfolio of data-dense, technical products you designed and shipped \n• Expert Figma and prototyping skills \n• Hands-on user research and usability testing , and decisions made from data \n• Close work with R&D and frontend engineers , and a real understanding of how what you design gets built \n• A high-agency, maker mindset : craft, speed, and full ownership of what you ship \n Nice to Have \n • Design for developer, data, infrastructure, or security products \n• Building a design system from the ground up \n• Brand and marketing design : website, presentations, and data visualization \n• Fluency with AI design and prototyping tools \n What We Offer \n • A product that is already winning : in production inside Fortune 500 environments \n• A product to define : you set the design language of a new category \n• A seat next to the founders : design decisions are made with you, not handed to you \n• People worth learning from : a deliberately talent-dense team \n• Top-of-market compensation and a meaningful equity package \n Ready to design how an autonomous data platform looks and feels? Hit Apply.\nRequirements\n",
       "company": "Zipher",
@@ -14,7 +14,55 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-24T15:56:06.956Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:team8/61.003:49.37A",
+      "title": "Charm Security-Product Designer",
+      "location": "Tel Aviv, Israel, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/team8/61.003/charm-security-product-designer/49.37A",
+      "postedAt": "2026-11-29T12:46:35.000Z",
+      "remote": false,
+      "description": "Description\nAbout Charm \n Charm Security is building the agentic AI workforce for fraud, scams and cybercrime. Our AI agents work alongside fraud and frontline teams at Tier 1 banks in North America, helping them investigate cases, intervene in high-risk interactions, resolve incidents and prevent harm. \n Powered by our proprietary HVE™ (Human Vulnerabilities & Exploits) framework, our technology combines fraud expertise with behavioral science to understand manipulation, intent and human behavior. We help financial institutions move from detection to action - across fraud operations, contact centers, branches and digital channels. \n The Role \n As a Product Designer at Charm, you'll shape the user experience of our AI agents and copilots that help protect people from financial and emotional harm. You'll design interfaces that support users in high-stress situations, bringing trust, clarity, and calm to complex moments. \n Your designs will directly impact: \n • Prevention Agent: Real-time customer protection interfaces that intervene during active scam attempts \n• Copilot: Tools for fraud analysts and call center agents analyzing conversations in real-time \n• Customer-Facing Agent: Self-serve interfaces where vulnerable users seek help and emotional support \n What You'll Do \n • Own design work end to end. Understand the problem, explore approaches, prototype, and deliver polished designs that hold up in production. \n• Make complex workflows feel clear. Help users navigate information, connect evidence, prioritize tasks, and decide what to do next. \n• Shape how people work with AI. Design experiences that make AI insights, recommendations, and actions understandable, with meaningful user control. \n• Design for real working conditions. Account for time pressure, incomplete information, and the sensitive conversations our users handle. \n• Build a cohesive product. Contribute to our design system and create consistent patterns across products and workflows. \n• Learn and iterate. Use customer conversations, feedback, and product usage to challenge assumptions and improve the experience. \n• Stay involved through delivery. Work closely with engineers to resolve interaction details and maintain design quality through launch.\nRequirements\n• 3+ years of product design experience, including work on complex B2B products. \n• A portfolio that shows how you think, the decisions you made, and the quality of the experiences you shipped. \n• Strong interaction and visual design skills, with attention to hierarchy, typography, layout, and detail. \n• The ability to turn ambiguous requirements into clear user flows and thoughtful interface solutions. \n• Strong Figma skills, including components, auto layout, prototyping, and design systems. \n• Experience collaborating closely with product managers and engineers. \n• The ability to explain your decisions, give and receive feedback, and adapt as you learn. \n• A flexible mindset, curiosity to learn, and openness to adopting new tools and using AI to improve design workflows. \n• Strong English communication skills. \n Nice to Have \n • A degree in Visual Communication. \n• Experience designing AI-powered products or tools that help users make complex decisions. \n• Experience making complex data easy to understand and act on. \n• Familiarity with fintech, cybersecurity, or fraud prevention.",
+      "company": "Team8",
+      "source": "comeet:team8/61.003",
+      "level": "Mid",
+      "minYears": 3,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:papayagaming/46.00B:DD.570",
+      "title": "Senior UI/UX Expert",
+      "location": "Tel-Aviv, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
+      "postedAt": "2026-11-29T10:24:42.000Z",
+      "remote": true,
+      "description": "Description\nAbout the Company \n Papaya is a leading skill-based mobile gaming company, bringing together fun, competition, and real rewards for millions of players worldwide. \n Driven by our vision to create one of the world’s most exciting player communities, we develop games powered by a large-scale B2C platform that supports tens of millions of daily tournaments and connects players around the world through social competitions. \n Located in the heart of Tel Aviv, we offer a fast-moving environment, culture of innovation, professional growth, and the opportunity to make a true impact. \n We are looking for a highly skilled, creative, and independent Senior UI/UX Expert to join our Design team. \n This role is for a hands-on designer with a strong gaming background, exceptional visual skills, and the ability to take full ownership of features from initial concept through final implementation.\nResponsibilities\n• Own end-to-end UI/UX design for game features, from ideation, user flows, and wireframes to polished visual designs and implementation. \n• Create engaging, intuitive, and visually compelling experiences for mobile games. \n• Work autonomously and collaborate directly with Product Managers, Game Designers, and Developers to define and deliver features. \n• Translate product requirements into effective UX solutions while maintaining a high level of visual quality. \n• Integrate AI-powered tools into daily workflows to accelerate ideation, asset creation, visual exploration, and production. \n• Create and refine high-quality UI assets, layouts, and visual elements using Figma, Photoshop, and AI tools. \n• Build scalable UI components and maintain consistency across features and game systems. \n• Collaborate with Art, Animation, and Development teams to ensure smooth implementation and production readiness. \n• Continuously identify opportunities to improve design quality, efficiency, and existing workflows. \n• Review implemented features and ensure the final experience meets design and usability standards.\nRequirements\n• Requirements \n• 5+ years of professional UI/UX design experience, with significant experience in mobile gaming. \n• Strong portfolio demonstrating exceptional UI design, UX thinking, and complete game features. \n• Expert-level proficiency in Figma and Adobe Photoshop. \n• Hands-on experience using generative AI tools as part of the creative and production workflow. \n• Proven ability to independently own and deliver complex features end-to-end. \n• Strong understanding of mobile gaming UX, player engagement, progression systems, and game interfaces. \n• Excellent visual design skills, including composition, typography, color, and attention to detail. \n• Experience collaborating directly with Product and Development teams. \n• Strong problem-solving skills, ownership mentality, and the ability to work independently in a fast-paced environment. \n Nice to Have \n • Experience with Unity UI workflows and implementation constraints. \n• Familiarity with motion design, animation, and interactive prototyping. \n• Experience in casual, social casino, or real-money gaming. \n• Experience building AI-assisted design workflows.",
+      "company": "Papaya Gaming",
+      "source": "comeet:papayagaming/46.00B",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-29T14:19:16.830Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:medison/67.00A:4B.27C",
+      "title": "Senior Product Designer, Business Technology",
+      "location": "Israel, Petah Tikva, IL",
+      "url": "https://www.comeet.com/jobs/medison/67.00A/senior-product-designer-business-technology/4B.27C",
+      "postedAt": "2026-11-29T10:13:36.000Z",
+      "remote": false,
+      "description": "Description\nWe are looking for a Senior Product Designer to join the product team as its sole designer. Development is already underway, with significant parts of the product still to be discovered and shaped. \n You will own the end-to-end UX and UI of the product, working closely with Product, Engineering, business stakeholders, and users to bring clarity to ambiguous problems, uncover requirements, and turn emerging understanding into exceptional product experiences. We need a hands-on product thinker who combines strong UX judgment with excellent visual craft—creating a product that delivers real value, feels effortless to use, and brings thoughtful moments of delight through carefully considered details. \n If you thrive in early-stage environments and want to build something meaningful on a global scale, this role is for you. \n About Medison \n Medison is on a mission to ensure that every patient, regardless of where they live, has the opportunity to benefit from breakthrough therapies. \n We are addressing one of the pharma industry’s most urgent challenges: enabling access to life-changing treatments for patients with severe and rare diseases in international markets where traditional commercialization models fall short. \n As the creator and leader of the global partnership category, we have built a first-of-its-kind unified commercialization platform that enables biotechs to effectively plan, optimize, and launch their therapies on a global scale. \n With a strong leadership team and a proven track record, we are the partner of choice for innovative biotech companies aiming to expand beyond the US, Western Europe and Japan into regions where most of the world’s population resides. Our affiliate-like model seamlessly integrates commercial, medical and operational capabilities across diverse geographies, accelerating access and delivering life-changing treatments to more patients, faster. \n The Impact You’ll Create \n You’ll help build a product that supports our mission to bring life-changing treatments to patients faster and reach the people who need them most. You’ll also be working in a growing, profitable company operating in a stable, resilient industry. This work is fast, creative, challenging, and deeply rewarding.\nResponsibilities\nHere at Medison, you will: \n • Build an innovative platform - a product in a space where no blueprint exists, creating new solutions that make a real difference in people’s lives. \n• Grow as a design leader in a fast-moving environment that trusts you to lead, make decisions, and drive outcomes. \n• Join a team that works as one, with heart, humility, and a fierce sense of purpose. \n What You Will Lead \n • Own the end-to-end UX and UI design of this innovative platform product. \n• Partner with Product Management to define problems, uncover requirements, explore solutions, and shape the product as understanding evolves. \n• Translate user and business needs into user flows, wireframes, prototypes, and production-ready designs. \n• Conduct user interviews and usability testing to clarify needs, test assumptions, and validate decisions. \n• Use prototypes and rapid iteration to explore alternatives and make progress before the full picture is defined. \n• Design clear, intuitive experiences for complex workflows, dashboards, forms, structured information, and administrative tools. \n• Set a high bar for usability, visual quality, and attention to detail—from core workflows to micro-interactions, empty states, loading experiences, and error handling. \n• Create and maintain the design system, components, and interaction patterns. \n• Collaborate closely with engineers throughout development and review the implemented experience. \n• Use research, analytics, and user feedback to improve the product. \n• Present design decisions and build alignment across product, technical, and business stakeholders. \n• Establish effective design practices and standards within the innovative platform team.\nRequirements\nWhat You Bring \n • At least 7 years of hands-on experience designing digital products, preferably complex B2B, SaaS, enterprise, or data-rich products. \n• A strong portfolio demonstrating product thinking, UX problem-solving, and high-quality UI design. \n• Strong skills in information architecture, interaction design, user flows, prototyping, and usability. \n• Excellent visual-design skills and meticulous attention to detail, with evidence of intuitive experiences, polished interfaces, and thoughtful interaction design. \n• Experience taking products or major features from discovery through launch and iteration. \n• Experience shaping products in ambiguous environments, helping uncover requirements and turn incomplete information into clear, testable design directions. \n• Ability to simplify complex workflows while respecting business and technical requirements. \n• Experience creating and maintaining design systems and reusable component libraries. \n• Advanced proficiency with Figma. \n• Practical experience using current AI tools to explore ideas, accelerate prototyping, and improve iteration, paired with strong judgment about the quality of their output. \n• Experience working closely with product managers and engineers in an agile environment. \n• Experience conducting and applying user research and usability testing. \n• Ability to work independently, establish design processes, and operate effectively as the sole designer. \n• Strong communication and stakeholder-management skills. \n• Professional working proficiency in English. \n Preferred Experience \n • Experience designing multi-country or multilingual products. \n• Experience with dashboards, administration interfaces, content-management tools, or workflow-based systems. \n• Familiarity with role-based permissions and experiences that vary by user type or market. \n• Understanding of accessibility and inclusive-design practices. \n• Experience with healthcare, pharmaceuticals, or regulated industries is an advantage but",
+      "company": "Medison Pharma",
+      "source": "comeet:medison/67.00A",
+      "level": "Senior+",
+      "minYears": 7,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -30,7 +78,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-26T15:23:40.694Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -46,23 +94,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:medison/67.00A:4B.27C",
-      "title": "Senior Product Designer, Business Technology",
-      "location": "Israel, Petah Tikva, IL",
-      "url": "https://www.comeet.com/jobs/medison/67.00A/senior-product-designer-business-technology/4B.27C",
-      "postedAt": "2026-11-26T12:30:02.000Z",
-      "remote": false,
-      "description": "Description\nWe are looking for a Senior Product Designer to join the product team as its sole designer. Development is already underway, with significant parts of the product still to be discovered and shaped. \n You will own the end-to-end UX and UI of the product, working closely with Product, Engineering, business stakeholders, and users to bring clarity to ambiguous problems, uncover requirements, and turn emerging understanding into exceptional product experiences. We need a hands-on product thinker who combines strong UX judgment with excellent visual craft—creating a product that delivers real value, feels effortless to use, and brings thoughtful moments of delight through carefully considered details. \n If you thrive in early-stage environments and want to build something meaningful on a global scale, this role is for you. \n About Medison \n Medison is on a mission to ensure that every patient, regardless of where they live, has the opportunity to benefit from breakthrough therapies. \n We are addressing one of the pharma industry’s most urgent challenges: enabling access to life-changing treatments for patients with severe and rare diseases in international markets where traditional commercialization models fall short. \n As the creator and leader of the global partnership category, we have built a first-of-its-kind unified commercialization platform that enables biotechs to effectively plan, optimize, and launch their therapies on a global scale. \n With a strong leadership team and a proven track record, we are the partner of choice for innovative biotech companies aiming to expand beyond the US, Western Europe and Japan into regions where most of the world’s population resides. Our affiliate-like model seamlessly integrates commercial, medical and operational capabilities across diverse geographies, accelerating access and delivering life-changing treatments to more patients, faster. \n The Impact You’ll Create \n You’ll help build a product that supports our mission to bring life-changing treatments to patients faster and reach the people who need them most. You’ll also be working in a growing, profitable company operating in a stable, resilient industry. This work is fast, creative, challenging, and deeply rewarding.\nResponsibilities\nHere at Medison, you will: \n • Build an innovative platform - a product in a space where no blueprint exists, creating new solutions that make a real difference in people’s lives. \n• Grow as a design leader in a fast-moving environment that trusts you to lead, make decisions, and drive outcomes. \n• Join a team that works as one, with heart, humility, and a fierce sense of purpose. \n What You Will Lead \n • Own the end-to-end UX and UI design of this innovative platform product. \n• Partner with Product Management to define problems, uncover requirements, explore solutions, and shape the product as understanding evolves. \n• Translate user and business needs into user flows, wireframes, prototypes, and production-ready designs. \n• Conduct user interviews and usability testing to clarify needs, test assumptions, and validate decisions. \n• Use prototypes and rapid iteration to explore alternatives and make progress before the full picture is defined. \n• Design clear, intuitive experiences for complex workflows, dashboards, forms, structured information, and administrative tools. \n• Set a high bar for usability, visual quality, and attention to detail—from core workflows to micro-interactions, empty states, loading experiences, and error handling. \n• Create and maintain the design system, components, and interaction patterns. \n• Collaborate closely with engineers throughout development and review the implemented experience. \n• Use research, analytics, and user feedback to improve the product. \n• Present design decisions and build alignment across product, technical, and business stakeholders. \n• Establish effective design practices and standards within the innovative platform team.\nRequirements\nWhat You Bring \n • At least 7 years of hands-on experience designing digital products, preferably complex B2B, SaaS, enterprise, or data-rich products. \n• A strong portfolio demonstrating product thinking, UX problem-solving, and high-quality UI design. \n• Strong skills in information architecture, interaction design, user flows, prototyping, and usability. \n• Excellent visual-design skills and meticulous attention to detail, with evidence of intuitive experiences, polished interfaces, and thoughtful interaction design. \n• Experience taking products or major features from discovery through launch and iteration. \n• Experience shaping products in ambiguous environments, helping uncover requirements and turn incomplete information into clear, testable design directions. \n• Ability to simplify complex workflows while respecting business and technical requirements. \n• Experience creating and maintaining design systems and reusable component libraries. \n• Advanced proficiency with Figma. \n• Practical experience using current AI tools to explore ideas, accelerate prototyping, and improve iteration, paired with strong judgment about the quality of their output. \n• Experience working closely with product managers and engineers in an agile environment. \n• Experience conducting and applying user research and usability testing. \n• Ability to work independently, establish design processes, and operate effectively as the sole designer. \n• Strong communication and stakeholder-management skills. \n• Professional working proficiency in English. \n Preferred Experience \n • Experience designing multi-country or multilingual products. \n• Experience with dashboards, administration interfaces, content-management tools, or workflow-based systems. \n• Familiarity with role-based permissions and experiences that vary by user type or market. \n• Understanding of accessibility and inclusive-design practices. \n• Experience with healthcare, pharmaceuticals, or regulated industries is an advantage but",
-      "company": "Medison Pharma",
-      "source": "comeet:medison/67.00A",
-      "level": "Senior+",
-      "minYears": 7,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -78,7 +110,7 @@
       "level": "Senior+",
       "minYears": 8,
       "firstSeen": "2026-11-08T11:58:09.551Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -94,7 +126,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -114,22 +146,6 @@
       "status": "open"
     },
     {
-      "key": "comeet:team8/61.003:49.37A",
-      "title": "Charm Security-Product Designer",
-      "location": "Tel Aviv, Israel, Tel Aviv-Yafo, IL",
-      "url": "https://www.comeet.com/jobs/team8/61.003/charm-security-product-designer/49.37A",
-      "postedAt": "2026-11-25T14:29:39.000Z",
-      "remote": false,
-      "description": "Description\nAbout Charm \n Charm Security is building the agentic AI workforce for fraud, scams and cybercrime. Our AI agents work alongside fraud and frontline teams at Tier 1 banks in North America, helping them investigate cases, intervene in high-risk interactions, resolve incidents and prevent harm. \n Powered by our proprietary HVE™ (Human Vulnerabilities & Exploits) framework, our technology combines fraud expertise with behavioral science to understand manipulation, intent and human behavior. We help financial institutions move from detection to action - across fraud operations, contact centers, branches and digital channels. \n The Role \n As a Product Designer at Charm, you'll shape the user experience of our AI agents and copilots that help protect people from financial and emotional harm. You'll design interfaces that support users in high-stress situations, bringing trust, clarity, and calm to complex moments. \n Your designs will directly impact: \n • Prevention Agent: Real-time customer protection interfaces that intervene during active scam attempts \n• Copilot: Tools for fraud analysts and call center agents analyzing conversations in real-time \n• Customer-Facing Agent: Self-serve interfaces where vulnerable users seek help and emotional support \n What You'll Do \n • Own design work end to end. Understand the problem, explore approaches, prototype, and deliver polished designs that hold up in production. \n• Make complex workflows feel clear. Help users navigate information, connect evidence, prioritize tasks, and decide what to do next. \n• Shape how people work with AI. Design experiences that make AI insights, recommendations, and actions understandable, with meaningful user control. \n• Design for real working conditions. Account for time pressure, incomplete information, and the sensitive conversations our users handle. \n• Build a cohesive product. Contribute to our design system and create consistent patterns across products and workflows. \n• Learn and iterate. Use customer conversations, feedback, and product usage to challenge assumptions and improve the experience. \n• Stay involved through delivery. Work closely with engineers to resolve interaction details and maintain design quality through launch.\nRequirements\n• 3+ years of product design experience, including work on complex B2B products. \n• A portfolio that shows how you think, the decisions you made, and the quality of the experiences you shipped. \n• Strong interaction and visual design skills, with attention to hierarchy, typography, layout, and detail. \n• The ability to turn ambiguous requirements into clear user flows and thoughtful interface solutions. \n• Strong Figma skills, including components, auto layout, prototyping, and design systems. \n• Experience collaborating closely with product managers and engineers. \n• The ability to explain your decisions, give and receive feedback, and adapt as you learn. \n• A flexible mindset, curiosity to learn, and openness to adopting new tools and using AI to improve design workflows. \n• Strong English communication skills. \n Nice to Have \n • A degree in Visual Communication. \n• Experience designing AI-powered products or tools that help users make complex decisions. \n• Experience making complex data easy to understand and act on. \n• Familiarity with fintech, cybersecurity, or fraud prevention.",
-      "company": "Team8",
-      "source": "comeet:team8/61.003",
-      "level": "Mid",
-      "minYears": 3,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
-      "status": "open"
-    },
-    {
       "key": "comeet:sunflower/AA.009:61.F56",
       "title": "UX/UI Designer",
       "location": "TLV, Tel Aviv-Yafo, IL",
@@ -142,7 +158,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -158,7 +174,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-22T13:24:35.817Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -210,7 +226,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -226,7 +242,7 @@
       "level": "Senior+",
       "minYears": 4,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -242,7 +258,7 @@
       "level": "Junior",
       "minYears": 1,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -258,7 +274,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -274,7 +290,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -290,7 +306,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -306,7 +322,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -322,7 +338,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -338,7 +354,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -354,9 +370,9 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open",
-      "linkCheckedAt": "2026-11-28T14:16:09.217Z"
+      "linkCheckedAt": "2026-11-29T14:19:16.830Z"
     },
     {
       "key": "ashby:lumana:8777d0cf-4aa6-4c7c-9ec5-a873a549dced",
@@ -371,7 +387,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -387,7 +403,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -403,7 +419,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -419,7 +435,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -435,7 +451,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -451,7 +467,7 @@
       "level": "Junior",
       "minYears": 2,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -467,7 +483,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -483,7 +499,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -499,9 +515,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open",
-      "linkCheckedAt": "2026-11-28T14:16:09.217Z"
+      "linkCheckedAt": "2026-11-29T14:19:16.830Z"
     },
     {
       "key": "greenhouse:scaleops:4921333101",
@@ -516,7 +532,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
@@ -532,9 +548,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open",
-      "linkCheckedAt": "2026-11-28T14:16:09.217Z"
+      "linkCheckedAt": "2026-11-29T14:19:16.830Z"
     },
     {
       "key": "greenhouse:wizinc:4599708006",
@@ -549,7 +565,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-11-28T14:16:09.217Z",
+      "lastSeen": "2026-11-29T14:19:16.830Z",
       "status": "open"
     },
     {
