@@ -1,6 +1,87 @@
 {
-  "updatedAt": "2026-12-01T23:56:57.020Z",
+  "updatedAt": "2026-12-03T05:07:40.014Z",
   "jobs": [
+    {
+      "key": "comeet:medison/67.00A:4B.27C",
+      "title": "Senior Product Designer, Business Technology",
+      "location": "Israel, Petah Tikva, IL",
+      "url": "https://www.comeet.com/jobs/medison/67.00A/senior-product-designer-business-technology/4B.27C",
+      "postedAt": "2026-12-03T04:29:38.000Z",
+      "remote": false,
+      "description": "Description\nWe are looking for a Senior Product Designer to join the product team as its sole designer. Development is already underway, with significant parts of the product still to be discovered and shaped. \n You will own the end-to-end UX and UI of the product, working closely with Product, Engineering, business stakeholders, and users to bring clarity to ambiguous problems, uncover requirements, and turn emerging understanding into exceptional product experiences. We need a hands-on product thinker who combines strong UX judgment with excellent visual craft—creating a product that delivers real value, feels effortless to use, and brings thoughtful moments of delight through carefully considered details. \n If you thrive in early-stage environments and want to build something meaningful on a global scale, this role is for you. \n About Medison \n Medison is on a mission to ensure that every patient, regardless of where they live, has the opportunity to benefit from breakthrough therapies. \n We are addressing one of the pharma industry’s most urgent challenges: enabling access to life-changing treatments for patients with severe and rare diseases in international markets where traditional commercialization models fall short. \n As the creator and leader of the global partnership category, we have built a first-of-its-kind unified commercialization platform that enables biotechs to effectively plan, optimize, and launch their therapies on a global scale. \n With a strong leadership team and a proven track record, we are the partner of choice for innovative biotech companies aiming to expand beyond the US, Western Europe and Japan into regions where most of the world’s population resides. Our affiliate-like model seamlessly integrates commercial, medical and operational capabilities across diverse geographies, accelerating access and delivering life-changing treatments to more patients, faster. \n The Impact You’ll Create \n You’ll help build a product that supports our mission to bring life-changing treatments to patients faster and reach the people who need them most. You’ll also be working in a growing, profitable company operating in a stable, resilient industry. This work is fast, creative, challenging, and deeply rewarding.\nResponsibilities\nHere at Medison, you will: \n • Build an innovative platform - a product in a space where no blueprint exists, creating new solutions that make a real difference in people’s lives. \n• Grow as a design leader in a fast-moving environment that trusts you to lead, make decisions, and drive outcomes. \n• Join a team that works as one, with heart, humility, and a fierce sense of purpose. \n What You Will Lead \n • Own the end-to-end UX and UI design of this innovative platform product. \n• Partner with Product Management to define problems, uncover requirements, explore solutions, and shape the product as understanding evolves. \n• Translate user and business needs into user flows, wireframes, prototypes, and production-ready designs. \n• Conduct user interviews and usability testing to clarify needs, test assumptions, and validate decisions. \n• Use prototypes and rapid iteration to explore alternatives and make progress before the full picture is defined. \n• Design clear, intuitive experiences for complex workflows, dashboards, forms, structured information, and administrative tools. \n• Set a high bar for usability, visual quality, and attention to detail—from core workflows to micro-interactions, empty states, loading experiences, and error handling. \n• Create and maintain the design system, components, and interaction patterns. \n• Collaborate closely with engineers throughout development and review the implemented experience. \n• Use research, analytics, and user feedback to improve the product. \n• Present design decisions and build alignment across product, technical, and business stakeholders. \n• Establish effective design practices and standards within the innovative platform team.\nRequirements\nWhat You Bring \n • At least 7 years of hands-on experience designing digital products, preferably complex B2B, SaaS, enterprise, or data-rich products. \n• A strong portfolio demonstrating product thinking, UX problem-solving, and high-quality UI design. \n• Strong skills in information architecture, interaction design, user flows, prototyping, and usability. \n• Excellent visual-design skills and meticulous attention to detail, with evidence of intuitive experiences, polished interfaces, and thoughtful interaction design. \n• Experience taking products or major features from discovery through launch and iteration. \n• Experience shaping products in ambiguous environments, helping uncover requirements and turn incomplete information into clear, testable design directions. \n• Ability to simplify complex workflows while respecting business and technical requirements. \n• Experience creating and maintaining design systems and reusable component libraries. \n• Advanced proficiency with Figma. \n• Practical experience using current AI tools to explore ideas, accelerate prototyping, and improve iteration, paired with strong judgment about the quality of their output. \n• Experience working closely with product managers and engineers in an agile environment. \n• Experience conducting and applying user research and usability testing. \n• Ability to work independently, establish design processes, and operate effectively as the sole designer. \n• Strong communication and stakeholder-management skills. \n• Professional working proficiency in English. \n Preferred Experience \n • Experience designing multi-country or multilingual products. \n• Experience with dashboards, administration interfaces, content-management tools, or workflow-based systems. \n• Familiarity with role-based permissions and experiences that vary by user type or market. \n• Understanding of accessibility and inclusive-design practices. \n• Experience with healthcare, pharmaceuticals, or regulated industries is an advantage but",
+      "company": "Medison Pharma",
+      "source": "comeet:medison/67.00A",
+      "level": "Senior+",
+      "minYears": 7,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:zipher/4B.00C:C9.572",
+      "title": "Product Designer",
+      "location": "Tel Aviv Offices, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/zipher/4B.00C/product-designer/C9.572",
+      "postedAt": "2026-12-03T02:29:07.000Z",
+      "remote": false,
+      "description": "Description\nZipher is building the Agentic Data Platform , a new category we are defining: $50M raised and live in Fortune 500 environments . Our agents run production data and AI workloads on Databricks, Spark, Kubernetes, and AWS, and every customer measures us on the same thing: cost, performance, and reliability . \n We are looking for a Product Designer to own the design of Zipher’s product end to end. You will turn a complex, data-dense platform, where agents make decisions on live production workloads, into an experience that data and engineering leaders understand, trust, and act on . \n What You’ll Do \n • Own product design end to end : from discovery and flows to pixel-perfect UI, shipped to production \n• Make autonomous decisions readable : dashboards, explainability, and controls for data-dense, real-time interfaces \n• Prototype fast and validate with users : research, usability testing, and product analytics drive the decisions \n• Partner with product, R&D, and Solution Engineering: design with the engineers who build it and the customers who use it \n• Build and own Zipher’s design system , and the visual language across the product and the brand \n What You’ll Bring \n • 5+ years of product design for complex B2B SaaS products at leading startups – Must \n• Service in an elite IDF technology or intelligence unit (e.g., 8200, Mamram, Ofek, Matzpen, etc.. ) – Strong advantage \n• A portfolio of data-dense, technical products you designed and shipped \n• Expert Figma and prototyping skills \n• Hands-on user research and usability testing , and decisions made from data \n• Close work with R&D and frontend engineers , and a real understanding of how what you design gets built \n• A high-agency, maker mindset : craft, speed, and full ownership of what you ship \n Nice to Have \n • Design for developer, data, infrastructure, or security products \n• Building a design system from the ground up \n• Brand and marketing design : website, presentations, and data visualization \n• Fluency with AI design and prototyping tools \n What We Offer \n • A product that is already winning : in production inside Fortune 500 environments \n• A product to define : you set the design language of a new category \n• A seat next to the founders : design decisions are made with you, not handed to you \n• People worth learning from : a deliberately talent-dense team \n• Top-of-market compensation and a meaningful equity package \n Ready to design how an autonomous data platform looks and feels? Hit Apply.\nRequirements\n",
+      "company": "Zipher",
+      "source": "comeet:zipher/4B.00C",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-24T15:56:06.956Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:sunflower/AA.009:61.F56",
+      "title": "UX/UI Designer",
+      "location": "TLV, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/sunflower/AA.009/uxui-designer/61.F56",
+      "postedAt": "2026-12-02T10:03:43.000Z",
+      "remote": false,
+      "description": "Description\nAs a UI/UX Designer, you will play a pivotal role in shaping the user experience of our social casino games. You will collaborate closely with cross-functional teams, including developers and product managers, to create visually appealing and intuitive interfaces that captivate and delight our players. \n If you are a passionate UI/UX Designer with a knack for infrastructure development and are excited to be a part of a forward-thinking gaming company, we would love to hear from you.\nResponsibilities\n• UI/UX Design: Create user-friendly and visually compelling interfaces for our social casino games, ensuring a seamless and enjoyable player experience. \n• Wireframing and Prototyping: Develop wireframes, mockups, and interactive prototypes to illustrate design concepts and iterate on user feedback. \n• Collaboration: Work collaboratively with cross-functional teams to translate design concepts into functional products, considering both technical feasibility and user needs. \n• User Research: Conduct user research and gather feedback to inform design decisions and make data-driven improvements. \n• Visual Design: Design high-quality graphics and assets for games, promotional materials, and marketing campaigns using Photoshop. \n• Maintain Design Systems: Contribute to and maintain design systems and guidelines to ensure consistency across our product portfolio.\nRequirements\n• Proven experience as a UI/UX Designer in the gaming industry, with a strong portfolio showcasing your design skills. \n• Proficiency in Figma for interface design and collaboration. \n• Proficiency in Photoshop for creating high-quality graphics and assets.",
+      "company": "Sunflower",
+      "source": "comeet:sunflower/AA.009",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "status": "open"
+    },
+    {
+      "key": "smartrecruiters:Wix2:744000164755712",
+      "title": "Visual and Web designer - DesignDev team",
+      "location": "Tel Aviv, IL",
+      "url": "https://jobs.smartrecruiters.com/Wix2/744000164755712",
+      "postedAt": "2026-12-02T09:47:17.410Z",
+      "remote": false,
+      "description": "",
+      "company": "Wix",
+      "source": "smartrecruiters:Wix2",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "status": "open"
+    },
+    {
+      "key": "secrettlv:https://jobs.secrettelaviv.com/job/senior-product-designer-120/",
+      "title": "Senior Product Designer",
+      "company": "Riverside",
+      "location": "Tel Aviv, Israel",
+      "url": "https://jobs.secrettelaviv.com/job/senior-product-designer-120/",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "description": "We don't design screens. We design decisions. Every pixel is a decision. Every transition, every empty state, every button label someone decided that.\nAt Riverside, we want that someone to have thought harder about it than anyone else would have bot",
+      "via": "Secret Tel Aviv",
+      "source": "feed:secrettlv",
+      "level": "Senior+",
+      "minYears": null,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "status": "open",
+      "linkCheckedAt": "2026-12-03T05:07:40.014Z"
+    },
     {
       "key": "comeet:papayagaming/46.00B:CD.578",
       "title": "UI/UX Lead",
@@ -14,7 +95,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-26T15:23:40.694Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -30,7 +111,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -46,23 +127,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-29T14:19:16.830Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:zipher/4B.00C:C9.572",
-      "title": "Product Designer",
-      "location": "Tel Aviv Offices, Tel Aviv-Yafo, IL",
-      "url": "https://www.comeet.com/jobs/zipher/4B.00C/product-designer/C9.572",
-      "postedAt": "2026-12-01T12:37:00.000Z",
-      "remote": false,
-      "description": "Description\nZipher is building the Autonomous Execution Layer for cloud data and AI, a new category we are defining: $50M raised and live in Fortune 500 environments . Our agents run production data and AI workloads on Databricks, Spark, Kubernetes, and AWS, and every customer measures us on the same thing: cost, performance, and reliability . \n We are looking for a Product Designer to own the design of Zipher’s product end to end. You will turn a complex, data-dense platform, where agents make decisions on live production workloads, into an experience that data and engineering leaders understand, trust, and act on . \n What You’ll Do \n • Own product design end to end : from discovery and flows to pixel-perfect UI, shipped to production \n• Make autonomous decisions readable : dashboards, explainability, and controls for data-dense, real-time interfaces \n• Prototype fast and validate with users : research, usability testing, and product analytics drive the decisions \n• Partner with product, R&D, and Solution Engineering: design with the engineers who build it and the customers who use it \n• Build and own Zipher’s design system , and the visual language across the product and the brand \n What You’ll Bring \n • 5+ years of product design for complex B2B SaaS products at leading startups – Must \n• Service in an elite IDF technology or intelligence unit (e.g., 8200, Mamram, Ofek, Matzpen, etc.. ) – Strong advantage \n• A portfolio of data-dense, technical products you designed and shipped \n• Expert Figma and prototyping skills \n• Hands-on user research and usability testing , and decisions made from data \n• Close work with R&D and frontend engineers , and a real understanding of how what you design gets built \n• A high-agency, maker mindset : craft, speed, and full ownership of what you ship \n Nice to Have \n • Design for developer, data, infrastructure, or security products \n• Building a design system from the ground up \n• Brand and marketing design : website, presentations, and data visualization \n• Fluency with AI design and prototyping tools \n What We Offer \n • A product that is already winning : in production inside Fortune 500 environments \n• A product to define : you set the design language of a new category \n• A seat next to the founders : design decisions are made with you, not handed to you \n• People worth learning from : a deliberately talent-dense team \n• Top-of-market compensation and a meaningful equity package \n Ready to design how an autonomous data platform looks and feels? Hit Apply.\nRequirements\n",
-      "company": "Zipher",
-      "source": "comeet:zipher/4B.00C",
-      "level": "Senior+",
-      "minYears": 5,
-      "firstSeen": "2026-11-24T15:56:06.956Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -78,40 +143,25 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-12-01T23:56:57.020Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
-      "key": "ashby:wonderful:90c98938-d268-4dd9-924b-df01c04171ba",
-      "title": "Design System Lead",
-      "location": "Tel Aviv, HQ / Israel",
-      "url": "https://jobs.ashbyhq.com/wonderful/90c98938-d268-4dd9-924b-df01c04171ba",
-      "postedAt": "2026-11-30T12:17:35.285Z",
-      "remote": false,
-      "description": "ROLE OVERVIEW\n\nAt Wonderful, interfaces are increasingly built by AI agents as well as by people. That changes what a design system is: it's no longer just a Figma library, it's the source of truth that designers, engineers and AI coding agents all build from. We're looking for a Design System Lead to define and own that system, and to make everything built on it look and feel exceptional.\n\nYou might be a design engineer who loves design, or a designer who's passionate about engineering. Either way, you care deeply about tokens, components and the details that make a UI great, and you're excited about what AI does to how products get built.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own Wonderful's design system end to end: foundations, tokens, components, patterns and documentation.\n\n - Bridge design and code: keep Figma and the production component library in sync, and contribute to the code yourself.\n\n - Make the system AI-ready: structure tokens, components and guidelines so AI coding agents and design tools can use them reliably to generate on-brand, high-quality UI.\n\n - Set the bar for UI quality across the product, and partner with designers and engineers to raise it.\n\n - Drive adoption across teams, gathering feedback and evolving the system as the product grows.\n\n - Explore new tools and workflows that let the team design and ship faster with AI.\n\n\n\n\nREQUIREMENTS\n\n - 5+ years in product design, design engineering or front-end, with significant hands-on design system work.\n\n - Amazing UI craft, with a portfolio that shows exceptional visual and interaction detail.\n\n - Deep understanding of design tokens, component architecture, theming and accessibility.\n\n - Comfortable in code (React, TypeScript, CSS) or in close, technical partnership with engineers.\n\n - A systems thinker who also sweats the pixels.\n\n - Excited about AI and hands-on with AI tools for design and code.\n\n - Ownership mindset and the ability to drive adoption without heavy process.\n\n\n\n\nNICE TO HAVE\n\n - Experience building component libraries in production (e.g. Storybook, Radix, Tailwind).\n\n - Experience making design systems usable by AI agents (rules files, MCP servers, structured docs).\n\n - Contributions to open-source UI or design system projects.\n\n - Experience leading or mentoring others on a design system team.\n\n - Interaction and motion design skills.\n\nCandidate Privacy Notice https://www.wonderful.ai/careers/candidate_notice",
-      "company": "Wonderful",
-      "source": "ashby:wonderful",
+      "key": "secrettlv:https://jobs.secrettelaviv.com/job/senior-product-designer-ui-ux-3/",
+      "title": "Senior Product Designer (UI/UX)",
+      "company": "",
+      "location": "Tel Aviv, Israel",
+      "url": "https://jobs.secrettelaviv.com/job/senior-product-designer-ui-ux-3/",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "description": "About Brains\r\nAt Brains, we're building a shared AI workspace with a clear mission: to make AI useful to every team, regardless of technical experience.\r\nCompanies can bring their existing AI models - the real advantage comes from what those mode",
+      "via": "Secret Tel Aviv",
+      "source": "feed:secrettlv",
       "level": "Senior+",
-      "minYears": 5,
-      "firstSeen": "2026-11-30T16:59:40.355Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:medison/67.00A:4B.27C",
-      "title": "Senior Product Designer, Business Technology",
-      "location": "Israel, Petah Tikva, IL",
-      "url": "https://www.comeet.com/jobs/medison/67.00A/senior-product-designer-business-technology/4B.27C",
-      "postedAt": "2026-11-29T18:11:24.000Z",
-      "remote": false,
-      "description": "Description\nWe are looking for a Senior Product Designer to join the product team as its sole designer. Development is already underway, with significant parts of the product still to be discovered and shaped. \n You will own the end-to-end UX and UI of the product, working closely with Product, Engineering, business stakeholders, and users to bring clarity to ambiguous problems, uncover requirements, and turn emerging understanding into exceptional product experiences. We need a hands-on product thinker who combines strong UX judgment with excellent visual craft—creating a product that delivers real value, feels effortless to use, and brings thoughtful moments of delight through carefully considered details. \n If you thrive in early-stage environments and want to build something meaningful on a global scale, this role is for you. \n About Medison \n Medison is on a mission to ensure that every patient, regardless of where they live, has the opportunity to benefit from breakthrough therapies. \n We are addressing one of the pharma industry’s most urgent challenges: enabling access to life-changing treatments for patients with severe and rare diseases in international markets where traditional commercialization models fall short. \n As the creator and leader of the global partnership category, we have built a first-of-its-kind unified commercialization platform that enables biotechs to effectively plan, optimize, and launch their therapies on a global scale. \n With a strong leadership team and a proven track record, we are the partner of choice for innovative biotech companies aiming to expand beyond the US, Western Europe and Japan into regions where most of the world’s population resides. Our affiliate-like model seamlessly integrates commercial, medical and operational capabilities across diverse geographies, accelerating access and delivering life-changing treatments to more patients, faster. \n The Impact You’ll Create \n You’ll help build a product that supports our mission to bring life-changing treatments to patients faster and reach the people who need them most. You’ll also be working in a growing, profitable company operating in a stable, resilient industry. This work is fast, creative, challenging, and deeply rewarding.\nResponsibilities\nHere at Medison, you will: \n • Build an innovative platform - a product in a space where no blueprint exists, creating new solutions that make a real difference in people’s lives. \n• Grow as a design leader in a fast-moving environment that trusts you to lead, make decisions, and drive outcomes. \n• Join a team that works as one, with heart, humility, and a fierce sense of purpose. \n What You Will Lead \n • Own the end-to-end UX and UI design of this innovative platform product. \n• Partner with Product Management to define problems, uncover requirements, explore solutions, and shape the product as understanding evolves. \n• Translate user and business needs into user flows, wireframes, prototypes, and production-ready designs. \n• Conduct user interviews and usability testing to clarify needs, test assumptions, and validate decisions. \n• Use prototypes and rapid iteration to explore alternatives and make progress before the full picture is defined. \n• Design clear, intuitive experiences for complex workflows, dashboards, forms, structured information, and administrative tools. \n• Set a high bar for usability, visual quality, and attention to detail—from core workflows to micro-interactions, empty states, loading experiences, and error handling. \n• Create and maintain the design system, components, and interaction patterns. \n• Collaborate closely with engineers throughout development and review the implemented experience. \n• Use research, analytics, and user feedback to improve the product. \n• Present design decisions and build alignment across product, technical, and business stakeholders. \n• Establish effective design practices and standards within the innovative platform team.\nRequirements\nWhat You Bring \n • At least 7 years of hands-on experience designing digital products, preferably complex B2B, SaaS, enterprise, or data-rich products. \n• A strong portfolio demonstrating product thinking, UX problem-solving, and high-quality UI design. \n• Strong skills in information architecture, interaction design, user flows, prototyping, and usability. \n• Excellent visual-design skills and meticulous attention to detail, with evidence of intuitive experiences, polished interfaces, and thoughtful interaction design. \n• Experience taking products or major features from discovery through launch and iteration. \n• Experience shaping products in ambiguous environments, helping uncover requirements and turn incomplete information into clear, testable design directions. \n• Ability to simplify complex workflows while respecting business and technical requirements. \n• Experience creating and maintaining design systems and reusable component libraries. \n• Advanced proficiency with Figma. \n• Practical experience using current AI tools to explore ideas, accelerate prototyping, and improve iteration, paired with strong judgment about the quality of their output. \n• Experience working closely with product managers and engineers in an agile environment. \n• Experience conducting and applying user research and usability testing. \n• Ability to work independently, establish design processes, and operate effectively as the sole designer. \n• Strong communication and stakeholder-management skills. \n• Professional working proficiency in English. \n Preferred Experience \n • Experience designing multi-country or multilingual products. \n• Experience with dashboards, administration interfaces, content-management tools, or workflow-based systems. \n• Familiarity with role-based permissions and experiences that vary by user type or market. \n• Understanding of accessibility and inclusive-design practices. \n• Experience with healthcare, pharmaceuticals, or regulated industries is an advantage but",
-      "company": "Medison Pharma",
-      "source": "comeet:medison/67.00A",
-      "level": "Senior+",
-      "minYears": 7,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
-      "status": "open"
+      "minYears": null,
+      "firstSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "status": "open",
+      "linkCheckedAt": "2026-12-03T05:07:40.014Z"
     },
     {
       "key": "comeet:supercom/46.00A:53.27A",
@@ -126,7 +176,7 @@
       "level": "Junior",
       "minYears": 1,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -142,55 +192,7 @@
       "level": "Senior+",
       "minYears": 8,
       "firstSeen": "2026-11-08T11:58:09.551Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
-      "status": "open"
-    },
-    {
-      "key": "linkedin:https://il.linkedin.com/jobs/view/product-designer-at-zipher-4494042000",
-      "title": "Product Designer‏ ב ‏Zipher‏",
-      "company": "‏Tel Aviv-Yafo",
-      "location": "Israel",
-      "url": "https://il.linkedin.com/jobs/view/product-designer-at-zipher-4494042000",
-      "postedAt": null,
-      "description": "Product Designer - Figma Weave (Tel Aviv, Israel). Figma. Tel Aviv-Yafo לפני ... UI/UX Designer Lead. PAPAYA. Tel Aviv-Yafo לפני ‏3‏ ‏שבועות‏. Staff Product ...",
-      "via": "LinkedIn",
-      "source": "feed:google",
-      "level": "Mid",
-      "minYears": null,
-      "firstSeen": "2026-11-25T15:41:44.764Z",
-      "lastSeen": "2026-11-25T15:41:44.764Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:sunflower/AA.009:61.F56",
-      "title": "UX/UI Designer",
-      "location": "TLV, Tel Aviv-Yafo, IL",
-      "url": "https://www.comeet.com/jobs/sunflower/AA.009/uxui-designer/61.F56",
-      "postedAt": "2026-11-22T14:58:49.000Z",
-      "remote": false,
-      "description": "Description\nAs a UI/UX Designer, you will play a pivotal role in shaping the user experience of our social casino games. You will collaborate closely with cross-functional teams, including developers and product managers, to create visually appealing and intuitive interfaces that captivate and delight our players. \n If you are a passionate UI/UX Designer with a knack for infrastructure development and are excited to be a part of a forward-thinking gaming company, we would love to hear from you.\nResponsibilities\n• UI/UX Design: Create user-friendly and visually compelling interfaces for our social casino games, ensuring a seamless and enjoyable player experience. \n• Wireframing and Prototyping: Develop wireframes, mockups, and interactive prototypes to illustrate design concepts and iterate on user feedback. \n• Collaboration: Work collaboratively with cross-functional teams to translate design concepts into functional products, considering both technical feasibility and user needs. \n• User Research: Conduct user research and gather feedback to inform design decisions and make data-driven improvements. \n• Visual Design: Design high-quality graphics and assets for games, promotional materials, and marketing campaigns using Photoshop. \n• Maintain Design Systems: Contribute to and maintain design systems and guidelines to ensure consistency across our product portfolio.\nRequirements\n• Proven experience as a UI/UX Designer in the gaming industry, with a strong portfolio showcasing your design skills. \n• Proficiency in Figma for interface design and collaboration. \n• Proficiency in Photoshop for creating high-quality graphics and assets.",
-      "company": "Sunflower",
-      "source": "comeet:sunflower/AA.009",
-      "level": "Mid",
-      "minYears": null,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
-      "status": "open"
-    },
-    {
-      "key": "smartrecruiters:Wix2:744000162961849",
-      "title": "Visual and Web designer - DesignDev team",
-      "location": "Tel Aviv, IL",
-      "url": "https://jobs.smartrecruiters.com/Wix2/744000162961849",
-      "postedAt": "2026-11-21T16:11:57.094Z",
-      "remote": false,
-      "description": "",
-      "company": "Wix",
-      "source": "smartrecruiters:Wix2",
-      "level": "Mid",
-      "minYears": null,
-      "firstSeen": "2026-11-22T13:24:35.817Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -242,7 +244,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -258,7 +260,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -274,7 +276,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-07T11:46:14.512Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -290,7 +292,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -306,7 +308,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -322,7 +324,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -338,7 +340,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -354,7 +356,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -372,7 +374,7 @@
       "firstSeen": "2026-11-03T13:53:11.288Z",
       "lastSeen": "2026-11-30T16:59:40.355Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-01T23:56:57.020Z"
+      "linkCheckedAt": "2026-12-03T05:07:40.014Z"
     },
     {
       "key": "ashby:lemonade:7c2c925f-480d-40dc-bbeb-fd71065cd276",
@@ -387,7 +389,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -403,7 +405,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -419,7 +421,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -435,7 +437,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -451,7 +453,7 @@
       "level": "Junior",
       "minYears": 2,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -467,7 +469,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -483,7 +485,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
     },
     {
@@ -499,9 +501,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-01T23:56:57.020Z"
+      "linkCheckedAt": "2026-12-03T05:07:40.014Z"
     },
     {
       "key": "greenhouse:scaleops:4921333101",
@@ -516,25 +518,8 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
-    },
-    {
-      "key": "secrettlv:https://jobs.secrettelaviv.com/job/senior-product-designer-120/",
-      "title": "Senior Product Designer",
-      "company": "Riverside",
-      "location": "Tel Aviv, Israel",
-      "url": "https://jobs.secrettelaviv.com/job/senior-product-designer-120/",
-      "postedAt": "2026-02-05T00:00:00.000Z",
-      "description": "We don't design screens. We design decisions. Every pixel is a decision. Every transition, every empty state, every button label someone decided that.\nAt Riverside, we want that someone to have thought harder about it than anyone else would have bot",
-      "via": "Secret Tel Aviv",
-      "source": "feed:secrettlv",
-      "level": "Senior+",
-      "minYears": null,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
-      "status": "open",
-      "linkCheckedAt": "2026-12-01T23:56:57.020Z"
     },
     {
       "key": "greenhouse:wizinc:4599708006",
@@ -549,8 +534,25 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
       "status": "open"
+    },
+    {
+      "key": "ashby:wonderful:90c98938-d268-4dd9-924b-df01c04171ba",
+      "title": "Design System Lead",
+      "location": "Tel Aviv, HQ / Israel",
+      "url": "https://jobs.ashbyhq.com/wonderful/90c98938-d268-4dd9-924b-df01c04171ba",
+      "postedAt": "2026-11-30T12:17:35.285Z",
+      "remote": false,
+      "description": "ROLE OVERVIEW\n\nAt Wonderful, interfaces are increasingly built by AI agents as well as by people. That changes what a design system is: it's no longer just a Figma library, it's the source of truth that designers, engineers and AI coding agents all build from. We're looking for a Design System Lead to define and own that system, and to make everything built on it look and feel exceptional.\n\nYou might be a design engineer who loves design, or a designer who's passionate about engineering. Either way, you care deeply about tokens, components and the details that make a UI great, and you're excited about what AI does to how products get built.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own Wonderful's design system end to end: foundations, tokens, components, patterns and documentation.\n\n - Bridge design and code: keep Figma and the production component library in sync, and contribute to the code yourself.\n\n - Make the system AI-ready: structure tokens, components and guidelines so AI coding agents and design tools can use them reliably to generate on-brand, high-quality UI.\n\n - Set the bar for UI quality across the product, and partner with designers and engineers to raise it.\n\n - Drive adoption across teams, gathering feedback and evolving the system as the product grows.\n\n - Explore new tools and workflows that let the team design and ship faster with AI.\n\n\n\n\nREQUIREMENTS\n\n - 5+ years in product design, design engineering or front-end, with significant hands-on design system work.\n\n - Amazing UI craft, with a portfolio that shows exceptional visual and interaction detail.\n\n - Deep understanding of design tokens, component architecture, theming and accessibility.\n\n - Comfortable in code (React, TypeScript, CSS) or in close, technical partnership with engineers.\n\n - A systems thinker who also sweats the pixels.\n\n - Excited about AI and hands-on with AI tools for design and code.\n\n - Ownership mindset and the ability to drive adoption without heavy process.\n\n\n\n\nNICE TO HAVE\n\n - Experience building component libraries in production (e.g. Storybook, Radix, Tailwind).\n\n - Experience making design systems usable by AI agents (rules files, MCP servers, structured docs).\n\n - Contributions to open-source UI or design system projects.\n\n - Experience leading or mentoring others on a design system team.\n\n - Interaction and motion design skills.\n\nCandidate Privacy Notice https://www.wonderful.ai/careers/candidate_notice",
+      "company": "Wonderful",
+      "source": "ashby:wonderful",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-30T16:59:40.355Z",
+      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "status": "closed",
+      "closedAt": "2026-12-03T05:07:40.014Z"
     },
     {
       "key": "comeet:team8/61.003:49.37A",
@@ -587,6 +589,24 @@
       "closedAt": "2026-12-01T23:56:57.020Z"
     },
     {
+      "key": "linkedin:https://il.linkedin.com/jobs/view/product-designer-at-zipher-4494042000",
+      "title": "Product Designer‏ ב ‏Zipher‏",
+      "company": "‏Tel Aviv-Yafo",
+      "location": "Israel",
+      "url": "https://il.linkedin.com/jobs/view/product-designer-at-zipher-4494042000",
+      "postedAt": null,
+      "description": "Product Designer - Figma Weave (Tel Aviv, Israel). Figma. Tel Aviv-Yafo לפני ... UI/UX Designer Lead. PAPAYA. Tel Aviv-Yafo לפני ‏3‏ ‏שבועות‏. Staff Product ...",
+      "via": "LinkedIn",
+      "source": "feed:google",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-11-25T15:41:44.764Z",
+      "lastSeen": "2026-11-25T15:41:44.764Z",
+      "status": "closed",
+      "closedReason": "not seen for a week",
+      "closedAt": "2026-12-03T05:07:40.014Z"
+    },
+    {
       "key": "comeet:play_perfect/69.001:44.47C",
       "title": "Senior UX/UI Designer",
       "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
@@ -620,6 +640,23 @@
       "status": "closed",
       "closedReason": "not in Israel",
       "closedAt": "2026-11-22T14:00:00.000Z"
+    },
+    {
+      "key": "smartrecruiters:Wix2:744000162961849",
+      "title": "Visual and Web designer - DesignDev team",
+      "location": "Tel Aviv, IL",
+      "url": "https://jobs.smartrecruiters.com/Wix2/744000162961849",
+      "postedAt": "2026-11-21T16:11:57.094Z",
+      "remote": false,
+      "description": "",
+      "company": "Wix",
+      "source": "smartrecruiters:Wix2",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-11-22T13:24:35.817Z",
+      "lastSeen": "2026-12-01T23:56:57.020Z",
+      "status": "closed",
+      "closedAt": "2026-12-03T05:07:40.014Z"
     },
     {
       "key": "linkedin:https://gr.linkedin.com/jobs/view/ux-designer-at-etraveli-group-4491579495",
