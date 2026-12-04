@@ -1,12 +1,28 @@
 {
-  "updatedAt": "2026-12-03T05:07:40.014Z",
+  "updatedAt": "2026-12-04T05:59:53.302Z",
   "jobs": [
+    {
+      "key": "linkedin:https://il.linkedin.com/jobs/view/product-designer-%E2%80%93-tactical-gear-at-marom-dolphin-ltd-4495417163",
+      "title": "Product Designer",
+      "company": "Tactical Gear‏ ב ‏Marom Dolphin Ltd.",
+      "location": "Israel",
+      "url": "https://il.linkedin.com/jobs/view/product-designer-%E2%80%93-tactical-gear-at-marom-dolphin-ltd-4495417163",
+      "postedAt": null,
+      "description": "We're growing the center's team and looking for an experienced Product Designer. In this role, you'll take products from concept through prototyping and testing ...",
+      "via": "LinkedIn",
+      "source": "feed:google",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-12-04T05:59:53.302Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
+      "status": "open"
+    },
     {
       "key": "comeet:medison/67.00A:4B.27C",
       "title": "Senior Product Designer, Business Technology",
       "location": "Israel, Petah Tikva, IL",
       "url": "https://www.comeet.com/jobs/medison/67.00A/senior-product-designer-business-technology/4B.27C",
-      "postedAt": "2026-12-03T04:29:38.000Z",
+      "postedAt": "2026-12-03T16:06:22.000Z",
       "remote": false,
       "description": "Description\nWe are looking for a Senior Product Designer to join the product team as its sole designer. Development is already underway, with significant parts of the product still to be discovered and shaped. \n You will own the end-to-end UX and UI of the product, working closely with Product, Engineering, business stakeholders, and users to bring clarity to ambiguous problems, uncover requirements, and turn emerging understanding into exceptional product experiences. We need a hands-on product thinker who combines strong UX judgment with excellent visual craft—creating a product that delivers real value, feels effortless to use, and brings thoughtful moments of delight through carefully considered details. \n If you thrive in early-stage environments and want to build something meaningful on a global scale, this role is for you. \n About Medison \n Medison is on a mission to ensure that every patient, regardless of where they live, has the opportunity to benefit from breakthrough therapies. \n We are addressing one of the pharma industry’s most urgent challenges: enabling access to life-changing treatments for patients with severe and rare diseases in international markets where traditional commercialization models fall short. \n As the creator and leader of the global partnership category, we have built a first-of-its-kind unified commercialization platform that enables biotechs to effectively plan, optimize, and launch their therapies on a global scale. \n With a strong leadership team and a proven track record, we are the partner of choice for innovative biotech companies aiming to expand beyond the US, Western Europe and Japan into regions where most of the world’s population resides. Our affiliate-like model seamlessly integrates commercial, medical and operational capabilities across diverse geographies, accelerating access and delivering life-changing treatments to more patients, faster. \n The Impact You’ll Create \n You’ll help build a product that supports our mission to bring life-changing treatments to patients faster and reach the people who need them most. You’ll also be working in a growing, profitable company operating in a stable, resilient industry. This work is fast, creative, challenging, and deeply rewarding.\nResponsibilities\nHere at Medison, you will: \n • Build an innovative platform - a product in a space where no blueprint exists, creating new solutions that make a real difference in people’s lives. \n• Grow as a design leader in a fast-moving environment that trusts you to lead, make decisions, and drive outcomes. \n• Join a team that works as one, with heart, humility, and a fierce sense of purpose. \n What You Will Lead \n • Own the end-to-end UX and UI design of this innovative platform product. \n• Partner with Product Management to define problems, uncover requirements, explore solutions, and shape the product as understanding evolves. \n• Translate user and business needs into user flows, wireframes, prototypes, and production-ready designs. \n• Conduct user interviews and usability testing to clarify needs, test assumptions, and validate decisions. \n• Use prototypes and rapid iteration to explore alternatives and make progress before the full picture is defined. \n• Design clear, intuitive experiences for complex workflows, dashboards, forms, structured information, and administrative tools. \n• Set a high bar for usability, visual quality, and attention to detail—from core workflows to micro-interactions, empty states, loading experiences, and error handling. \n• Create and maintain the design system, components, and interaction patterns. \n• Collaborate closely with engineers throughout development and review the implemented experience. \n• Use research, analytics, and user feedback to improve the product. \n• Present design decisions and build alignment across product, technical, and business stakeholders. \n• Establish effective design practices and standards within the innovative platform team.\nRequirements\nWhat You Bring \n • At least 7 years of hands-on experience designing digital products, preferably complex B2B, SaaS, enterprise, or data-rich products. \n• A strong portfolio demonstrating product thinking, UX problem-solving, and high-quality UI design. \n• Strong skills in information architecture, interaction design, user flows, prototyping, and usability. \n• Excellent visual-design skills and meticulous attention to detail, with evidence of intuitive experiences, polished interfaces, and thoughtful interaction design. \n• Experience taking products or major features from discovery through launch and iteration. \n• Experience shaping products in ambiguous environments, helping uncover requirements and turn incomplete information into clear, testable design directions. \n• Ability to simplify complex workflows while respecting business and technical requirements. \n• Experience creating and maintaining design systems and reusable component libraries. \n• Advanced proficiency with Figma. \n• Practical experience using current AI tools to explore ideas, accelerate prototyping, and improve iteration, paired with strong judgment about the quality of their output. \n• Experience working closely with product managers and engineers in an agile environment. \n• Experience conducting and applying user research and usability testing. \n• Ability to work independently, establish design processes, and operate effectively as the sole designer. \n• Strong communication and stakeholder-management skills. \n• Professional working proficiency in English. \n Preferred Experience \n • Experience designing multi-country or multilingual products. \n• Experience with dashboards, administration interfaces, content-management tools, or workflow-based systems. \n• Familiarity with role-based permissions and experiences that vary by user type or market. \n• Understanding of accessibility and inclusive-design practices. \n• Experience with healthcare, pharmaceuticals, or regulated industries is an advantage but",
       "company": "Medison Pharma",
@@ -14,7 +30,23 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:dreamgroup/99.002:F2.D59",
+      "title": "Lead Product Designer",
+      "location": "Tel Aviv, Tel Aviv-Jaffa, IL",
+      "url": "https://www.comeet.com/jobs/dreamgroup/99.002/lead-product-designer/F2.D59",
+      "postedAt": "2026-12-03T13:30:36.000Z",
+      "remote": true,
+      "description": "Description\nEvery nation has data. Few can protect it. Fewer still can act on it.\n Dream is the sovereign AI and national cyber-defense company for governments.\n We help nations secure their most critical systems, connect fragmented information at a national scale, and turn their most sensitive data into decisions, all fully sovereign.\n This is more than a job. It's a Dream job, where you'll work at a global scale alongside some of the best AI researchers, cyber operators, and government experts in the world.\n We defend nations against the most advanced threats in the world with a national security suite that offers AI-native resilience against APTs with visibility, insights and mediation across Posture, CTI, and Detection & Response, all fully sovereign.\nThe Dream Job\nWe’re looking for a Product Design Lead who is passionate about crafting intuitive, conversational, and intelligent user experiences. As our most senior product designer, you’ll set the design vision, raise the bar for the whole team, and stay hands-on- shaping how users interact with AI, balancing the precision of technology with the nuance of human-centered design. This role reports to the Director of Product.\n If your team knows you as the designer who follows best practices but isn’t afraid to break conventions and invent smarter, more intuitive experiences—and who makes everyone around you better- this role is for you.\nThe Dream-Maker Responsibilities\n• Lead the product design vision and strategy, shaping intuitive, user-centered solutions in a data-rich environment. \n• Mentor, coach, and support the product designers on the team, providing regular feedback and guidance on craft, career growth, and day-to-day challenges. \n• Set and uphold the design quality bar through design reviews, critiques, and hands-on guidance across projects. \n• Drive the evolution of our design language to support intelligent systems, including suggestion flows and explainable AI patterns. \n• Translate complex workflows into accessible product experiences, and guide the team in doing the same. \n• Partner with product managers, engineers, analysts, and cyber researchers as design’s senior voice, helping shape roadmap and priorities. \n• Advocate for user trust and transparency in AI design, especially around decision-making, nudges, and personalization. \n• Present your work and the team’s work to senior stakeholders and leadership with clarity, storytelling, and rationale. \n• Own design outcomes from concept through execution to post-launch iteration, planning and prioritizing the team’s work and capacity. \n• Establish and refine design processes, including research, usability testing, and continuous iteration. \n• Own and scale the Design System, and help build a strong design culture. \n• Stay hands-on, personally taking on the most complex and strategic design challenges.\nThe Dream Skill Set\n• 6+ years of experience designing digital products end to end, including experience leading or mentoring designers \n• Proven track record of coaching and growing designers and setting a high bar for design quality \n• Strong portfolio showcasing UX thinking and refined UI execution \n• Proficiency in Figma and a deep grasp of design best practices. \n• Experience building and scaling design systems and component libraries. \n• Experience influencing product strategy and partnering with senior stakeholders, product managers, and engineering leads \n• Strong communication and collaboration skills, including the ability to give clear, constructive feedback \n• A proactive mindset and comfort with ambiguity and fast-paced, iterative work environments. \n• A fascination with how people interact with technology—especially emerging modalities like AI, predictive systems and complex data. \n• Strong storytelling skills—you can break down complex AI functionality into user-first, value-driven narratives. \n• BA/BS in Design, Visual Communication, or a related field. \n• Bonus if you’ve worked on cyber security products\nNever Stop Dreaming...\nIf you think this role doesn't fully match your skills but are eager to grow and break glass ceilings, we’d love to hear from you!\nRequirements\nnull",
+      "company": "Dream",
+      "source": "comeet:dreamgroup/99.002",
+      "level": "Senior+",
+      "minYears": 6,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -22,15 +54,15 @@
       "title": "Product Designer",
       "location": "Tel Aviv Offices, Tel Aviv-Yafo, IL",
       "url": "https://www.comeet.com/jobs/zipher/4B.00C/product-designer/C9.572",
-      "postedAt": "2026-12-03T02:29:07.000Z",
+      "postedAt": "2026-12-03T12:41:03.000Z",
       "remote": false,
-      "description": "Description\nZipher is building the Agentic Data Platform , a new category we are defining: $50M raised and live in Fortune 500 environments . Our agents run production data and AI workloads on Databricks, Spark, Kubernetes, and AWS, and every customer measures us on the same thing: cost, performance, and reliability . \n We are looking for a Product Designer to own the design of Zipher’s product end to end. You will turn a complex, data-dense platform, where agents make decisions on live production workloads, into an experience that data and engineering leaders understand, trust, and act on . \n What You’ll Do \n • Own product design end to end : from discovery and flows to pixel-perfect UI, shipped to production \n• Make autonomous decisions readable : dashboards, explainability, and controls for data-dense, real-time interfaces \n• Prototype fast and validate with users : research, usability testing, and product analytics drive the decisions \n• Partner with product, R&D, and Solution Engineering: design with the engineers who build it and the customers who use it \n• Build and own Zipher’s design system , and the visual language across the product and the brand \n What You’ll Bring \n • 5+ years of product design for complex B2B SaaS products at leading startups – Must \n• Service in an elite IDF technology or intelligence unit (e.g., 8200, Mamram, Ofek, Matzpen, etc.. ) – Strong advantage \n• A portfolio of data-dense, technical products you designed and shipped \n• Expert Figma and prototyping skills \n• Hands-on user research and usability testing , and decisions made from data \n• Close work with R&D and frontend engineers , and a real understanding of how what you design gets built \n• A high-agency, maker mindset : craft, speed, and full ownership of what you ship \n Nice to Have \n • Design for developer, data, infrastructure, or security products \n• Building a design system from the ground up \n• Brand and marketing design : website, presentations, and data visualization \n• Fluency with AI design and prototyping tools \n What We Offer \n • A product that is already winning : in production inside Fortune 500 environments \n• A product to define : you set the design language of a new category \n• A seat next to the founders : design decisions are made with you, not handed to you \n• People worth learning from : a deliberately talent-dense team \n• Top-of-market compensation and a meaningful equity package \n Ready to design how an autonomous data platform looks and feels? Hit Apply.\nRequirements\n",
+      "description": "Description\nZipher is building the Agentic Data Platform , a new category we are defining: $50M raised and live in multiple Fortune 500 environments . Our agents run production data and AI workloads on Databricks, Spark, Kubernetes, and AWS, and every customer measures us on the same thing: cost, performance, and reliability . \n We are looking for a Product Designer to own the design of Zipher’s product end to end. You will turn a complex, data-dense platform, where agents make decisions on live production workloads, into an experience that data and engineering leaders understand, trust, and act on . \n What You’ll Do \n • Own product design end to end : from discovery and flows to pixel-perfect UI, shipped to production \n• Make autonomous decisions readable : dashboards, explainability, and controls for data-dense, real-time interfaces \n• Prototype fast and validate with users : research, usability testing, and product analytics drive the decisions \n• Partner with product, R&D, and Solution Engineering: design with the engineers who build it and the customers who use it \n• Build and own Zipher’s design system , and the visual language across the product and the brand \n What You’ll Bring \n • 5+ years of product design for complex B2B SaaS products at leading startups – Must \n• Service in an elite IDF technology or intelligence unit (e.g., 8200, Mamram, Ofek, Matzpen, etc.. ) – Strong advantage \n• A portfolio of data-dense, technical products you designed and shipped \n• Expert Figma and prototyping skills \n• Hands-on user research and usability testing , and decisions made from data \n• Close work with R&D and frontend engineers , and a real understanding of how what you design gets built \n• A high-agency, maker mindset : craft, speed, and full ownership of what you ship \n Nice to Have \n • Design for developer, data, infrastructure, or security products \n• Building a design system from the ground up \n• Brand and marketing design : website, presentations, and data visualization \n• Fluency with AI design and prototyping tools \n What We Offer \n • A product that is already winning : in production inside Fortune 500 environments \n• A product to define : you set the design language of a new category \n• A seat next to the founders : design decisions are made with you, not handed to you \n• People worth learning from : a deliberately talent-dense team \n• Top-of-market compensation and a meaningful equity package \n Ready to design how an autonomous data platform looks and feels? Hit Apply.\nRequirements\n",
       "company": "Zipher",
       "source": "comeet:zipher/4B.00C",
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-24T15:56:06.956Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -46,7 +78,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -62,7 +94,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -78,9 +110,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-03T05:07:40.014Z"
+      "linkCheckedAt": "2026-12-04T05:59:53.302Z"
     },
     {
       "key": "comeet:papayagaming/46.00B:CD.578",
@@ -95,7 +127,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-26T15:23:40.694Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -111,7 +143,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -127,7 +159,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-29T14:19:16.830Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -143,7 +175,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-12-01T23:56:57.020Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -159,9 +191,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-03T05:07:40.014Z"
+      "linkCheckedAt": "2026-12-04T05:59:53.302Z"
     },
     {
       "key": "comeet:supercom/46.00A:53.27A",
@@ -176,7 +208,7 @@
       "level": "Junior",
       "minYears": 1,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -192,7 +224,7 @@
       "level": "Senior+",
       "minYears": 8,
       "firstSeen": "2026-11-08T11:58:09.551Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -214,24 +246,6 @@
       "status": "open"
     },
     {
-      "key": "post:https://www.linkedin.com/posts/shahar-dgani-892a67223_%D7%9E%D7%A8%D7%A7%D7%95%D7%A8%D7%99-%D7%99%D7%A6%D7%90-%D7%9E%D7%A0%D7%A1%D7%99%D7%92%D7%94-%D7%95%D7%90%D7%A0%D7%97%D7%A0%D7%95-%D7%91%D7%97%D7%99%D7%A4%D7%95%D7%A9%D7%99%D7%9D-%D7%90%D7%97%D7%A8%D7%99-%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D-activity-7528427241911836673-dh7A",
-      "kind": "post",
-      "title": "Product Designer",
-      "company": "",
-      "author": "Shahar Dgani",
-      "location": "Israel",
-      "url": "https://www.linkedin.com/posts/shahar-dgani-892a67223_%D7%9E%D7%A8%D7%A7%D7%95%D7%A8%D7%99-%D7%99%D7%A6%D7%90-%D7%9E%D7%A0%D7%A1%D7%99%D7%92%D7%94-%D7%95%D7%90%D7%A0%D7%97%D7%A0%D7%95-%D7%91%D7%97%D7%99%D7%A4%D7%95%D7%A9%D7%99%D7%9D-%D7%90%D7%97%D7%A8%D7%99-%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D-activity-7528427241911836673-dh7A",
-      "postedAt": null,
-      "description": "מחפשים במקרה חוקר חולשות? ... באה עם רקע מעולם הביטחון ומתכנתת, אשמח לשוחח:) ... אתם מחפשים במקרה product designer? ... נשמע מעולה! יש משרות דאטה? ... היי אתם מחפשים ...",
-      "via": "פוסט ב-LinkedIn",
-      "source": "feed:google",
-      "level": "Mid",
-      "minYears": null,
-      "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-11-19T14:28:43.201Z",
-      "status": "open"
-    },
-    {
       "key": "comeet:guardio/57.000:18.571",
       "title": "Senior Product Designer",
       "location": "Tel-Aviv, Israel, Tel Aviv-Yafo, IL",
@@ -244,23 +258,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:dreamgroup/99.002:F2.D59",
-      "title": "Lead Product Designer",
-      "location": "Tel Aviv, Tel Aviv-Jaffa, IL",
-      "url": "https://www.comeet.com/jobs/dreamgroup/99.002/lead-product-designer/F2.D59",
-      "postedAt": "2026-11-10T21:54:01.000Z",
-      "remote": true,
-      "description": "Description\nEvery nation has data. Few can protect it. Fewer still can act on it.\n Dream is the sovereign AI and national cyber-defense company for governments.\n We help nations secure their most critical systems, connect fragmented information at a national scale, and turn their most sensitive data into decisions, all fully sovereign.\n This is more than a job. It's a Dream job, where you'll work at a global scale alongside some of the best AI researchers, cyber operators, and government experts in the world.\n We defend nations against the most advanced threats in the world with a national security suite that offers AI-native resilience against APTs with visibility, insights and mediation across Posture, CTI, and Detection & Response, all fully sovereign.\nThe Dream Job\nWe’re looking for a Product Design Lead who is passionate about crafting intuitive, conversational, and intelligent user experiences. As our most senior product designer, you’ll set the design vision, raise the bar for the whole team, and stay hands-on- shaping how users interact with AI, balancing the precision of technology with the nuance of human-centered design. This role reports to the Director of Product.\n If your team knows you as the designer who follows best practices but isn’t afraid to break conventions and invent smarter, more intuitive experiences—and who makes everyone around you better- this role is for you.\nThe Dream-Maker Responsibilities\n• Lead the product design vision and strategy, shaping intuitive, user-centered solutions in a data-rich environment. \n• Mentor, coach, and support the product designers on the team, providing regular feedback and guidance on craft, career growth, and day-to-day challenges. \n• Set and uphold the design quality bar through design reviews, critiques, and hands-on guidance across projects. \n• Drive the evolution of our design language to support intelligent systems, including suggestion flows and explainable AI patterns. \n• Translate complex workflows into accessible product experiences, and guide the team in doing the same. \n• Partner with product managers, engineers, analysts, and cyber researchers as design’s senior voice, helping shape roadmap and priorities. \n• Advocate for user trust and transparency in AI design, especially around decision-making, nudges, and personalization. \n• Present your work and the team’s work to senior stakeholders and leadership with clarity, storytelling, and rationale. \n• Own design outcomes from concept through execution to post-launch iteration, planning and prioritizing the team’s work and capacity. \n• Establish and refine design processes, including research, usability testing, and continuous iteration. \n• Own and scale the Design System, and help build a strong design culture. \n• Stay hands-on, personally taking on the most complex and strategic design challenges.\nThe Dream Skill Set\n• 6+ years of experience designing digital products end to end, including experience leading or mentoring designers \n• Proven track record of coaching and growing designers and setting a high bar for design quality \n• Strong portfolio showcasing UX thinking and refined UI execution \n• Proficiency in Figma and a deep grasp of design best practices. \n• Experience building and scaling design systems and component libraries. \n• Experience influencing product strategy and partnering with senior stakeholders, product managers, and engineering leads \n• Strong communication and collaboration skills, including the ability to give clear, constructive feedback \n• A proactive mindset and comfort with ambiguity and fast-paced, iterative work environments. \n• A fascination with how people interact with technology—especially emerging modalities like AI, predictive systems and complex data. \n• Strong storytelling skills—you can break down complex AI functionality into user-first, value-driven narratives. \n• BA/BS in Design, Visual Communication, or a related field. \n• Bonus if you’ve worked on cyber security products\nNever Stop Dreaming...\nIf you think this role doesn't fully match your skills but are eager to grow and break glass ceilings, we’d love to hear from you!\nRequirements\nnull",
-      "company": "Dream",
-      "source": "comeet:dreamgroup/99.002",
-      "level": "Senior+",
-      "minYears": 6,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -292,23 +290,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:integritylabs/43.009:E1.375",
-      "title": "Senior UI/UX Designer – R&D",
-      "location": "Tel Aviv, Tel Aviv, IL",
-      "url": "https://www.comeet.com/jobs/integritylabs/43.009/senior-uiux-designer--rd/E1.375",
-      "postedAt": "2026-11-04T12:28:09.000Z",
-      "remote": false,
-      "description": "Description\nWe build products used by intelligence and government agencies working on some of the toughest problems out there — national security, public safety, and counter-crime operations. Our platforms help analysts and operators surface, understand, and act on complex data, in environments where accuracy, speed, and trust aren’t optional. \n About the Role \n We’re growing our Product-UX team and looking for a Senior UX/UI Designer to join the team, working closely with Engineering inside a technical, hands-on R&D organization. \n Depth of systems thinking, speed of execution, and maturity of design judgment matter here — as does how well you collaborate with the rest of the team. \n We’re looking for someone who can translate complex, high-stakes investigative workflows into fast, clear, dependable interfaces, and who naturally uses modern AI tools to accelerate their design process. \n Responsibilities \n • Workflow & Information Architecture: Design intuitive, user-centered workflows and information architectures for complex, data-dense web applications. \n• End-to-End Design: Turn product specs and user needs into wireframes, user flows, high-fidelity mockups, and interactive prototypes in Figma. \n• Visual UI & Design System: Craft polished, consistent interfaces; maintain and evolve the design system and component library. \n• Customer Insights & Feedback: Gather user feedback through conversations and surveys; translate insights into design directions. \n• Cross-Functional Collaboration: Partner daily with Product and Engineering to shape both user-facing interfaces and system-level behaviors. \n• AI-Augmented Design: Use AI tools to accelerate design exploration and rapid iteration — generating concepts quickly, refining mockups to polish, and maintaining the design system efficiently. \n• Reducing Cognitive Load: Apply user-centered design principles to simplify complex workflows and reduce cognitive overload.\nRequirements\n• 5+ years of experience as a UX/UI Designer for web applications, with a proven track record on complex, technical products. \n• Strong Portfolio: demonstrating interaction design, information architecture, and strong visual/UI design on real, shipped products. \n• Design Tool Proficiency: Expert-level Figma (component systems, design systems, prototyping). \n• AI-Native Workflow: Daily, hands-on integration of AI tools (e.g., Claude, Figma AI, Copilot) into your professional design workflow. \n• Technical Literacy: Comfortable working with engineering teams on technical products. \n• Analytical Thinking: Able to turn ambiguous, fragmented data into clear, structured UI. \n• Communication: Excellent English communication skills, with the ability to explain design decisions clearly. \n Advantages (Nice to Have) \n • Domain experience in cybersecurity, intelligence, or defense. \n• B2B/B2G product experience. \n• Experience building complex, data-dense, analyst-facing tooling from scratch. \n Why Join Us? \n • High-Impact Mission: Work on meaningful problems where your design decisions affect public safety and security. \n• Technically Sharp Peers: Partner with a hands-on R&D team that understands the details and respects the craft of design. \n• Modern Workflow: AI tools are part of how we actually work day to day, freeing up time for deep problem-solving rather than busywork",
-      "company": "Integritylabs",
-      "source": "comeet:integritylabs/43.009",
-      "level": "Senior+",
-      "minYears": 5,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -324,7 +306,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -340,7 +322,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -356,7 +338,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -374,7 +356,7 @@
       "firstSeen": "2026-11-03T13:53:11.288Z",
       "lastSeen": "2026-11-30T16:59:40.355Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-03T05:07:40.014Z"
+      "linkCheckedAt": "2026-12-04T05:59:53.302Z"
     },
     {
       "key": "ashby:lemonade:7c2c925f-480d-40dc-bbeb-fd71065cd276",
@@ -389,7 +371,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -405,7 +387,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -421,7 +403,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -437,7 +419,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -453,7 +435,7 @@
       "level": "Junior",
       "minYears": 2,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -469,7 +451,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -485,7 +467,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -501,9 +483,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-03T05:07:40.014Z"
+      "linkCheckedAt": "2026-12-04T05:59:53.302Z"
     },
     {
       "key": "greenhouse:scaleops:4921333101",
@@ -518,7 +500,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -534,7 +516,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-04T05:59:53.302Z",
       "status": "open"
     },
     {
@@ -675,6 +657,26 @@
       "status": "closed",
       "closedReason": "not seen for a week",
       "closedAt": "2026-11-27T15:10:25.748Z"
+    },
+    {
+      "key": "post:https://www.linkedin.com/posts/shahar-dgani-892a67223_%D7%9E%D7%A8%D7%A7%D7%95%D7%A8%D7%99-%D7%99%D7%A6%D7%90-%D7%9E%D7%A0%D7%A1%D7%99%D7%92%D7%94-%D7%95%D7%90%D7%A0%D7%97%D7%A0%D7%95-%D7%91%D7%97%D7%99%D7%A4%D7%95%D7%A9%D7%99%D7%9D-%D7%90%D7%97%D7%A8%D7%99-%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D-activity-7528427241911836673-dh7A",
+      "kind": "post",
+      "title": "Product Designer",
+      "company": "",
+      "author": "Shahar Dgani",
+      "location": "Israel",
+      "url": "https://www.linkedin.com/posts/shahar-dgani-892a67223_%D7%9E%D7%A8%D7%A7%D7%95%D7%A8%D7%99-%D7%99%D7%A6%D7%90-%D7%9E%D7%A0%D7%A1%D7%99%D7%92%D7%94-%D7%95%D7%90%D7%A0%D7%97%D7%A0%D7%95-%D7%91%D7%97%D7%99%D7%A4%D7%95%D7%A9%D7%99%D7%9D-%D7%90%D7%97%D7%A8%D7%99-%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D-activity-7528427241911836673-dh7A",
+      "postedAt": null,
+      "description": "מחפשים במקרה חוקר חולשות? ... באה עם רקע מעולם הביטחון ומתכנתת, אשמח לשוחח:) ... אתם מחפשים במקרה product designer? ... נשמע מעולה! יש משרות דאטה? ... היי אתם מחפשים ...",
+      "via": "פוסט ב-LinkedIn",
+      "source": "feed:google",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-11-19T14:28:43.201Z",
+      "lastSeen": "2026-11-19T14:28:43.201Z",
+      "status": "closed",
+      "closedReason": "post older than two weeks",
+      "closedAt": "2026-12-04T05:59:53.302Z"
     },
     {
       "key": "comeet:classiq/F7.008:17.072",
@@ -1053,6 +1055,23 @@
       "status": "closed",
       "closedReason": "not seen for a week",
       "closedAt": "2026-11-15T12:48:03.124Z"
+    },
+    {
+      "key": "comeet:integritylabs/43.009:E1.375",
+      "title": "Senior UI/UX Designer – R&D",
+      "location": "Tel Aviv, Tel Aviv, IL",
+      "url": "https://www.comeet.com/jobs/integritylabs/43.009/senior-uiux-designer--rd/E1.375",
+      "postedAt": "2026-11-04T12:28:09.000Z",
+      "remote": false,
+      "description": "Description\nWe build products used by intelligence and government agencies working on some of the toughest problems out there — national security, public safety, and counter-crime operations. Our platforms help analysts and operators surface, understand, and act on complex data, in environments where accuracy, speed, and trust aren’t optional. \n About the Role \n We’re growing our Product-UX team and looking for a Senior UX/UI Designer to join the team, working closely with Engineering inside a technical, hands-on R&D organization. \n Depth of systems thinking, speed of execution, and maturity of design judgment matter here — as does how well you collaborate with the rest of the team. \n We’re looking for someone who can translate complex, high-stakes investigative workflows into fast, clear, dependable interfaces, and who naturally uses modern AI tools to accelerate their design process. \n Responsibilities \n • Workflow & Information Architecture: Design intuitive, user-centered workflows and information architectures for complex, data-dense web applications. \n• End-to-End Design: Turn product specs and user needs into wireframes, user flows, high-fidelity mockups, and interactive prototypes in Figma. \n• Visual UI & Design System: Craft polished, consistent interfaces; maintain and evolve the design system and component library. \n• Customer Insights & Feedback: Gather user feedback through conversations and surveys; translate insights into design directions. \n• Cross-Functional Collaboration: Partner daily with Product and Engineering to shape both user-facing interfaces and system-level behaviors. \n• AI-Augmented Design: Use AI tools to accelerate design exploration and rapid iteration — generating concepts quickly, refining mockups to polish, and maintaining the design system efficiently. \n• Reducing Cognitive Load: Apply user-centered design principles to simplify complex workflows and reduce cognitive overload.\nRequirements\n• 5+ years of experience as a UX/UI Designer for web applications, with a proven track record on complex, technical products. \n• Strong Portfolio: demonstrating interaction design, information architecture, and strong visual/UI design on real, shipped products. \n• Design Tool Proficiency: Expert-level Figma (component systems, design systems, prototyping). \n• AI-Native Workflow: Daily, hands-on integration of AI tools (e.g., Claude, Figma AI, Copilot) into your professional design workflow. \n• Technical Literacy: Comfortable working with engineering teams on technical products. \n• Analytical Thinking: Able to turn ambiguous, fragmented data into clear, structured UI. \n• Communication: Excellent English communication skills, with the ability to explain design decisions clearly. \n Advantages (Nice to Have) \n • Domain experience in cybersecurity, intelligence, or defense. \n• B2B/B2G product experience. \n• Experience building complex, data-dense, analyst-facing tooling from scratch. \n Why Join Us? \n • High-Impact Mission: Work on meaningful problems where your design decisions affect public safety and security. \n• Technically Sharp Peers: Partner with a hands-on R&D team that understands the details and respects the craft of design. \n• Modern Workflow: AI tools are part of how we actually work day to day, freeing up time for deep problem-solving rather than busywork",
+      "company": "Integritylabs",
+      "source": "comeet:integritylabs/43.009",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "status": "closed",
+      "closedAt": "2026-12-04T05:59:53.302Z"
     },
     {
       "key": "comeet:upwind/49.004:EB.37D",
