@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-05T14:26:22.580Z",
+  "runAt": "2026-12-06T14:28:14.736Z",
   "companies": [
     {
       "company": "365Scores",
@@ -23,7 +23,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "abra_rnd/15.007",
-      "total": 90,
+      "total": 87,
       "matches": 0
     },
     {
@@ -84,7 +84,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "appsflyer",
-      "total": 50,
+      "total": 49,
       "matches": 0
     },
     {
@@ -169,7 +169,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "catonetworks",
-      "total": 121,
+      "total": 120,
       "matches": 1
     },
     {
@@ -217,7 +217,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "Claroty/F2.004",
-      "total": 43,
+      "total": 42,
       "matches": 0
     },
     {
@@ -249,7 +249,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "cognyte/F2.009",
-      "total": 42,
+      "total": 40,
       "matches": 0
     },
     {
@@ -310,7 +310,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "cymulate",
-      "total": 8,
+      "total": 7,
       "matches": 0
     },
     {
@@ -326,7 +326,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "datarails",
-      "total": 9,
+      "total": 10,
       "matches": 0
     },
     {
@@ -358,7 +358,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "drivenets/72.006",
-      "total": 55,
+      "total": 56,
       "matches": 0
     },
     {
@@ -390,7 +390,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "eleoshealth",
-      "total": 17,
+      "total": 18,
       "matches": 0
     },
     {
@@ -432,7 +432,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "fiverr/60.002",
-      "total": 6,
+      "total": 7,
       "matches": 0
     },
     {
@@ -448,7 +448,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "forter",
-      "total": 22,
+      "total": 21,
       "matches": 0
     },
     {
@@ -456,7 +456,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "fullpath/54.002",
-      "total": 18,
+      "total": 17,
       "matches": 0
     },
     {
@@ -480,7 +480,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "global-e/62.002",
-      "total": 31,
+      "total": 30,
       "matches": 0
     },
     {
@@ -488,7 +488,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "gongio",
-      "total": 76,
+      "total": 77,
       "matches": 0
     },
     {
@@ -611,7 +611,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "jfrog",
-      "total": 85,
+      "total": 87,
       "matches": 0
     },
     {
@@ -635,7 +635,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "kelatechnologies/2A.007",
-      "total": 62,
+      "total": 63,
       "matches": 0
     },
     {
@@ -709,7 +709,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "medison/67.00A",
-      "total": 68,
+      "total": 67,
       "matches": 1
     },
     {
@@ -725,7 +725,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "mixtiles",
-      "total": 12,
+      "total": 11,
       "matches": 0
     },
     {
@@ -733,7 +733,7 @@
       "status": "ok",
       "ats": "lever_eu",
       "id": "mobileye",
-      "total": 176,
+      "total": 162,
       "matches": 0
     },
     {
@@ -759,7 +759,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "moonactive",
-      "total": 16,
+      "total": 15,
       "matches": 1
     },
     {
@@ -836,7 +836,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "nova/A5.007",
-      "total": 120,
+      "total": 116,
       "matches": 0
     },
     {
@@ -938,7 +938,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "payoneer",
-      "total": 102,
+      "total": 101,
       "matches": 0
     },
     {
@@ -962,7 +962,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "personetics/83.00a",
-      "total": 9,
+      "total": 8,
       "matches": 0
     },
     {
@@ -1024,7 +1024,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "quantummachines/D6.000",
-      "total": 89,
+      "total": 88,
       "matches": 0
     },
     {
@@ -1032,7 +1032,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "rapyd/73.00E",
-      "total": 12,
+      "total": 11,
       "matches": 0
     },
     {
@@ -1048,7 +1048,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "regulus/9A.00D",
-      "total": 22,
+      "total": 20,
       "matches": 0
     },
     {
@@ -1072,7 +1072,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "riskified",
-      "total": 47,
+      "total": 48,
       "matches": 0
     },
     {
@@ -1097,7 +1097,7 @@
       "status": "ok",
       "ats": "workday",
       "id": "salesforce/wd12/External_Career_Site",
-      "total": 68,
+      "total": 69,
       "matches": 0
     },
     {
@@ -1185,7 +1185,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "similarweb",
-      "total": 51,
+      "total": 48,
       "matches": 0
     },
     {
@@ -1201,7 +1201,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "snowflake",
-      "total": 398,
+      "total": 399,
       "matches": 0
     },
     {
@@ -1217,7 +1217,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "solaredge/71.00A",
-      "total": 96,
+      "total": 95,
       "matches": 0
     },
     {
@@ -1262,7 +1262,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "taboola",
-      "total": 30,
+      "total": 32,
       "matches": 0
     },
     {
@@ -1278,7 +1278,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "team8/61.003",
-      "total": 50,
+      "total": 49,
       "matches": 0
     },
     {
@@ -1302,7 +1302,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "transmitsecurity",
-      "total": 12,
+      "total": 11,
       "matches": 0
     },
     {
@@ -1326,7 +1326,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "unframe",
-      "total": 32,
+      "total": 34,
       "matches": 0
     },
     {
@@ -1390,7 +1390,7 @@
       "status": "ok",
       "ats": "lever",
       "id": "walkme",
-      "total": 28,
+      "total": 27,
       "matches": 1
     },
     {
@@ -1406,7 +1406,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "waterfall-security/C7.009",
-      "total": 6,
+      "total": 7,
       "matches": 0
     },
     {
@@ -1430,7 +1430,7 @@
       "status": "ok",
       "ats": "smartrecruiters",
       "id": "Wix2",
-      "total": 98,
+      "total": 95,
       "matches": 2
     },
     {
@@ -1464,16 +1464,14 @@
         "wscsports",
         "wsc-sports"
       ],
-      "errors": [
-        "workable:wsc-sports HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/wsc-sports?details=true"
-      ]
+      "errors": []
     },
     {
       "company": "Xsight Labs",
       "status": "ok",
       "ats": "comeet",
       "id": "xsightlabs/46.00C",
-      "total": 33,
+      "total": 34,
       "matches": 0
     },
     {
@@ -1482,9 +1480,7 @@
       "tried": [
         "yad2"
       ],
-      "errors": [
-        "workable:yad2 HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/yad2?details=true"
-      ]
+      "errors": []
     },
     {
       "company": "Yotpo",
@@ -1499,7 +1495,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "zenity/19.000",
-      "total": 34,
+      "total": 35,
       "matches": 0
     },
     {
@@ -1515,7 +1511,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "zipher/4B.00C",
-      "total": 15,
+      "total": 11,
       "matches": 1
     },
     {
@@ -1523,7 +1519,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "zyg/DA.006",
-      "total": 7,
+      "total": 8,
       "matches": 0
     },
     {
@@ -1555,10 +1551,51 @@
     },
     {
       "feed": "google",
-      "status": "error",
-      "error": "Invalid time value"
+      "status": "ok",
+      "total": 5,
+      "matches": 1,
+      "added": 1,
+      "duplicates": 0,
+      "notOnCompanyBoard": 0
     }
   ],
+  "googleSearches": 6,
+  "googleQueries": [
+    {
+      "q": "site:linkedin.com/jobs \"product designer\" Israel",
+      "results": 6,
+      "links": [
+        "https://il.linkedin.com/jobs/view/product-designer-%E2%80%93-tactical-gear-at-marom-dolphin-ltd-4495417163",
+        "https://www.linkedin.com/jobs/yume-toys-jobs-worldwide?f_C=69374209",
+        "https://www.linkedin.com/jobs/view/sterile-processing-technician-ii-at-aura-health-4497564287"
+      ]
+    },
+    {
+      "q": "site:linkedin.com/posts hiring \"product designer\" Israel",
+      "results": 10,
+      "links": [
+        "https://www.linkedin.com/posts/sykerem_dream-job-alert-were-hiring-for-team8s-activity-7534192615957786624-OKVh",
+        "https://www.linkedin.com/posts/picker-agrobotics_hiring-softwareengineer-robotics-activity-7533512488882171905-YtdB",
+        "https://www.linkedin.com/posts/rebeccakatzteboul_this-room-was-full-of-senior-operators-product-activity-7533104434168602624-FlMX"
+      ]
+    },
+    {
+      "q": "site:linkedin.com/posts (מגייסים OR מחפשים OR דרוש OR דרושה) (UX OR \"מעצב מוצר\" OR \"מעצבת מוצר\" OR \"product designer\")",
+      "results": 2,
+      "links": [
+        "https://www.linkedin.com/posts/dana-aviran-a36399103_cybersecurity-productmanagement-uxui-activity-7533468042727714817-lUCS",
+        "https://www.linkedin.com/posts/gal-shemesh-423121300_%D7%90%D7%97%D7%A8%D7%99-%D7%97%D7%9E%D7%99%D7%A9%D7%94-%D7%97%D7%95%D7%93%D7%A9%D7%99%D7%9D-%D7%91%D7%90%D7%9E%D7%A8%D7%99%D7%A7%D7%94-%D7%A9%D7%9B%D7%9C%D7%9C%D7%95-%D7%94%D7%AA%D7%A0%D7%93%D7%91%D7%95%D7%AA-%D7%91%D7%9E%D7%97%D7%A0%D7%94-activity-7533886238655733761-GupV"
+      ]
+    },
+    {
+      "q": "site:linkedin.com/jobs \"product designer\" \"Tel Aviv\"",
+      "results": 1,
+      "links": [
+        "https://www.linkedin.com/jobs/yume-toys-jobs-worldwide?f_C=69374209"
+      ]
+    }
+  ],
+  "newBoards": [],
   "manual": {
     "open": 0,
     "onBoard": 0,
@@ -1618,7 +1655,7 @@
     ],
     "feeds": [
       "secrettlv: ok +3 (dup 4)",
-      "google: error Invalid time value"
+      "google: ok +1 (dup 0)"
     ],
     "newBoards": [],
     "manual": {
@@ -1639,7 +1676,7 @@
     "newToday": 0
   },
   "logos": {
-    "checked": 4,
+    "checked": 28,
     "withLogo": 131,
     "withSiteOnly": 0,
     "total": 159

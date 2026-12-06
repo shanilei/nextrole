@@ -12,7 +12,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "armis": {
@@ -20,7 +20,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "atera": {
@@ -57,7 +57,7 @@
   },
   "axonius": {
     "name": "Axonius",
-    "checkedAt": "2026-12-05T14:26:22.580Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "error": "HTTP 429"
   },
   "attil": {
@@ -193,7 +193,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "datadog": {
@@ -241,7 +241,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "commit": {
@@ -249,7 +249,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "eleoshealth": {
@@ -257,7 +257,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "cyera": {
@@ -281,7 +281,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "drivenets": {
@@ -321,7 +321,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "crossriver": {
@@ -385,7 +385,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "hibob": {
@@ -393,7 +393,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "houzz": {
@@ -462,7 +462,7 @@
   },
   "lemonade": {
     "name": "Lemonade",
-    "checkedAt": "2026-12-05T14:26:22.580Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "error": "HTTP 404"
   },
   "lightricks": {
@@ -478,7 +478,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "lumana": {
@@ -486,7 +486,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "e": {
@@ -525,7 +525,7 @@
     "name": "Mobileye",
     "logo": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "guardio": {
@@ -541,7 +541,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "nanit": {
@@ -565,7 +565,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "infinidat": {
@@ -642,7 +642,7 @@
   },
   "rubrik": {
     "name": "Rubrik",
-    "checkedAt": "2026-12-05T14:26:22.580Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "error": "HTTP 403"
   },
   "scaleops": {
@@ -738,7 +738,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "wix": {
@@ -818,7 +818,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "onezerobank": {
@@ -858,7 +858,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "vastdata": {
@@ -927,7 +927,7 @@
   },
   "riskified": {
     "name": "Riskified",
-    "checkedAt": "2026-12-05T14:26:22.580Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "error": "HTTP 403"
   },
   "payoneer": {
@@ -959,7 +959,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "risecodes": {
@@ -1007,7 +1007,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "snyk": {
@@ -1015,7 +1015,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "sweetsecurity": {
@@ -1039,7 +1039,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "servicenow": {
@@ -1071,7 +1071,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "shortical": {
@@ -1119,7 +1119,7 @@
     "logo": null,
     "via": null,
     "site": null,
-    "checkedAt": "2026-11-29T14:19:16.830Z",
+    "checkedAt": "2026-12-06T14:28:14.736Z",
     "v": 2
   },
   "solaredge": {
