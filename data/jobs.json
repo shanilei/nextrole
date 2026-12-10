@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T19:01:34.095Z",
+  "updatedAt": "2026-12-10T20:56:27.395Z",
   "jobs": [
+    {
+      "key": "comeet:papayagaming/46.00B:DD.570",
+      "title": "Senior UI/UX Expert",
+      "location": "Tel-Aviv, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
+      "postedAt": "2026-12-10T10:33:37.000Z",
+      "remote": true,
+      "description": "Description\nAbout the Company \n Papaya is a leading skill-based mobile gaming company, bringing together fun, competition, and real rewards for millions of players worldwide. \n Driven by our vision to create one of the world’s most exciting player communities, we develop games powered by a large-scale B2C platform that supports tens of millions of daily tournaments and connects players around the world through social competitions. \n Located in the heart of Tel Aviv, we offer a fast-moving environment, culture of innovation, professional growth, and the opportunity to make a true impact. \n We are looking for a highly skilled, creative, and independent Senior UI/UX Expert to join our Design team. \n This role is for a hands-on designer with a strong gaming background, exceptional visual skills, and the ability to take full ownership of features from initial concept through final implementation.\nResponsibilities\n• Own end-to-end UI/UX design for game features, from ideation, user flows, and wireframes to polished visual designs and implementation. \n• Create engaging, intuitive, and visually compelling experiences for mobile games. \n• Work autonomously and collaborate directly with Product Managers, Game Designers, and Developers to define and deliver features. \n• Translate product requirements into effective UX solutions while maintaining a high level of visual quality. \n• Integrate AI-powered tools into daily workflows to accelerate ideation, asset creation, visual exploration, and production. \n• Create and refine high-quality UI assets, layouts, and visual elements using Figma, Photoshop, and AI tools. \n• Build scalable UI components and maintain consistency across features and game systems. \n• Collaborate with Art, Animation, and Development teams to ensure smooth implementation and production readiness. \n• Continuously identify opportunities to improve design quality, efficiency, and existing workflows. \n• Review implemented features and ensure the final experience meets design and usability standards.\nRequirements\n• Requirements \n• 5+ years of professional UI/UX design experience, with significant experience in mobile gaming. \n• Strong portfolio demonstrating exceptional UI design, UX thinking, and complete game features. \n• Expert-level proficiency in Figma and Adobe Photoshop. \n• Hands-on experience using generative AI tools as part of the creative and production workflow. \n• Proven ability to independently own and deliver complex features end-to-end. \n• Strong understanding of mobile gaming UX, player engagement, progression systems, and game interfaces. \n• Excellent visual design skills, including composition, typography, color, and attention to detail. \n• Experience collaborating directly with Product and Development teams. \n• Strong problem-solving skills, ownership mentality, and the ability to work independently in a fast-paced environment. \n Nice to Have \n • Experience with Unity UI workflows and implementation constraints. \n• Familiarity with motion design, animation, and interactive prototyping. \n• Experience in casual, social casino, or real-money gaming. \n• Experience building AI-assisted design workflows.",
+      "company": "Papaya Gaming",
+      "source": "comeet:papayagaming/46.00B",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-29T14:19:16.830Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
+      "status": "open"
+    },
     {
       "key": "linkedin:https://il.linkedin.com/jobs/view/quantitative-behavioral-ux-researcher-at-palo-alto-networks-4496487594",
       "title": "Quantitative & Behavioral UX Researcher",
@@ -30,7 +46,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -62,7 +78,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -78,7 +94,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -94,7 +110,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -110,7 +126,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -126,23 +142,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-26T15:23:40.694Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:papayagaming/46.00B:DD.570",
-      "title": "Senior UI/UX Expert",
-      "location": "Tel-Aviv, Tel Aviv-Yafo, IL",
-      "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
-      "postedAt": "2026-12-07T18:50:27.000Z",
-      "remote": true,
-      "description": "Description\nAbout the Company \n Papaya is a leading skill-based mobile gaming company, bringing together fun, competition, and real rewards for millions of players worldwide. \n Driven by our vision to create one of the world’s most exciting player communities, we develop games powered by a large-scale B2C platform that supports tens of millions of daily tournaments and connects players around the world through social competitions. \n Located in the heart of Tel Aviv, we offer a fast-moving environment, culture of innovation, professional growth, and the opportunity to make a true impact. \n We are looking for a highly skilled, creative, and independent Senior UI/UX Expert to join our Design team. \n This role is for a hands-on designer with a strong gaming background, exceptional visual skills, and the ability to take full ownership of features from initial concept through final implementation.\nResponsibilities\n• Own end-to-end UI/UX design for game features, from ideation, user flows, and wireframes to polished visual designs and implementation. \n• Create engaging, intuitive, and visually compelling experiences for mobile games. \n• Work autonomously and collaborate directly with Product Managers, Game Designers, and Developers to define and deliver features. \n• Translate product requirements into effective UX solutions while maintaining a high level of visual quality. \n• Integrate AI-powered tools into daily workflows to accelerate ideation, asset creation, visual exploration, and production. \n• Create and refine high-quality UI assets, layouts, and visual elements using Figma, Photoshop, and AI tools. \n• Build scalable UI components and maintain consistency across features and game systems. \n• Collaborate with Art, Animation, and Development teams to ensure smooth implementation and production readiness. \n• Continuously identify opportunities to improve design quality, efficiency, and existing workflows. \n• Review implemented features and ensure the final experience meets design and usability standards.\nRequirements\n• Requirements \n• 5+ years of professional UI/UX design experience, with significant experience in mobile gaming. \n• Strong portfolio demonstrating exceptional UI design, UX thinking, and complete game features. \n• Expert-level proficiency in Figma and Adobe Photoshop. \n• Hands-on experience using generative AI tools as part of the creative and production workflow. \n• Proven ability to independently own and deliver complex features end-to-end. \n• Strong understanding of mobile gaming UX, player engagement, progression systems, and game interfaces. \n• Excellent visual design skills, including composition, typography, color, and attention to detail. \n• Experience collaborating directly with Product and Development teams. \n• Strong problem-solving skills, ownership mentality, and the ability to work independently in a fast-paced environment. \n Nice to Have \n • Experience with Unity UI workflows and implementation constraints. \n• Familiarity with motion design, animation, and interactive prototyping. \n• Experience in casual, social casino, or real-money gaming. \n• Experience building AI-assisted design workflows.",
-      "company": "Papaya Gaming",
-      "source": "comeet:papayagaming/46.00B",
-      "level": "Senior+",
-      "minYears": 5,
-      "firstSeen": "2026-11-29T14:19:16.830Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -176,7 +176,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -208,9 +208,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-09T19:01:34.095Z"
+      "linkCheckedAt": "2026-12-10T20:56:27.395Z"
     },
     {
       "key": "smartrecruiters:Wix2:744000164755712",
@@ -225,7 +225,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -241,9 +241,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-09T19:01:34.095Z"
+      "linkCheckedAt": "2026-12-10T20:56:27.395Z"
     },
     {
       "key": "comeet:papayagaming/46.00B:68.479",
@@ -258,13 +258,13 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
       "key": "ashby:wonderful:610625dd-adcc-462d-9724-bc5409f56a55",
       "title": "Product Designer, Solutions & Apps",
-      "location": "Tel Aviv, Global / Israel",
+      "location": "Tel Aviv, HQ / Israel",
       "url": "https://jobs.ashbyhq.com/wonderful/610625dd-adcc-462d-9724-bc5409f56a55",
       "postedAt": "2026-12-01T10:28:28.914Z",
       "remote": false,
@@ -274,7 +274,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-12-01T23:56:57.020Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -290,9 +290,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-09T19:01:34.095Z"
+      "linkCheckedAt": "2026-12-10T20:56:27.395Z"
     },
     {
       "key": "comeet:supercom/46.00A:53.27A",
@@ -307,7 +307,7 @@
       "level": "Junior",
       "minYears": 1,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -323,23 +323,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
-      "status": "open"
-    },
-    {
-      "key": "linkedin:https://ca.linkedin.com/jobs/view/senior-user-experience-design-specialist-at-sap-4485841600",
-      "title": "Senior User Experience Design Specialist",
-      "company": "SAP - Jobs",
-      "location": "Israel",
-      "url": "https://ca.linkedin.com/jobs/view/senior-user-experience-design-specialist-at-sap-4485841600",
-      "postedAt": null,
-      "description": "Senior Product Designer – Web & App. Senior Product Designer – Web & App. Groupe Dynamite. Mont-Royal, Quebec, Canada 1 week ago. Senior Product Designer ...",
-      "via": "LinkedIn",
-      "source": "feed:google",
-      "level": "Senior+",
-      "minYears": null,
-      "firstSeen": "2026-11-07T11:46:14.512Z",
-      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -355,7 +339,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -371,7 +355,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -387,7 +371,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -403,7 +387,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -419,7 +403,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -435,7 +419,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -451,7 +435,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -467,7 +451,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -483,7 +467,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -499,7 +483,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -515,9 +499,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-09T19:01:34.095Z"
+      "linkCheckedAt": "2026-12-10T20:56:27.395Z"
     },
     {
       "key": "greenhouse:scaleops:4921333101",
@@ -532,7 +516,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -548,7 +532,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-09T19:01:34.095Z",
+      "lastSeen": "2026-12-10T20:56:27.395Z",
       "status": "open"
     },
     {
@@ -1070,6 +1054,24 @@
       "linkCheckedAt": "2026-11-23T16:03:59.591Z",
       "closedReason": "not seen for a week",
       "closedAt": "2026-11-24T15:56:06.956Z"
+    },
+    {
+      "key": "linkedin:https://ca.linkedin.com/jobs/view/senior-user-experience-design-specialist-at-sap-4485841600",
+      "title": "Senior User Experience Design Specialist",
+      "company": "SAP - Jobs",
+      "location": "Israel",
+      "url": "https://ca.linkedin.com/jobs/view/senior-user-experience-design-specialist-at-sap-4485841600",
+      "postedAt": null,
+      "description": "Senior Product Designer – Web & App. Senior Product Designer – Web & App. Groupe Dynamite. Mont-Royal, Quebec, Canada 1 week ago. Senior Product Designer ...",
+      "via": "LinkedIn",
+      "source": "feed:google",
+      "level": "Senior+",
+      "minYears": null,
+      "firstSeen": "2026-11-07T11:46:14.512Z",
+      "lastSeen": "2026-12-03T05:07:40.014Z",
+      "status": "closed",
+      "closedReason": "not seen for a week",
+      "closedAt": "2026-12-10T20:56:27.395Z"
     },
     {
       "key": "comeet:coralogix/06.004:3B.27F",
