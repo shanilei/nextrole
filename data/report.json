@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-11T22:01:57.319Z",
+  "runAt": "2026-12-12T20:48:17.741Z",
   "companies": [
     {
       "company": "365Scores",
@@ -169,7 +169,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "catonetworks",
-      "total": 117,
+      "total": 118,
       "matches": 1
     },
     {
@@ -318,7 +318,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "datadog",
-      "total": 404,
+      "total": 405,
       "matches": 0
     },
     {
@@ -358,7 +358,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "drivenets/72.006",
-      "total": 60,
+      "total": 61,
       "matches": 0
     },
     {
@@ -488,7 +488,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "gongio",
-      "total": 70,
+      "total": 69,
       "matches": 0
     },
     {
@@ -536,7 +536,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "honeybook",
-      "total": 5,
+      "total": 6,
       "matches": 0
     },
     {
@@ -611,7 +611,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "jfrog",
-      "total": 85,
+      "total": 88,
       "matches": 0
     },
     {
@@ -751,7 +751,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "mongodb",
-      "total": 451,
+      "total": 450,
       "matches": 0
     },
     {
@@ -772,7 +772,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "nanit",
-      "total": 5,
+      "total": 6,
       "matches": 0
     },
     {
@@ -788,7 +788,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "tripactions",
-      "total": 227,
+      "total": 222,
       "matches": 0
     },
     {
@@ -820,7 +820,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "nice",
-      "total": 151,
+      "total": 152,
       "matches": 0
     },
     {
@@ -938,7 +938,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "payoneer",
-      "total": 94,
+      "total": 93,
       "matches": 0
     },
     {
@@ -1097,7 +1097,7 @@
       "status": "ok",
       "ats": "workday",
       "id": "salesforce/wd12/External_Career_Site",
-      "total": 67,
+      "total": 70,
       "matches": 0
     },
     {
@@ -1201,7 +1201,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "snowflake",
-      "total": 412,
+      "total": 411,
       "matches": 0
     },
     {
@@ -1374,7 +1374,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "via",
-      "total": 179,
+      "total": 180,
       "matches": 0
     },
     {
@@ -1473,7 +1473,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "xsightlabs/46.00C",
-      "total": 32,
+      "total": 33,
       "matches": 0
     },
     {
@@ -1482,7 +1482,9 @@
       "tried": [
         "yad2"
       ],
-      "errors": []
+      "errors": [
+        "workable:yad2 HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/yad2?details=true"
+      ]
     },
     {
       "company": "Yotpo",
@@ -1554,10 +1556,10 @@
     {
       "feed": "google",
       "status": "ok",
-      "total": 8,
-      "matches": 5,
-      "added": 3,
-      "duplicates": 2,
+      "total": 13,
+      "matches": 7,
+      "added": 4,
+      "duplicates": 3,
       "notOnCompanyBoard": 0
     }
   ],
@@ -1587,6 +1589,33 @@
         "https://www.linkedin.com/jobs/town-web-design-jobs-worldwide?f_C=1439692",
         "https://www.linkedin.com/jobs/aintiram-web-tech-jobs-worldwide?f_C=75892940"
       ]
+    },
+    {
+      "q": "site:linkedin.com/posts (מגייסים OR מחפשים OR דרוש OR דרושה) (UX OR \"מעצב מוצר\" OR \"מעצבת מוצר\" OR \"product designer\")",
+      "results": 4,
+      "links": [
+        "https://www.linkedin.com/posts/technology-learning_%D7%94%D7%96%D7%93%D7%9E%D7%A0%D7%95%D7%AA-%D7%99%D7%99%D7%97%D7%95%D7%93%D7%99%D7%AA-%D7%9C%D7%94%D7%A9%D7%AA%D7%9C%D7%91-%D7%91%D7%9E%D7%A7%D7%95%D7%9D-%D7%A9%D7%94%D7%95%D7%90-%D7%94%D7%A8%D7%91%D7%94-%D7%99%D7%95%D7%AA%D7%A8-activity-7535623324383461376-PiUp",
+        "https://www.linkedin.com/posts/eranlevi_%D7%9E%D7%A8%D7%AA%D7%95%D7%9F%D7%97%D7%99%D7%A4%D7%94-%D7%91%D7%A0%D7%99%D7%99%D7%AA%D7%90%D7%AA%D7%A8%D7%99%D7%9D-ux-activity-7535313351552299008-xm7w",
+        "https://www.linkedin.com/posts/ramizdotbiz_ori-lior-product-leader-ai-and-b2b-saas-activity-7535346465892786176-y-IH"
+      ]
+    },
+    {
+      "q": "site:linkedin.com/jobs \"UI/UX designer\" OR \"UX/UI designer\" Israel",
+      "results": 4,
+      "links": [
+        "https://il.linkedin.com/jobs/view/senior-product-designer-at-hio-4496190663",
+        "https://www.linkedin.com/jobs/aintiram-web-tech-jobs-worldwide?f_C=75892940",
+        "https://fr.linkedin.com/jobs/view/staff-product-manager-at-jiga-4500411921"
+      ]
+    },
+    {
+      "q": "site:linkedin.com/jobs \"product designer\" \"Tel Aviv\"",
+      "results": 8,
+      "links": [
+        "https://il.linkedin.com/jobs/view/senior-product-designer-at-hio-4496190663",
+        "https://il.linkedin.com/jobs/view/full-stack-designer-%E2%80%93-creative-product-design-at-confidential-hiring-org-4498712017",
+        "https://il.linkedin.com/jobs/solaredge-technologies-jobs-kefar-sava?f_EA=true"
+      ]
     }
   ],
   "newBoards": [],
@@ -1597,7 +1626,7 @@
     "unverified": 6
   },
   "probe": {
-    "tried": 0,
+    "tried": 2,
     "found": []
   },
   "linkCheck": {
@@ -1649,7 +1678,7 @@
     ],
     "feeds": [
       "secrettlv: ok +4 (dup 1)",
-      "google: ok +3 (dup 2)"
+      "google: ok +4 (dup 3)"
     ],
     "newBoards": [],
     "manual": {
@@ -1659,15 +1688,15 @@
       "unverified": 6
     },
     "probe": {
-      "tried": 0,
+      "tried": 2,
       "found": []
     },
     "linkCheck": {
       "checked": 10,
       "closed": []
     },
-    "openJobs": 33,
-    "newToday": 0
+    "openJobs": 35,
+    "newToday": 2
   },
   "logos": {
     "checked": 4,

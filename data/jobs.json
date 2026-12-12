@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-11T22:01:57.319Z",
+  "updatedAt": "2026-12-12T20:48:17.741Z",
   "jobs": [
+    {
+      "key": "linkedin:https://www.linkedin.com/jobs/view/director-product-design-at-crowdstrike-4499184560",
+      "title": "Director, Product Design",
+      "company": "CrowdStrike — Austin, TX",
+      "location": "Israel",
+      "url": "https://www.linkedin.com/jobs/view/director-product-design-at-crowdstrike-4499184560",
+      "postedAt": null,
+      "description": "You'll take on three design managers and about 40 designers across North America, Europe and Israel. ... Lead Product Designer – Personalization & AI Experiences.",
+      "via": "LinkedIn",
+      "source": "feed:google",
+      "level": "Senior+",
+      "minYears": null,
+      "firstSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "status": "open"
+    },
+    {
+      "key": "linkedin:https://www.linkedin.com/jobs/view/senior-product-designer-at-pi-security-4490558995",
+      "title": "Senior Product Designer",
+      "company": "Pi Security — San Francisco, CA",
+      "location": "Israel",
+      "url": "https://www.linkedin.com/jobs/view/senior-product-designer-at-pi-security-4490558995",
+      "postedAt": null,
+      "description": "Senior Product Designer. Pi Security San Francisco, CA. 3 weeks ago 82 ... Tel Aviv. You'll own complex, technical problems from initial framing ...",
+      "via": "LinkedIn",
+      "source": "feed:google",
+      "level": "Senior+",
+      "minYears": null,
+      "firstSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "status": "open"
+    },
     {
       "key": "comeet:papayagaming/46.00B:DD.570",
       "title": "Senior UI/UX Expert",
@@ -14,7 +46,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-29T14:19:16.830Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -46,7 +78,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -78,7 +110,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -94,7 +126,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -126,7 +158,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -142,7 +174,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-26T15:23:40.694Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -176,7 +208,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -208,9 +240,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-11T22:01:57.319Z"
+      "linkCheckedAt": "2026-12-12T20:48:17.741Z"
     },
     {
       "key": "smartrecruiters:Wix2:744000164755712",
@@ -225,7 +257,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -241,9 +273,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-11T22:01:57.319Z"
+      "linkCheckedAt": "2026-12-12T20:48:17.741Z"
     },
     {
       "key": "comeet:papayagaming/46.00B:68.479",
@@ -258,7 +290,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -274,7 +306,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-12-01T23:56:57.020Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -290,9 +322,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-11T22:01:57.319Z"
+      "linkCheckedAt": "2026-12-12T20:48:17.741Z"
     },
     {
       "key": "comeet:supercom/46.00A:53.27A",
@@ -307,7 +339,7 @@
       "level": "Junior",
       "minYears": 1,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -323,7 +355,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -339,7 +371,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -355,7 +387,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -371,7 +403,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -387,7 +419,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -403,7 +435,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -419,7 +451,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -435,7 +467,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -451,7 +483,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -467,7 +499,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -483,7 +515,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -499,9 +531,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-11T22:01:57.319Z"
+      "linkCheckedAt": "2026-12-12T20:48:17.741Z"
     },
     {
       "key": "greenhouse:scaleops:4921333101",
@@ -516,7 +548,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
@@ -532,7 +564,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-11T22:01:57.319Z",
+      "lastSeen": "2026-12-12T20:48:17.741Z",
       "status": "open"
     },
     {
