@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-12T20:48:17.741Z",
+  "updatedAt": "2026-12-13T19:58:52.867Z",
   "jobs": [
+    {
+      "key": "linkedin:https://il.linkedin.com/jobs/view/product-designer-at-scaleops-4488859947",
+      "title": "Product Designer‏ ב ‏ScaleOps‏",
+      "company": "‏Tel Aviv-Yafo",
+      "location": "Israel",
+      "url": "https://il.linkedin.com/jobs/view/product-designer-at-scaleops-4488859947",
+      "postedAt": null,
+      "description": "להגיש מועמדות ב ‏Product Designer‏ ‏ScaleOps‏ ‏Tel Aviv-Yafo‏. ‏משרה מלאה בכירות בינונית‏ תפקיד. ראה תחומי אחריות, כישורים ומשרות דומות ב-LinkedIn.",
+      "via": "LinkedIn",
+      "source": "feed:google",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:papayagaming/46.00B:DD.570",
+      "title": "Senior UI/UX Expert",
+      "location": "Tel-Aviv, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
+      "postedAt": "2026-12-13T15:46:35.000Z",
+      "remote": true,
+      "description": "Description\nAbout the Company \n Papaya is a leading skill-based mobile gaming company, bringing together fun, competition, and real rewards for millions of players worldwide. \n Driven by our vision to create one of the world’s most exciting player communities, we develop games powered by a large-scale B2C platform that supports tens of millions of daily tournaments and connects players around the world through social competitions. \n Located in the heart of Tel Aviv, we offer a fast-moving environment, culture of innovation, professional growth, and the opportunity to make a true impact. \n We are looking for a highly skilled, creative, and independent Senior UI/UX Expert to join our Design team. \n This role is for a hands-on designer with a strong gaming background, exceptional visual skills, and the ability to take full ownership of features from initial concept through final implementation.\nResponsibilities\n• Own end-to-end UI/UX design for game features, from ideation, user flows, and wireframes to polished visual designs and implementation. \n• Create engaging, intuitive, and visually compelling experiences for mobile games. \n• Work autonomously and collaborate directly with Product Managers, Game Designers, and Developers to define and deliver features. \n• Translate product requirements into effective UX solutions while maintaining a high level of visual quality. \n• Integrate AI-powered tools into daily workflows to accelerate ideation, asset creation, visual exploration, and production. \n• Create and refine high-quality UI assets, layouts, and visual elements using Figma, Photoshop, and AI tools. \n• Build scalable UI components and maintain consistency across features and game systems. \n• Collaborate with Art, Animation, and Development teams to ensure smooth implementation and production readiness. \n• Continuously identify opportunities to improve design quality, efficiency, and existing workflows. \n• Review implemented features and ensure the final experience meets design and usability standards.\nRequirements\n• Requirements \n• 5+ years of professional UI/UX design experience, with significant experience in mobile gaming. \n• Strong portfolio demonstrating exceptional UI design, UX thinking, and complete game features. \n• Expert-level proficiency in Figma and Adobe Photoshop. \n• Hands-on experience using generative AI tools as part of the creative and production workflow. \n• Proven ability to independently own and deliver complex features end-to-end. \n• Strong understanding of mobile gaming UX, player engagement, progression systems, and game interfaces. \n• Excellent visual design skills, including composition, typography, color, and attention to detail. \n• Experience collaborating directly with Product and Development teams. \n• Strong problem-solving skills, ownership mentality, and the ability to work independently in a fast-paced environment. \n Nice to Have \n • Experience with Unity UI workflows and implementation constraints. \n• Familiarity with motion design, animation, and interactive prototyping. \n• Experience in casual, social casino, or real-money gaming. \n• Experience building AI-assisted design workflows.",
+      "company": "Papaya Gaming",
+      "source": "comeet:papayagaming/46.00B",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-29T14:19:16.830Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:supercom/46.00A:53.27A",
+      "title": "Junior Product Designer",
+      "location": "Tel Aviv, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/supercom/46.00A/junior-product-designer/53.27A",
+      "postedAt": "2026-12-13T14:33:20.000Z",
+      "remote": true,
+      "description": "Description\nSuperCom (NASDAQ: SPCB) is a trusted name in advanced tracking, identification, and security solutions since 1988. We deliver multi-disciplinary solutions that combine hardware, software, communications, and cloud-based platforms in the fields of secure identity, public safety, and smart monitoring. \n We are looking for a highly motivated, detail-oriented, and eager-to-learn Junior Product Designer to join our team. In this role, you will help design SuperCom’s next-generation web and mobile products for the electronic-monitoring domain. You will focus on creating clear and intuitive user experiences while supporting product activities-- from defining requirements to guiding features through development. \n Responsibilities: \n • Design user flows, wireframes, prototypes, and polished interfaces for web and mobile products. \n• Translate complex workflows and data into simple, user-friendly experiences. \n• Collaborate with product managers, developers, QA engineers, and other stakeholders throughout the product lifecycle. \n• Present design concepts and refine solutions based on user and stakeholder feedback. \n• Contribute to design systems and ensure consistency across products. \n• Support implementation by preparing design specifications and reviewing developed features. \n• Translate user and business needs into clear requirements, user stories, and acceptance criteria. \n• Help prioritize product needs, clarify requirements, and track features during development. \n• Participate in sprint planning, product reviews, and other Agile activities.\nRequirements\n• 1-2 years of experience in product design, UI/UX, or a related role. \n• A portfolio demonstrating design thinking, problem-solving, and work on web or mobile products. \n• Strong understanding of user-centered design, interaction design, visual hierarchy, and responsive design. \n• Experience creating user flows, wireframes, prototypes, and high-quality interfaces. \n• Familiarity with Agile methodologies, product requirements, and user stories. \n• Strong communication, collaboration, organization, and attention to detail. \n• Excellent written and spoken English. \n• Experience using AI tools as part of the product-design process - an advantage \n• Experience with B2B, data-rich, mobile, or IoT products - an advantage \n• Familiarity with design systems, accessibility, and usability testing - an advantage \n• Experience with Jira, Confluence, or similar collaboration tools - an advantage \n• Experience working closely with software development and QA teams - an advantage",
+      "company": "SuperCom",
+      "source": "comeet:supercom/46.00A",
+      "level": "Junior",
+      "minYears": 1,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "status": "open"
+    },
     {
       "key": "linkedin:https://www.linkedin.com/jobs/view/director-product-design-at-crowdstrike-4499184560",
       "title": "Director, Product Design",
@@ -30,23 +78,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-12T20:48:17.741Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:papayagaming/46.00B:DD.570",
-      "title": "Senior UI/UX Expert",
-      "location": "Tel-Aviv, Tel Aviv-Yafo, IL",
-      "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
-      "postedAt": "2026-12-10T10:33:37.000Z",
-      "remote": true,
-      "description": "Description\nAbout the Company \n Papaya is a leading skill-based mobile gaming company, bringing together fun, competition, and real rewards for millions of players worldwide. \n Driven by our vision to create one of the world’s most exciting player communities, we develop games powered by a large-scale B2C platform that supports tens of millions of daily tournaments and connects players around the world through social competitions. \n Located in the heart of Tel Aviv, we offer a fast-moving environment, culture of innovation, professional growth, and the opportunity to make a true impact. \n We are looking for a highly skilled, creative, and independent Senior UI/UX Expert to join our Design team. \n This role is for a hands-on designer with a strong gaming background, exceptional visual skills, and the ability to take full ownership of features from initial concept through final implementation.\nResponsibilities\n• Own end-to-end UI/UX design for game features, from ideation, user flows, and wireframes to polished visual designs and implementation. \n• Create engaging, intuitive, and visually compelling experiences for mobile games. \n• Work autonomously and collaborate directly with Product Managers, Game Designers, and Developers to define and deliver features. \n• Translate product requirements into effective UX solutions while maintaining a high level of visual quality. \n• Integrate AI-powered tools into daily workflows to accelerate ideation, asset creation, visual exploration, and production. \n• Create and refine high-quality UI assets, layouts, and visual elements using Figma, Photoshop, and AI tools. \n• Build scalable UI components and maintain consistency across features and game systems. \n• Collaborate with Art, Animation, and Development teams to ensure smooth implementation and production readiness. \n• Continuously identify opportunities to improve design quality, efficiency, and existing workflows. \n• Review implemented features and ensure the final experience meets design and usability standards.\nRequirements\n• Requirements \n• 5+ years of professional UI/UX design experience, with significant experience in mobile gaming. \n• Strong portfolio demonstrating exceptional UI design, UX thinking, and complete game features. \n• Expert-level proficiency in Figma and Adobe Photoshop. \n• Hands-on experience using generative AI tools as part of the creative and production workflow. \n• Proven ability to independently own and deliver complex features end-to-end. \n• Strong understanding of mobile gaming UX, player engagement, progression systems, and game interfaces. \n• Excellent visual design skills, including composition, typography, color, and attention to detail. \n• Experience collaborating directly with Product and Development teams. \n• Strong problem-solving skills, ownership mentality, and the ability to work independently in a fast-paced environment. \n Nice to Have \n • Experience with Unity UI workflows and implementation constraints. \n• Familiarity with motion design, animation, and interactive prototyping. \n• Experience in casual, social casino, or real-money gaming. \n• Experience building AI-assisted design workflows.",
-      "company": "Papaya Gaming",
-      "source": "comeet:papayagaming/46.00B",
-      "level": "Senior+",
-      "minYears": 5,
-      "firstSeen": "2026-11-29T14:19:16.830Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -78,7 +110,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -110,7 +142,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -126,7 +158,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -158,7 +190,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -174,7 +206,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-26T15:23:40.694Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -208,7 +240,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -240,9 +272,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-12T20:48:17.741Z"
+      "linkCheckedAt": "2026-12-13T19:58:52.867Z"
     },
     {
       "key": "smartrecruiters:Wix2:744000164755712",
@@ -257,7 +289,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -273,9 +305,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-12T20:48:17.741Z"
+      "linkCheckedAt": "2026-12-13T19:58:52.867Z"
     },
     {
       "key": "comeet:papayagaming/46.00B:68.479",
@@ -290,7 +322,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -306,7 +338,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-12-01T23:56:57.020Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -322,25 +354,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-12T20:48:17.741Z"
-    },
-    {
-      "key": "comeet:supercom/46.00A:53.27A",
-      "title": "Junior Product Designer",
-      "location": "Tel Aviv, Tel Aviv-Yafo, IL",
-      "url": "https://www.comeet.com/jobs/supercom/46.00A/junior-product-designer/53.27A",
-      "postedAt": "2026-11-29T14:58:14.000Z",
-      "remote": true,
-      "description": "Description\nSuperCom (NASDAQ: SPCB) is a trusted name in advanced tracking, identification, and security solutions since 1988. We deliver multi-disciplinary solutions that combine hardware, software, communications, and cloud-based platforms in the fields of secure identity, public safety, and smart monitoring. \n We are looking for a highly motivated, detail-oriented, and eager-to-learn Junior Product Designer to join our team. In this role, you will help design SuperCom’s next-generation web and mobile products for the electronic-monitoring domain. You will focus on creating clear and intuitive user experiences while supporting product activities-- from defining requirements to guiding features through development. \n Responsibilities: \n • Design user flows, wireframes, prototypes, and polished interfaces for web and mobile products. \n• Translate complex workflows and data into simple, user-friendly experiences. \n• Collaborate with product managers, developers, QA engineers, and other stakeholders throughout the product lifecycle. \n• Present design concepts and refine solutions based on user and stakeholder feedback. \n• Contribute to design systems and ensure consistency across products. \n• Support implementation by preparing design specifications and reviewing developed features. \n• Translate user and business needs into clear requirements, user stories, and acceptance criteria. \n• Help prioritize product needs, clarify requirements, and track features during development. \n• Participate in sprint planning, product reviews, and other Agile activities.\nRequirements\n• 1-2 years of experience in product design, UI/UX, or a related role. \n• A portfolio demonstrating design thinking, problem-solving, and work on web or mobile products. \n• Strong understanding of user-centered design, interaction design, visual hierarchy, and responsive design. \n• Experience creating user flows, wireframes, prototypes, and high-quality interfaces. \n• Familiarity with Agile methodologies, product requirements, and user stories. \n• Strong communication, collaboration, organization, and attention to detail. \n• Excellent written and spoken English. \n• Experience using AI tools as part of the product-design process - an advantage \n• Experience with B2B, data-rich, mobile, or IoT products - an advantage \n• Familiarity with design systems, accessibility, and usability testing - an advantage \n• Experience with Jira, Confluence, or similar collaboration tools - an advantage \n• Experience working closely with software development and QA teams - an advantage",
-      "company": "SuperCom",
-      "source": "comeet:supercom/46.00A",
-      "level": "Junior",
-      "minYears": 1,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
-      "status": "open"
+      "linkCheckedAt": "2026-12-13T19:58:52.867Z"
     },
     {
       "key": "comeet:guardio/57.000:18.571",
@@ -355,7 +371,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -371,7 +387,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -387,7 +403,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -403,7 +419,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -419,7 +435,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -435,7 +451,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -451,7 +467,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -467,7 +483,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -483,7 +499,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -499,7 +515,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -515,7 +531,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -531,9 +547,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-12T20:48:17.741Z"
+      "linkCheckedAt": "2026-12-13T19:58:52.867Z"
     },
     {
       "key": "greenhouse:scaleops:4921333101",
@@ -548,7 +564,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
@@ -564,7 +580,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-12T20:48:17.741Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
       "status": "open"
     },
     {
