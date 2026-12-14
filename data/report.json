@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-13T19:58:52.867Z",
+  "runAt": "2026-12-14T22:47:29.720Z",
   "companies": [
     {
       "company": "365Scores",
@@ -23,7 +23,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "abra_rnd/15.007",
-      "total": 89,
+      "total": 88,
       "matches": 0
     },
     {
@@ -84,7 +84,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "appsflyer",
-      "total": 44,
+      "total": 47,
       "matches": 0
     },
     {
@@ -169,7 +169,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "catonetworks",
-      "total": 119,
+      "total": 116,
       "matches": 1
     },
     {
@@ -185,7 +185,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "ceva/76.005",
-      "total": 29,
+      "total": 28,
       "matches": 0
     },
     {
@@ -201,7 +201,7 @@
       "status": "ok",
       "ats": "smartrecruiters",
       "id": "CheckPointSoftwareTechnologies2",
-      "total": 244,
+      "total": 247,
       "matches": 0
     },
     {
@@ -217,7 +217,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "Claroty/F2.004",
-      "total": 44,
+      "total": 45,
       "matches": 0
     },
     {
@@ -225,7 +225,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "classiq/F7.008",
-      "total": 23,
+      "total": 22,
       "matches": 0
     },
     {
@@ -249,7 +249,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "cognyte/F2.009",
-      "total": 38,
+      "total": 37,
       "matches": 0
     },
     {
@@ -257,7 +257,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "comm-it/76.008",
-      "total": 134,
+      "total": 131,
       "matches": 0
     },
     {
@@ -265,7 +265,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "connecteam",
-      "total": 88,
+      "total": 89,
       "matches": 0
     },
     {
@@ -294,18 +294,15 @@
     },
     {
       "company": "CrowdStrike",
-      "status": "ok",
-      "ats": "workday",
-      "id": "crowdstrike/wd5/crowdstrikecareers",
-      "total": 17,
-      "matches": 0
+      "status": "error",
+      "error": "HTTP 429 for workday crowdstrike/wd5/crowdstrikecareers"
     },
     {
       "company": "Cyera",
       "status": "ok",
       "ats": "comeet",
       "id": "cyera/17.008",
-      "total": 220,
+      "total": 233,
       "matches": 0
     },
     {
@@ -321,7 +318,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "datadog",
-      "total": 405,
+      "total": 400,
       "matches": 0
     },
     {
@@ -353,7 +350,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "dreamgroup/99.002",
-      "total": 39,
+      "total": 37,
       "matches": 1
     },
     {
@@ -385,7 +382,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "earnix/93.00B",
-      "total": 27,
+      "total": 28,
       "matches": 0
     },
     {
@@ -393,7 +390,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "eleoshealth",
-      "total": 14,
+      "total": 15,
       "matches": 0
     },
     {
@@ -406,7 +403,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "exodigo/89.005",
-      "total": 21,
+      "total": 22,
       "matches": 0
     },
     {
@@ -451,7 +448,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "forter",
-      "total": 22,
+      "total": 21,
       "matches": 0
     },
     {
@@ -491,7 +488,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "gongio",
-      "total": 69,
+      "total": 70,
       "matches": 0
     },
     {
@@ -614,7 +611,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "jfrog",
-      "total": 86,
+      "total": 91,
       "matches": 0
     },
     {
@@ -622,7 +619,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "jifiti/47.005",
-      "total": 3,
+      "total": 2,
       "matches": 0
     },
     {
@@ -630,7 +627,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "kaltura/E2.00D",
-      "total": 30,
+      "total": 28,
       "matches": 0
     },
     {
@@ -638,7 +635,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "kelatechnologies/2A.007",
-      "total": 62,
+      "total": 59,
       "matches": 0
     },
     {
@@ -651,7 +648,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "lemonade",
-      "total": 46,
+      "total": 49,
       "matches": 2
     },
     {
@@ -691,7 +688,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "majesticlabs/AA.004",
-      "total": 29,
+      "total": 30,
       "matches": 0
     },
     {
@@ -712,7 +709,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "medison/67.00A",
-      "total": 74,
+      "total": 79,
       "matches": 0
     },
     {
@@ -736,7 +733,7 @@
       "status": "ok",
       "ats": "lever_eu",
       "id": "mobileye",
-      "total": 163,
+      "total": 166,
       "matches": 0
     },
     {
@@ -791,7 +788,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "tripactions",
-      "total": 221,
+      "total": 219,
       "matches": 0
     },
     {
@@ -807,7 +804,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "nayax/13.009",
-      "total": 32,
+      "total": 33,
       "matches": 0
     },
     {
@@ -823,7 +820,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "nice",
-      "total": 151,
+      "total": 160,
       "matches": 0
     },
     {
@@ -893,7 +890,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "orcasecurity",
-      "total": 15,
+      "total": 14,
       "matches": 0
     },
     {
@@ -925,15 +922,15 @@
       "status": "ok",
       "ats": "comeet",
       "id": "papayagaming/46.00B",
-      "total": 14,
-      "matches": 3
+      "total": 13,
+      "matches": 2
     },
     {
       "company": "Papaya Global",
       "status": "ok",
       "ats": "comeet",
       "id": "papayaglobal/16.005",
-      "total": 36,
+      "total": 34,
       "matches": 0
     },
     {
@@ -949,7 +946,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "pentera/C5.00D",
-      "total": 35,
+      "total": 34,
       "matches": 0
     },
     {
@@ -989,8 +986,8 @@
       "status": "ok",
       "ats": "comeet",
       "id": "play_perfect/69.001",
-      "total": 8,
-      "matches": 0
+      "total": 10,
+      "matches": 1
     },
     {
       "company": "Playtika",
@@ -1027,7 +1024,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "quantummachines/D6.000",
-      "total": 87,
+      "total": 88,
       "matches": 0
     },
     {
@@ -1051,7 +1048,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "regulus/9A.00D",
-      "total": 20,
+      "total": 19,
       "matches": 0
     },
     {
@@ -1075,7 +1072,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "riskified",
-      "total": 49,
+      "total": 48,
       "matches": 0
     },
     {
@@ -1092,7 +1089,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "rubrik",
-      "total": 229,
+      "total": 227,
       "matches": 0
     },
     {
@@ -1100,7 +1097,7 @@
       "status": "ok",
       "ats": "workday",
       "id": "salesforce/wd12/External_Career_Site",
-      "total": 70,
+      "total": 71,
       "matches": 0
     },
     {
@@ -1108,7 +1105,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "saltsecurity",
-      "total": 16,
+      "total": 15,
       "matches": 0
     },
     {
@@ -1124,7 +1121,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "scaleops",
-      "total": 56,
+      "total": 59,
       "matches": 1
     },
     {
@@ -1132,7 +1129,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "sedric/0A.00F",
-      "total": 5,
+      "total": 4,
       "matches": 0
     },
     {
@@ -1180,7 +1177,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "silverfort/54.007",
-      "total": 27,
+      "total": 26,
       "matches": 0
     },
     {
@@ -1204,7 +1201,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "snowflake",
-      "total": 411,
+      "total": 403,
       "matches": 0
     },
     {
@@ -1220,7 +1217,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "solaredge/71.00A",
-      "total": 93,
+      "total": 91,
       "matches": 0
     },
     {
@@ -1252,7 +1249,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "sysaid/43.00A",
-      "total": 7,
+      "total": 6,
       "matches": 0
     },
     {
@@ -1265,7 +1262,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "taboola",
-      "total": 23,
+      "total": 24,
       "matches": 0
     },
     {
@@ -1297,7 +1294,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "torq",
-      "total": 37,
+      "total": 41,
       "matches": 0
     },
     {
@@ -1305,7 +1302,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "transmitsecurity",
-      "total": 12,
+      "total": 11,
       "matches": 0
     },
     {
@@ -1329,7 +1326,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "unframe",
-      "total": 31,
+      "total": 32,
       "matches": 0
     },
     {
@@ -1353,7 +1350,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "uveye/92.00F",
-      "total": 18,
+      "total": 17,
       "matches": 0
     },
     {
@@ -1377,7 +1374,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "via",
-      "total": 180,
+      "total": 176,
       "matches": 0
     },
     {
@@ -1393,7 +1390,7 @@
       "status": "ok",
       "ats": "lever",
       "id": "walkme",
-      "total": 37,
+      "total": 36,
       "matches": 1
     },
     {
@@ -1441,7 +1438,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "wizinc",
-      "total": 86,
+      "total": 79,
       "matches": 1
     },
     {
@@ -1449,7 +1446,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "wonderful",
-      "total": 136,
+      "total": 134,
       "matches": 1
     },
     {
@@ -1524,7 +1521,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "zyg/DA.006",
-      "total": 9,
+      "total": 10,
       "matches": 0
     },
     {
@@ -1557,9 +1554,9 @@
     {
       "feed": "google",
       "status": "ok",
-      "total": 14,
-      "matches": 8,
-      "added": 4,
+      "total": 15,
+      "matches": 9,
+      "added": 5,
       "duplicates": 4,
       "notOnCompanyBoard": 0
     }
@@ -1577,16 +1574,14 @@
     },
     {
       "q": "site:linkedin.com/posts hiring \"product designer\" Israel",
-      "results": 10,
+      "results": 1,
       "links": [
-        "https://www.linkedin.com/posts/oren-bar_nuvei-hiring-fintech-activity-7536373881012400128-3sTa",
-        "https://www.linkedin.com/posts/karine-sarah-or-171a5713_opentowork-productmanager-technicalproductmanager-activity-7537054052048646144-ySR_",
-        "https://www.linkedin.com/posts/borellichristian_careers-activity-7535745067026677761-lsjv"
+        "https://www.linkedin.com/posts/frederick-ng_o-1-visa-activity-7536143530075770880-13ZE"
       ]
     },
     {
       "q": "site:linkedin.com/jobs \"UX designer\" Israel",
-      "results": 7,
+      "results": 8,
       "links": [
         "https://il.linkedin.com/jobs/view/senior-product-designer-at-hio-4496190663",
         "https://www.linkedin.com/jobs/design-with-alice-k-jobs-worldwide?f_C=35591787",
@@ -1597,18 +1592,18 @@
       "q": "site:linkedin.com/posts (מגייסים OR מחפשים OR דרוש OR דרושה) (UX OR \"מעצב מוצר\" OR \"מעצבת מוצר\" OR \"product designer\")",
       "results": 3,
       "links": [
-        "https://www.linkedin.com/posts/marinarudinsky_%D7%9C%D7%97%D7%91%D7%A8%D7%99-%D7%94%D7%91%D7%99%D7%9C%D7%93%D7%A8%D7%99%D7%9D-%D7%94%D7%96%D7%93%D7%9E%D7%A0%D7%95%D7%AA-%D7%9E%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%AA-%D7%9E%D7%9E%D7%A9-%D7%95%D7%92%D7%9D-activity-7535670681003532289-3B1e",
+        "https://www.linkedin.com/posts/liel-strauch_%D7%90%D7%A0%D7%97%D7%A0%D7%95-%D7%9E%D7%92%D7%99%D7%99%D7%A1%D7%99%D7%9D-senior-product-manager-%D7%9C-ocean-activity-7537879089706057728-vTmC",
         "https://www.linkedin.com/posts/nataly-kershover-45749312_malware-research-and-protections-team-leader-activity-7537763865036673024-SnPB",
-        "https://www.linkedin.com/posts/odelia-solere_programmanager-aiprogrammanager-productmanager-activity-7535682436110741504-sW3L"
+        "https://www.linkedin.com/posts/eden-gil_year-wrapped-in-palo-alto-networks-let-activity-7535983309454143488-wKvU"
       ]
     },
     {
       "q": "site:linkedin.com/jobs \"UI/UX designer\" OR \"UX/UI designer\" Israel",
-      "results": 5,
+      "results": 7,
       "links": [
         "https://il.linkedin.com/jobs/view/senior-product-designer-at-hio-4496190663",
         "https://www.linkedin.com/jobs/design-with-alice-k-jobs-worldwide?f_C=35591787",
-        "https://www.linkedin.com/jobs/aintiram-web-tech-jobs-worldwide"
+        "https://www.linkedin.com/jobs/peanut-app-jobs-worldwide?f_C=11013557"
       ]
     },
     {
@@ -1638,7 +1633,7 @@
   },
   "summary": {
     "companies": 196,
-    "boardsOk": 161,
+    "boardsOk": 160,
     "notFound": [
       "90min",
       "Anecdotes",
@@ -1667,6 +1662,7 @@
     "errors": [
       "Applied Materials: HTTP 429 for workday amat/wd1/External",
       "Ask-AI: comeet askai/1A.00C: positions data not found on page",
+      "CrowdStrike: HTTP 429 for workday crowdstrike/wd5/crowdstrikecareers",
       "eToro: comeet etoro/41.009: positions data not found on page",
       "Fireblocks: comeet fireblocks/B4.00F: positions data not found on page",
       "HPE: HTTP 429 for workday hpe/wd5/Jobsathpe",
@@ -1680,7 +1676,7 @@
     ],
     "feeds": [
       "secrettlv: ok +4 (dup 1)",
-      "google: ok +4 (dup 4)"
+      "google: ok +5 (dup 4)"
     ],
     "newBoards": [],
     "manual": {
@@ -1697,11 +1693,11 @@
       "checked": 10,
       "closed": []
     },
-    "openJobs": 36,
+    "openJobs": 37,
     "newToday": 1
   },
   "logos": {
-    "checked": 28,
+    "checked": 4,
     "withLogo": 131,
     "withSiteOnly": 0,
     "total": 159

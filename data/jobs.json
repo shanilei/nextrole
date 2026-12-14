@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-13T19:58:52.867Z",
+  "updatedAt": "2026-12-14T22:47:29.720Z",
   "jobs": [
+    {
+      "key": "post:https://www.linkedin.com/posts/frederick-ng_o-1-visa-activity-7536143530075770880-13ZE",
+      "kind": "post",
+      "title": "Product Designer",
+      "company": "",
+      "author": "Frederick Ng",
+      "location": "Israel",
+      "url": "https://www.linkedin.com/posts/frederick-ng_o-1-visa-activity-7536143530075770880-13ZE",
+      "postedAt": null,
+      "description": "Open: Staff Security Engineer, Principal Product Designer, regional ... #Hiring #Startups #Engineering #O1A #Careers · O-1 Visa ...",
+      "via": "פוסט ב-LinkedIn",
+      "source": "feed:google",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:play_perfect/69.001:44.47C",
+      "title": "Senior UX/UI Designer",
+      "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
+      "url": "https://www.comeet.com/jobs/play_perfect/69.001/senior-uxui-designer/44.47C",
+      "postedAt": "2026-12-14T11:55:49.000Z",
+      "remote": false,
+      "description": "Description\nPlay Perfect is a fast-growing mobile gaming company that provides entertainment to millions of users around the world. The company is headquartered in Tel Aviv. With a team of talented and passionate developers, designers, industry experts, and gamers, Play Perfect is at the forefront of creating immersive gaming experiences that engage players on a whole new level. \n As we continue to push the boundaries of what is possible in gaming, Play Perfect is poised to shape the future of the industry and redefine what it means to be a skill-based gaming company. \n As we expand, we're looking for a Senior UX/UI Designer to join our team. \n Responsibilities: \n • Create wireframes using Figma & Photoshop to conceptualize user experiences. \n• Design and produce beautiful and engaging game assets, including popups, buttons and icons. \n• Collaborate closely with cross-functional teams, including Art, Product, and R&D departments. \n• Perform exports and implement visual changes based on product requirements and updates. \n• Take ownership of design tasks from concept to implementation, working independently and proactively driving them forward.\nRequirements\n• Minimum of 5 years of experience in UX/UI design for mobile games and Apps. \n• Expertise in creating detailed and polished 2D UI assets, including icons, buttons, widgets, logos, and other interface elements. \n• Strong understanding of typography for UI design, color theory, color values, and building clear color hierarchies. \n• Comprehensive knowledge of UI/UX principles and best practices. \n• Using AI-powered tools to enhance and accelerate design workflows is must. \n• Skilled in layout design and establishing clean and effective visual hierarchies. \n• Strong ability to receive feedback, collaborate across teams, and continuously learn and grow within the 2D/UI field. \n Only applications that include a portfolio link will be reviewed.",
+      "company": "Play Perfect",
+      "source": "comeet:play_perfect/69.001",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "status": "open"
+    },
     {
       "key": "linkedin:https://il.linkedin.com/jobs/view/product-designer-at-scaleops-4488859947",
       "title": "Product Designer‏ ב ‏ScaleOps‏",
@@ -14,23 +48,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-13T19:58:52.867Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:papayagaming/46.00B:DD.570",
-      "title": "Senior UI/UX Expert",
-      "location": "Tel-Aviv, Tel Aviv-Yafo, IL",
-      "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
-      "postedAt": "2026-12-13T15:46:35.000Z",
-      "remote": true,
-      "description": "Description\nAbout the Company \n Papaya is a leading skill-based mobile gaming company, bringing together fun, competition, and real rewards for millions of players worldwide. \n Driven by our vision to create one of the world’s most exciting player communities, we develop games powered by a large-scale B2C platform that supports tens of millions of daily tournaments and connects players around the world through social competitions. \n Located in the heart of Tel Aviv, we offer a fast-moving environment, culture of innovation, professional growth, and the opportunity to make a true impact. \n We are looking for a highly skilled, creative, and independent Senior UI/UX Expert to join our Design team. \n This role is for a hands-on designer with a strong gaming background, exceptional visual skills, and the ability to take full ownership of features from initial concept through final implementation.\nResponsibilities\n• Own end-to-end UI/UX design for game features, from ideation, user flows, and wireframes to polished visual designs and implementation. \n• Create engaging, intuitive, and visually compelling experiences for mobile games. \n• Work autonomously and collaborate directly with Product Managers, Game Designers, and Developers to define and deliver features. \n• Translate product requirements into effective UX solutions while maintaining a high level of visual quality. \n• Integrate AI-powered tools into daily workflows to accelerate ideation, asset creation, visual exploration, and production. \n• Create and refine high-quality UI assets, layouts, and visual elements using Figma, Photoshop, and AI tools. \n• Build scalable UI components and maintain consistency across features and game systems. \n• Collaborate with Art, Animation, and Development teams to ensure smooth implementation and production readiness. \n• Continuously identify opportunities to improve design quality, efficiency, and existing workflows. \n• Review implemented features and ensure the final experience meets design and usability standards.\nRequirements\n• Requirements \n• 5+ years of professional UI/UX design experience, with significant experience in mobile gaming. \n• Strong portfolio demonstrating exceptional UI design, UX thinking, and complete game features. \n• Expert-level proficiency in Figma and Adobe Photoshop. \n• Hands-on experience using generative AI tools as part of the creative and production workflow. \n• Proven ability to independently own and deliver complex features end-to-end. \n• Strong understanding of mobile gaming UX, player engagement, progression systems, and game interfaces. \n• Excellent visual design skills, including composition, typography, color, and attention to detail. \n• Experience collaborating directly with Product and Development teams. \n• Strong problem-solving skills, ownership mentality, and the ability to work independently in a fast-paced environment. \n Nice to Have \n • Experience with Unity UI workflows and implementation constraints. \n• Familiarity with motion design, animation, and interactive prototyping. \n• Experience in casual, social casino, or real-money gaming. \n• Experience building AI-assisted design workflows.",
-      "company": "Papaya Gaming",
-      "source": "comeet:papayagaming/46.00B",
-      "level": "Senior+",
-      "minYears": 5,
-      "firstSeen": "2026-11-29T14:19:16.830Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -46,7 +64,7 @@
       "level": "Junior",
       "minYears": 1,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -78,7 +96,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-12T20:48:17.741Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -110,7 +128,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -142,7 +160,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -158,7 +176,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -190,7 +208,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -206,7 +224,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-26T15:23:40.694Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -240,7 +258,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -272,9 +290,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-13T19:58:52.867Z"
+      "linkCheckedAt": "2026-12-14T22:47:29.720Z"
     },
     {
       "key": "smartrecruiters:Wix2:744000164755712",
@@ -289,7 +307,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -305,9 +323,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-13T19:58:52.867Z"
+      "linkCheckedAt": "2026-12-14T22:47:29.720Z"
     },
     {
       "key": "comeet:papayagaming/46.00B:68.479",
@@ -322,7 +340,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -338,7 +356,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-12-01T23:56:57.020Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -354,9 +372,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-13T19:58:52.867Z"
+      "linkCheckedAt": "2026-12-14T22:47:29.720Z"
     },
     {
       "key": "comeet:guardio/57.000:18.571",
@@ -371,7 +389,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -387,7 +405,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -403,7 +421,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -419,7 +437,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -435,7 +453,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -451,7 +469,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -467,7 +485,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -483,7 +501,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -499,7 +517,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -515,7 +533,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -531,7 +549,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -547,9 +565,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-13T19:58:52.867Z"
+      "linkCheckedAt": "2026-12-14T22:47:29.720Z"
     },
     {
       "key": "greenhouse:scaleops:4921333101",
@@ -564,7 +582,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
     },
     {
@@ -580,8 +598,25 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open"
+    },
+    {
+      "key": "comeet:papayagaming/46.00B:DD.570",
+      "title": "Senior UI/UX Expert",
+      "location": "Tel-Aviv, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/papayagaming/46.00B/senior-uiux-expert/DD.570",
+      "postedAt": "2026-12-13T15:46:35.000Z",
+      "remote": true,
+      "description": "Description\nAbout the Company \n Papaya is a leading skill-based mobile gaming company, bringing together fun, competition, and real rewards for millions of players worldwide. \n Driven by our vision to create one of the world’s most exciting player communities, we develop games powered by a large-scale B2C platform that supports tens of millions of daily tournaments and connects players around the world through social competitions. \n Located in the heart of Tel Aviv, we offer a fast-moving environment, culture of innovation, professional growth, and the opportunity to make a true impact. \n We are looking for a highly skilled, creative, and independent Senior UI/UX Expert to join our Design team. \n This role is for a hands-on designer with a strong gaming background, exceptional visual skills, and the ability to take full ownership of features from initial concept through final implementation.\nResponsibilities\n• Own end-to-end UI/UX design for game features, from ideation, user flows, and wireframes to polished visual designs and implementation. \n• Create engaging, intuitive, and visually compelling experiences for mobile games. \n• Work autonomously and collaborate directly with Product Managers, Game Designers, and Developers to define and deliver features. \n• Translate product requirements into effective UX solutions while maintaining a high level of visual quality. \n• Integrate AI-powered tools into daily workflows to accelerate ideation, asset creation, visual exploration, and production. \n• Create and refine high-quality UI assets, layouts, and visual elements using Figma, Photoshop, and AI tools. \n• Build scalable UI components and maintain consistency across features and game systems. \n• Collaborate with Art, Animation, and Development teams to ensure smooth implementation and production readiness. \n• Continuously identify opportunities to improve design quality, efficiency, and existing workflows. \n• Review implemented features and ensure the final experience meets design and usability standards.\nRequirements\n• Requirements \n• 5+ years of professional UI/UX design experience, with significant experience in mobile gaming. \n• Strong portfolio demonstrating exceptional UI design, UX thinking, and complete game features. \n• Expert-level proficiency in Figma and Adobe Photoshop. \n• Hands-on experience using generative AI tools as part of the creative and production workflow. \n• Proven ability to independently own and deliver complex features end-to-end. \n• Strong understanding of mobile gaming UX, player engagement, progression systems, and game interfaces. \n• Excellent visual design skills, including composition, typography, color, and attention to detail. \n• Experience collaborating directly with Product and Development teams. \n• Strong problem-solving skills, ownership mentality, and the ability to work independently in a fast-paced environment. \n Nice to Have \n • Experience with Unity UI workflows and implementation constraints. \n• Familiarity with motion design, animation, and interactive prototyping. \n• Experience in casual, social casino, or real-money gaming. \n• Experience building AI-assisted design workflows.",
+      "company": "Papaya Gaming",
+      "source": "comeet:papayagaming/46.00B",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-29T14:19:16.830Z",
+      "lastSeen": "2026-12-13T19:58:52.867Z",
+      "status": "closed",
+      "closedAt": "2026-12-14T22:47:29.720Z"
     },
     {
       "key": "comeet:medison/67.00A:4B.27C",
@@ -702,23 +737,6 @@
       "status": "closed",
       "closedReason": "not seen for a week",
       "closedAt": "2026-12-03T05:07:40.014Z"
-    },
-    {
-      "key": "comeet:play_perfect/69.001:44.47C",
-      "title": "Senior UX/UI Designer",
-      "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
-      "url": "https://www.comeet.com/jobs/play_perfect/69.001/senior-uxui-designer/44.47C",
-      "postedAt": "2026-11-23T18:26:50.000Z",
-      "remote": false,
-      "description": "Description\nPlay Perfect is a fast-growing mobile gaming company that provides entertainment to millions of users around the world. The company is headquartered in Tel Aviv. With a team of talented and passionate developers, designers, industry experts, and gamers, Play Perfect is at the forefront of creating immersive gaming experiences that engage players on a whole new level. \n As we continue to push the boundaries of what is possible in gaming, Play Perfect is poised to shape the future of the industry and redefine what it means to be a skill-based gaming company. \n As we expand, we're looking for a Senior UX/UI Designer to join our team. \n Responsibilities: \n • Create wireframes using Figma & Photoshop to conceptualize user experiences. \n• Design and produce beautiful and engaging game assets, including popups, buttons and icons. \n• Collaborate closely with cross-functional teams, including Art, Product, and R&D departments. \n• Perform exports and implement visual changes based on product requirements and updates. \n• Take ownership of design tasks from concept to implementation, working independently and proactively driving them forward.\nRequirements\n• Minimum of 5 years of experience in UX/UI design for mobile games and Apps. \n• Expertise in creating detailed and polished 2D UI assets, including icons, buttons, widgets, logos, and other interface elements. \n• Strong understanding of typography for UI design, color theory, color values, and building clear color hierarchies. \n• Comprehensive knowledge of UI/UX principles and best practices. \n• Using AI-powered tools to enhance and accelerate design workflows is must. \n• Skilled in layout design and establishing clean and effective visual hierarchies. \n• Strong ability to receive feedback, collaborate across teams, and continuously learn and grow within the 2D/UI field. \n Only applications that include a portfolio link will be reviewed.",
-      "company": "Play Perfect",
-      "source": "comeet:play_perfect/69.001",
-      "level": "Senior+",
-      "minYears": 5,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-11-24T15:56:06.956Z",
-      "status": "closed",
-      "closedAt": "2026-11-25T15:41:44.764Z"
     },
     {
       "key": "linkedin:https://uk.linkedin.com/jobs/view/product-designer-at-rakuten-viber-4491257166",
