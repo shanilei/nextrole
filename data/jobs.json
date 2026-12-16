@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-14T22:47:29.720Z",
+  "updatedAt": "2026-12-16T01:16:47.250Z",
   "jobs": [
+    {
+      "key": "linkedin:https://il.linkedin.com/jobs/view/game-ui-designer-at-good-luck-studio-4502659683",
+      "title": "Game UI Designer‏ ב ‏Good Luck Studio",
+      "company": "Good Luck Studio",
+      "location": "Israel",
+      "url": "https://il.linkedin.com/jobs/view/game-ui-designer-at-good-luck-studio-4502659683",
+      "postedAt": null,
+      "description": "UI/UX Designer Lead. PAPAYA. Tel Aviv-Yafo לפני ‏2‏ ‏שבועות‏. Monetization ... UX/UI Designer. Reshet 13 Media Group. Tel Aviv District, Israel לפני ‏5 ...",
+      "via": "LinkedIn",
+      "source": "feed:google",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-12-16T01:16:47.250Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
+      "status": "open"
+    },
+    {
+      "key": "linkedin:https://dk.linkedin.com/jobs/view/senior-experience-designer-at-manyone-4501959796",
+      "title": "Senior Experience Designer hos Manyone",
+      "company": "København",
+      "location": "Israel",
+      "url": "https://dk.linkedin.com/jobs/view/senior-experience-designer-at-manyone-4501959796",
+      "postedAt": null,
+      "description": "We're looking for a highly skilled Senior Experience Designer to join the Manyone Experience Design team at our office in Tel Aviv. ... Product designer - Indoor ...",
+      "via": "LinkedIn",
+      "source": "feed:google",
+      "level": "Senior+",
+      "minYears": null,
+      "firstSeen": "2026-12-16T01:16:47.250Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:papayagaming/46.00B:CD.578",
+      "title": "UI/UX Lead",
+      "location": "Tel-Aviv, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-lead/CD.578",
+      "postedAt": "2026-12-15T20:42:53.000Z",
+      "remote": true,
+      "description": "Description\nAbout the Company \n Papaya is a leading skill-based mobile gaming company, bringing together fun, competition, and real rewards for millions of players worldwide. \n Driven by our vision to create one of the world’s most exciting player communities, we develop games powered by a large-scale B2C platform that supports tens of millions of daily tournaments and connects players around the world through social competitions. \n Located in the heart of Tel Aviv, we offer a fast-moving environment, culture of innovation, professional growth, and the opportunity to make a true impact. \n We are looking for an experienced, highly independent, and hands-on UI/UX Lead to drive design excellence, feature ownership, and production efficiency across our gaming products. \n This role combines strong UI/UX expertise with operational leadership. The ideal candidate is an exceptional designer who can lead complex features, establish efficient workflows, manage priorities and resources, and actively integrate AI into the design production pipeline. \n This is a hands-on leadership position that requires both creative execution and end-to-end ownership of design processes.\nResponsibilities\n• Responsibilities \n Design & Creative Ownership \n • Lead end-to-end UI/UX design for complex game features, from concept and UX definition to final visuals and implementation. \n• Remain actively hands-on, producing high-quality UI designs, visual assets, prototypes, and creative solutions. \n• Establish and maintain high visual and UX standards across game features. \n• Guide design decisions and ensure consistency, usability, and production quality. \n• Work directly and independently with Product Managers, Game Designers, and Developers to translate business and product goals into effective design solutions. \n Workflow & Production Leadership \n • Own and optimize the UI/UX production pipeline, from brief intake and task planning to delivery and implementation. \n• Manage design priorities, workload, task allocation, estimates, and delivery timelines. \n• Provide effort estimations and support resource planning, production costing, and external vendor or freelancer evaluations. \n• Identify bottlenecks, improve processes, and create scalable workflows across Design, Art, Product, and Development. \n• Coordinate cross-functional dependencies to ensure efficient execution and on-time delivery. \n• Establish clear working methods, quality checkpoints, and handoff standards. \n• Support and mentor designers, provide professional feedback, and drive design quality and accountability. \n AI Integration & Process Optimization \n • Drive the adoption and practical implementation of AI tools across UI/UX and art production workflows. \n• Develop AI-assisted processes to accelerate ideation, visual exploration, asset generation, and iteration. \n• Identify opportunities to automate repetitive production tasks while maintaining creative quality and consistency. \n• Evaluate new AI tools and establish best practices for their integration into everyday design work. \n• Collaborate with Art and Technical teams to improve asset production, handoffs, and implementation workflows.\nRequirements\n• Requirements \n• 6+ years of UI/UX design experience, including significant experience in mobile gaming. \n• Proven experience leading design projects, workflows, or designers. \n• Exceptional hands-on UI/UX capabilities and a strong gaming-focused portfolio. \n• Expert-level proficiency in Figma and Adobe Photoshop. \n• Strong practical experience with generative AI tools and AI-assisted creative workflows. \n• Proven ability to independently drive complex features from initial requirements to implementation. \n• Strong understanding of mobile gaming UX, game systems, player engagement, and visual design principles. \n• Experience managing design pipelines, production planning, effort estimations, priorities, and resources. \n• Excellent cross-functional communication skills and the ability to work directly with Product and Development stakeholders. \n• Strong organizational skills, proactive problem-solving, and a high level of ownership. \n• Ability to balance creative excellence, production efficiency, and business priorities. \n Nice to Have \n • Experience in casual, social casino, or real-money gaming. \n• Familiarity with Unity UI pipelines and production constraints. \n• Experience implementing AI-driven automation and scalable creative workflows. \n• Experience managing external vendors, freelancers, and production budgets. \n• Experience building and improving design systems and reusable UI component libraries. \n PLEASE ATTACH A LINK TO AN ONLINE PORTFOLIO \n (We will only contact resumes with portfolio links)",
+      "company": "Papaya Gaming",
+      "source": "comeet:papayagaming/46.00B",
+      "level": "Senior+",
+      "minYears": 6,
+      "firstSeen": "2026-11-26T15:23:40.694Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:play_perfect/69.001:44.47C",
+      "title": "Senior UX/UI Designer",
+      "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
+      "url": "https://www.comeet.com/jobs/play_perfect/69.001/senior-uxui-designer/44.47C",
+      "postedAt": "2026-12-15T14:35:42.000Z",
+      "remote": false,
+      "description": "Description\nPlay Perfect is a fast-growing mobile gaming company that provides entertainment to millions of users around the world. The company is headquartered in Tel Aviv. With a team of talented and passionate developers, designers, industry experts, and gamers, Play Perfect is at the forefront of creating immersive gaming experiences that engage players on a whole new level. \n As we continue to push the boundaries of what is possible in gaming, Play Perfect is poised to shape the future of the industry and redefine what it means to be a skill-based gaming company. \n As we expand, we're looking for a Senior UX/UI Designer to join our team. \n Responsibilities: \n • Create wireframes using Figma & Photoshop to conceptualize user experiences. \n• Design and produce beautiful and engaging game assets, including popups, buttons and icons. \n• Collaborate closely with cross-functional teams, including Art, Product, and R&D departments. \n• Perform exports and implement visual changes based on product requirements and updates. \n• Take ownership of design tasks from concept to implementation, working independently and proactively driving them forward.\nRequirements\n• Minimum of 5 years of experience in UX/UI design for mobile games and Apps. \n• Expertise in creating detailed and polished 2D UI assets, including icons, buttons, widgets, logos, and other interface elements. \n• Strong understanding of typography for UI design, color theory, color values, and building clear color hierarchies. \n• Comprehensive knowledge of UI/UX principles and best practices. \n• Using AI-powered tools to enhance and accelerate design workflows is must. \n• Skilled in layout design and establishing clean and effective visual hierarchies. \n• Strong ability to receive feedback, collaborate across teams, and continuously learn and grow within the 2D/UI field. \n Only applications that include a portfolio link will be reviewed.",
+      "company": "Play Perfect",
+      "source": "comeet:play_perfect/69.001",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
+      "status": "open"
+    },
+    {
+      "key": "smartrecruiters:Wix2:744000167110618",
+      "title": "AI Creative Designer -Product Design Studio",
+      "location": "Tel Aviv, IL",
+      "url": "https://jobs.smartrecruiters.com/Wix2/744000167110618",
+      "postedAt": "2026-12-15T09:12:59.081Z",
+      "remote": false,
+      "description": "",
+      "company": "Wix",
+      "source": "smartrecruiters:Wix2",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-12-16T01:16:47.250Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
+      "status": "open"
+    },
     {
       "key": "post:https://www.linkedin.com/posts/frederick-ng_o-1-visa-activity-7536143530075770880-13ZE",
       "kind": "post",
@@ -20,22 +100,6 @@
       "status": "open"
     },
     {
-      "key": "comeet:play_perfect/69.001:44.47C",
-      "title": "Senior UX/UI Designer",
-      "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
-      "url": "https://www.comeet.com/jobs/play_perfect/69.001/senior-uxui-designer/44.47C",
-      "postedAt": "2026-12-14T11:55:49.000Z",
-      "remote": false,
-      "description": "Description\nPlay Perfect is a fast-growing mobile gaming company that provides entertainment to millions of users around the world. The company is headquartered in Tel Aviv. With a team of talented and passionate developers, designers, industry experts, and gamers, Play Perfect is at the forefront of creating immersive gaming experiences that engage players on a whole new level. \n As we continue to push the boundaries of what is possible in gaming, Play Perfect is poised to shape the future of the industry and redefine what it means to be a skill-based gaming company. \n As we expand, we're looking for a Senior UX/UI Designer to join our team. \n Responsibilities: \n • Create wireframes using Figma & Photoshop to conceptualize user experiences. \n• Design and produce beautiful and engaging game assets, including popups, buttons and icons. \n• Collaborate closely with cross-functional teams, including Art, Product, and R&D departments. \n• Perform exports and implement visual changes based on product requirements and updates. \n• Take ownership of design tasks from concept to implementation, working independently and proactively driving them forward.\nRequirements\n• Minimum of 5 years of experience in UX/UI design for mobile games and Apps. \n• Expertise in creating detailed and polished 2D UI assets, including icons, buttons, widgets, logos, and other interface elements. \n• Strong understanding of typography for UI design, color theory, color values, and building clear color hierarchies. \n• Comprehensive knowledge of UI/UX principles and best practices. \n• Using AI-powered tools to enhance and accelerate design workflows is must. \n• Skilled in layout design and establishing clean and effective visual hierarchies. \n• Strong ability to receive feedback, collaborate across teams, and continuously learn and grow within the 2D/UI field. \n Only applications that include a portfolio link will be reviewed.",
-      "company": "Play Perfect",
-      "source": "comeet:play_perfect/69.001",
-      "level": "Senior+",
-      "minYears": 5,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
-      "status": "open"
-    },
-    {
       "key": "linkedin:https://il.linkedin.com/jobs/view/product-designer-at-scaleops-4488859947",
       "title": "Product Designer‏ ב ‏ScaleOps‏",
       "company": "‏Tel Aviv-Yafo",
@@ -48,7 +112,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-13T19:58:52.867Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -64,7 +128,7 @@
       "level": "Junior",
       "minYears": 1,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -96,7 +160,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-12T20:48:17.741Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -160,7 +224,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -208,23 +272,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:papayagaming/46.00B:CD.578",
-      "title": "UI/UX Lead",
-      "location": "Tel-Aviv, Tel Aviv-Yafo, IL",
-      "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-lead/CD.578",
-      "postedAt": "2026-12-07T18:53:12.000Z",
-      "remote": true,
-      "description": "Description\nAbout the Company \n Papaya is a leading skill-based mobile gaming company, bringing together fun, competition, and real rewards for millions of players worldwide. \n Driven by our vision to create one of the world’s most exciting player communities, we develop games powered by a large-scale B2C platform that supports tens of millions of daily tournaments and connects players around the world through social competitions. \n Located in the heart of Tel Aviv, we offer a fast-moving environment, culture of innovation, professional growth, and the opportunity to make a true impact. \n We are looking for an experienced, highly independent, and hands-on UI/UX Lead to drive design excellence, feature ownership, and production efficiency across our gaming products. \n This role combines strong UI/UX expertise with operational leadership. The ideal candidate is an exceptional designer who can lead complex features, establish efficient workflows, manage priorities and resources, and actively integrate AI into the design production pipeline. \n This is a hands-on leadership position that requires both creative execution and end-to-end ownership of design processes.\nResponsibilities\n• Responsibilities \n Design & Creative Ownership \n • Lead end-to-end UI/UX design for complex game features, from concept and UX definition to final visuals and implementation. \n• Remain actively hands-on, producing high-quality UI designs, visual assets, prototypes, and creative solutions. \n• Establish and maintain high visual and UX standards across game features. \n• Guide design decisions and ensure consistency, usability, and production quality. \n• Work directly and independently with Product Managers, Game Designers, and Developers to translate business and product goals into effective design solutions. \n Workflow & Production Leadership \n • Own and optimize the UI/UX production pipeline, from brief intake and task planning to delivery and implementation. \n• Manage design priorities, workload, task allocation, estimates, and delivery timelines. \n• Provide effort estimations and support resource planning, production costing, and external vendor or freelancer evaluations. \n• Identify bottlenecks, improve processes, and create scalable workflows across Design, Art, Product, and Development. \n• Coordinate cross-functional dependencies to ensure efficient execution and on-time delivery. \n• Establish clear working methods, quality checkpoints, and handoff standards. \n• Support and mentor designers, provide professional feedback, and drive design quality and accountability. \n AI Integration & Process Optimization \n • Drive the adoption and practical implementation of AI tools across UI/UX and art production workflows. \n• Develop AI-assisted processes to accelerate ideation, visual exploration, asset generation, and iteration. \n• Identify opportunities to automate repetitive production tasks while maintaining creative quality and consistency. \n• Evaluate new AI tools and establish best practices for their integration into everyday design work. \n• Collaborate with Art and Technical teams to improve asset production, handoffs, and implementation workflows.\nRequirements\n• Requirements \n• 6+ years of UI/UX design experience, including significant experience in mobile gaming. \n• Proven experience leading design projects, workflows, or designers. \n• Exceptional hands-on UI/UX capabilities and a strong gaming-focused portfolio. \n• Expert-level proficiency in Figma and Adobe Photoshop. \n• Strong practical experience with generative AI tools and AI-assisted creative workflows. \n• Proven ability to independently drive complex features from initial requirements to implementation. \n• Strong understanding of mobile gaming UX, game systems, player engagement, and visual design principles. \n• Experience managing design pipelines, production planning, effort estimations, priorities, and resources. \n• Excellent cross-functional communication skills and the ability to work directly with Product and Development stakeholders. \n• Strong organizational skills, proactive problem-solving, and a high level of ownership. \n• Ability to balance creative excellence, production efficiency, and business priorities. \n Nice to Have \n • Experience in casual, social casino, or real-money gaming. \n• Familiarity with Unity UI pipelines and production constraints. \n• Experience implementing AI-driven automation and scalable creative workflows. \n• Experience managing external vendors, freelancers, and production budgets. \n• Experience building and improving design systems and reusable UI component libraries. \n PLEASE ATTACH A LINK TO AN ONLINE PORTFOLIO \n (We will only contact resumes with portfolio links)",
-      "company": "Papaya Gaming",
-      "source": "comeet:papayagaming/46.00B",
-      "level": "Senior+",
-      "minYears": 6,
-      "firstSeen": "2026-11-26T15:23:40.694Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -258,23 +306,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
-      "status": "open"
-    },
-    {
-      "key": "linkedin:https://il.linkedin.com/jobs/view/product-designer-%E2%80%93-tactical-gear-at-marom-dolphin-ltd-4495417163",
-      "title": "Product Designer",
-      "company": "Tactical Gear‏ ב ‏Marom Dolphin Ltd.",
-      "location": "Israel",
-      "url": "https://il.linkedin.com/jobs/view/product-designer-%E2%80%93-tactical-gear-at-marom-dolphin-ltd-4495417163",
-      "postedAt": null,
-      "description": "We're growing the center's team and looking for an experienced Product Designer. In this role, you'll take products from concept through prototyping and testing ...",
-      "via": "LinkedIn",
-      "source": "feed:google",
-      "level": "Mid",
-      "minYears": null,
-      "firstSeen": "2026-12-04T05:59:53.302Z",
-      "lastSeen": "2026-12-08T16:48:18.304Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -290,9 +322,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-14T22:47:29.720Z"
+      "linkCheckedAt": "2026-12-16T01:16:47.250Z"
     },
     {
       "key": "smartrecruiters:Wix2:744000164755712",
@@ -307,7 +339,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -325,7 +357,7 @@
       "firstSeen": "2026-11-03T13:53:11.288Z",
       "lastSeen": "2026-12-14T22:47:29.720Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-14T22:47:29.720Z"
+      "linkCheckedAt": "2026-12-16T01:16:47.250Z"
     },
     {
       "key": "comeet:papayagaming/46.00B:68.479",
@@ -340,7 +372,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -356,7 +388,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-12-01T23:56:57.020Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -372,9 +404,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-14T22:47:29.720Z"
+      "linkCheckedAt": "2026-12-16T01:16:47.250Z"
     },
     {
       "key": "comeet:guardio/57.000:18.571",
@@ -389,7 +421,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -405,7 +437,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -421,7 +453,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -437,23 +469,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
-      "status": "open"
-    },
-    {
-      "key": "greenhouse:yotpo:8301582",
-      "title": "Product Designer",
-      "location": "Tel Aviv",
-      "url": "https://www.yotpo.com/careers/gid-8301582?gh_jid=8301582",
-      "postedAt": "2026-10-19T19:05:26.000Z",
-      "remote": false,
-      "description": "Yotpo is leading the next era of trust and loyalty in eCommerce. With AI-powered Reviews and Loyalty solutions, we help brands turn browsers into customers and customers into advocates. Through deep integrations across the eCommerce ecosystem and the trust of over 30,000 global brands, Yotpo delivers seamless omnichannel experiences that increase conversion, strengthen customer relationships, and drive profitable, long-term growth.\n We’re looking for an experienced Product Designer to join our Discover team . In this role, you’ll lead end-to-end design for complex B2B2C eCommerce products, embrace AI-native workflows, and shape user experiences that help drive product strategy.\n With teams spread across the globe - from the US and Canada to the UK, Israel, Bulgaria, and Australia - we're growing fast. Our main mission? Delivering cutting-edge technology that sets new standards in the industry.\n Sounds exciting? Then read on, because we’re looking for curious professional talents to be a part of building the future of the e-commerce industry.\n As part of our Discover Product team , you’ll play a pivotal role in shaping the future of our discovery experience by creating intuitive, thoughtful, data-informed, and customer-centric designs that integrate AI behaviors, leverage AI-native workflows, and deliver real value.\n What you'll do \n• Lead end-to-end product design for complex B2B2C experiences in the Discover domain, from problem definition through execution.\n• Work as part of a true product trio with a PM and Tech Lead, shaping product strategy, priorities, and solutions together.\n• Design AI behaviors and leverage AI-native processes to build scalable, intelligent user experiences.\n• Prototype rapidly in code with AI tools (Claude Code, Cursor or similar) to test ideas in days.\n• Apply strong user empathy, design thinking, and data-informed insights to solve complex problems.\n• Turn complex data into views marketers can act on and share with their leadership.\n• Make clear, reversible decisions fast, document the reasoning, and drive them through to execution.\n What you'll bring \n Design craft &amp; AI-native process: Strong portfolio showcasing end-to-end product design, UX/UI excellence, and experience designing AI behaviors or using AI-native workflows and Git-based developer integration to prototype and iterate quickly.\n Experience: 5+ years of experience designing digital products in fast-paced B2B2C or B2B SaaS environments. Experience in eCommerce is highly preferred.\n Collaboration: Proven track record partnering closely with Product Managers and Engineering leads to balance user needs, technical constraints, and business goals.\n Mindset: Proactive, curious, and comfortable with ambiguity.\n Communication: Astute communicator and storyteller who can clearly articulate design decisions and the strategic thinking behind AI-driven experiences.\n Tools: Expert in Figma, Git workflows, and comfortable working with modern AI-assisted design, research, and prototyping tools.\n If you don’t meet 100% of the qualifications outlined above, that’s okay! We hire people, not checklists. \n If you’re eager to learn, passionate, and like-minded, we’d love to hear from you. \n Help us be the best version of Yotpo by building something great together! \n #LI-Hybrid",
-      "company": "Yotpo",
-      "source": "greenhouse:yotpo",
-      "level": "Senior+",
-      "minYears": 5,
-      "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -469,7 +485,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -485,7 +501,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -501,7 +517,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -517,7 +533,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -533,7 +549,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -549,7 +565,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -565,9 +581,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-14T22:47:29.720Z"
+      "linkCheckedAt": "2026-12-16T01:16:47.250Z"
     },
     {
       "key": "greenhouse:scaleops:4921333101",
@@ -582,7 +598,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -598,7 +614,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "lastSeen": "2026-12-16T01:16:47.250Z",
       "status": "open"
     },
     {
@@ -634,6 +650,24 @@
       "lastSeen": "2026-12-07T17:06:56.008Z",
       "status": "closed",
       "closedAt": "2026-12-08T16:48:18.304Z"
+    },
+    {
+      "key": "linkedin:https://il.linkedin.com/jobs/view/product-designer-%E2%80%93-tactical-gear-at-marom-dolphin-ltd-4495417163",
+      "title": "Product Designer",
+      "company": "Tactical Gear‏ ב ‏Marom Dolphin Ltd.",
+      "location": "Israel",
+      "url": "https://il.linkedin.com/jobs/view/product-designer-%E2%80%93-tactical-gear-at-marom-dolphin-ltd-4495417163",
+      "postedAt": null,
+      "description": "We're growing the center's team and looking for an experienced Product Designer. In this role, you'll take products from concept through prototyping and testing ...",
+      "via": "LinkedIn",
+      "source": "feed:google",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-12-04T05:59:53.302Z",
+      "lastSeen": "2026-12-08T16:48:18.304Z",
+      "status": "closed",
+      "closedReason": "not seen for a week",
+      "closedAt": "2026-12-16T01:16:47.250Z"
     },
     {
       "key": "comeet:zipher/4B.00C:C9.572",
@@ -1329,6 +1363,23 @@
       "lastSeen": "2026-11-08T11:58:09.551Z",
       "status": "closed",
       "closedAt": "2026-11-09T13:57:57.288Z"
+    },
+    {
+      "key": "greenhouse:yotpo:8301582",
+      "title": "Product Designer",
+      "location": "Tel Aviv",
+      "url": "https://www.yotpo.com/careers/gid-8301582?gh_jid=8301582",
+      "postedAt": "2026-10-19T19:05:26.000Z",
+      "remote": false,
+      "description": "Yotpo is leading the next era of trust and loyalty in eCommerce. With AI-powered Reviews and Loyalty solutions, we help brands turn browsers into customers and customers into advocates. Through deep integrations across the eCommerce ecosystem and the trust of over 30,000 global brands, Yotpo delivers seamless omnichannel experiences that increase conversion, strengthen customer relationships, and drive profitable, long-term growth.\n We’re looking for an experienced Product Designer to join our Discover team . In this role, you’ll lead end-to-end design for complex B2B2C eCommerce products, embrace AI-native workflows, and shape user experiences that help drive product strategy.\n With teams spread across the globe - from the US and Canada to the UK, Israel, Bulgaria, and Australia - we're growing fast. Our main mission? Delivering cutting-edge technology that sets new standards in the industry.\n Sounds exciting? Then read on, because we’re looking for curious professional talents to be a part of building the future of the e-commerce industry.\n As part of our Discover Product team , you’ll play a pivotal role in shaping the future of our discovery experience by creating intuitive, thoughtful, data-informed, and customer-centric designs that integrate AI behaviors, leverage AI-native workflows, and deliver real value.\n What you'll do \n• Lead end-to-end product design for complex B2B2C experiences in the Discover domain, from problem definition through execution.\n• Work as part of a true product trio with a PM and Tech Lead, shaping product strategy, priorities, and solutions together.\n• Design AI behaviors and leverage AI-native processes to build scalable, intelligent user experiences.\n• Prototype rapidly in code with AI tools (Claude Code, Cursor or similar) to test ideas in days.\n• Apply strong user empathy, design thinking, and data-informed insights to solve complex problems.\n• Turn complex data into views marketers can act on and share with their leadership.\n• Make clear, reversible decisions fast, document the reasoning, and drive them through to execution.\n What you'll bring \n Design craft &amp; AI-native process: Strong portfolio showcasing end-to-end product design, UX/UI excellence, and experience designing AI behaviors or using AI-native workflows and Git-based developer integration to prototype and iterate quickly.\n Experience: 5+ years of experience designing digital products in fast-paced B2B2C or B2B SaaS environments. Experience in eCommerce is highly preferred.\n Collaboration: Proven track record partnering closely with Product Managers and Engineering leads to balance user needs, technical constraints, and business goals.\n Mindset: Proactive, curious, and comfortable with ambiguity.\n Communication: Astute communicator and storyteller who can clearly articulate design decisions and the strategic thinking behind AI-driven experiences.\n Tools: Expert in Figma, Git workflows, and comfortable working with modern AI-assisted design, research, and prototyping tools.\n If you don’t meet 100% of the qualifications outlined above, that’s okay! We hire people, not checklists. \n If you’re eager to learn, passionate, and like-minded, we’d love to hear from you. \n Help us be the best version of Yotpo by building something great together! \n #LI-Hybrid",
+      "company": "Yotpo",
+      "source": "greenhouse:yotpo",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-03T12:42:26.263Z",
+      "lastSeen": "2026-12-14T22:47:29.720Z",
+      "status": "closed",
+      "closedAt": "2026-12-16T01:16:47.250Z"
     },
     {
       "key": "secrettlv:https://jobs.secrettelaviv.com/job/product-designer-usability-customer-research/",
