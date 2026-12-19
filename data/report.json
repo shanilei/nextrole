@@ -1,12 +1,12 @@
 {
-  "runAt": "2026-12-18T11:24:26.909Z",
+  "runAt": "2026-12-19T10:49:29.174Z",
   "companies": [
     {
       "company": "365Scores",
       "status": "ok",
       "ats": "comeet",
       "id": "365scores/B3.006",
-      "total": 12,
+      "total": 13,
       "matches": 0
     },
     {
@@ -84,7 +84,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "appsflyer",
-      "total": 49,
+      "total": 50,
       "matches": 0
     },
     {
@@ -137,7 +137,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "autobrains/57.004",
-      "total": 8,
+      "total": 4,
       "matches": 0
     },
     {
@@ -201,7 +201,7 @@
       "status": "ok",
       "ats": "smartrecruiters",
       "id": "CheckPointSoftwareTechnologies2",
-      "total": 255,
+      "total": 256,
       "matches": 0
     },
     {
@@ -209,7 +209,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "checkmarx/C0.008",
-      "total": 8,
+      "total": 7,
       "matches": 0
     },
     {
@@ -281,7 +281,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "coralogix/06.004",
-      "total": 58,
+      "total": 61,
       "matches": 0
     },
     {
@@ -294,15 +294,18 @@
     },
     {
       "company": "CrowdStrike",
-      "status": "error",
-      "error": "HTTP 429 for workday crowdstrike/wd5/crowdstrikecareers"
+      "status": "ok",
+      "ats": "workday",
+      "id": "crowdstrike/wd5/crowdstrikecareers",
+      "total": 17,
+      "matches": 0
     },
     {
       "company": "Cyera",
       "status": "ok",
       "ats": "comeet",
       "id": "cyera/17.008",
-      "total": 231,
+      "total": 235,
       "matches": 0
     },
     {
@@ -318,7 +321,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "datadog",
-      "total": 402,
+      "total": 392,
       "matches": 0
     },
     {
@@ -488,7 +491,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "gongio",
-      "total": 66,
+      "total": 65,
       "matches": 0
     },
     {
@@ -648,7 +651,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "lemonade",
-      "total": 54,
+      "total": 55,
       "matches": 2
     },
     {
@@ -751,7 +754,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "mongodb",
-      "total": 450,
+      "total": 455,
       "matches": 0
     },
     {
@@ -772,7 +775,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "nanit",
-      "total": 7,
+      "total": 8,
       "matches": 0
     },
     {
@@ -788,7 +791,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "tripactions",
-      "total": 228,
+      "total": 233,
       "matches": 0
     },
     {
@@ -820,7 +823,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "nice",
-      "total": 160,
+      "total": 157,
       "matches": 0
     },
     {
@@ -836,7 +839,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "nova/A5.007",
-      "total": 112,
+      "total": 113,
       "matches": 0
     },
     {
@@ -938,7 +941,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "payoneer",
-      "total": 98,
+      "total": 97,
       "matches": 0
     },
     {
@@ -946,7 +949,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "pentera/C5.00D",
-      "total": 33,
+      "total": 32,
       "matches": 0
     },
     {
@@ -1089,7 +1092,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "rubrik",
-      "total": 232,
+      "total": 241,
       "matches": 0
     },
     {
@@ -1097,7 +1100,7 @@
       "status": "ok",
       "ats": "workday",
       "id": "salesforce/wd12/External_Career_Site",
-      "total": 75,
+      "total": 79,
       "matches": 0
     },
     {
@@ -1137,7 +1140,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "semperis",
-      "total": 25,
+      "total": 21,
       "matches": 0
     },
     {
@@ -1185,7 +1188,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "similarweb",
-      "total": 40,
+      "total": 41,
       "matches": 0
     },
     {
@@ -1201,7 +1204,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "snowflake",
-      "total": 401,
+      "total": 404,
       "matches": 0
     },
     {
@@ -1209,7 +1212,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "snyk",
-      "total": 35,
+      "total": 37,
       "matches": 0
     },
     {
@@ -1358,7 +1361,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "vastdata/43.001",
-      "total": 260,
+      "total": 270,
       "matches": 1
     },
     {
@@ -1366,7 +1369,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "vega/C9.009",
-      "total": 31,
+      "total": 32,
       "matches": 0
     },
     {
@@ -1374,7 +1377,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "via",
-      "total": 184,
+      "total": 181,
       "matches": 0
     },
     {
@@ -1430,7 +1433,7 @@
       "status": "ok",
       "ats": "smartrecruiters",
       "id": "Wix2",
-      "total": 89,
+      "total": 88,
       "matches": 4
     },
     {
@@ -1438,7 +1441,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "wizinc",
-      "total": 85,
+      "total": 84,
       "matches": 1
     },
     {
@@ -1446,7 +1449,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "wonderful",
-      "total": 141,
+      "total": 140,
       "matches": 1
     },
     {
@@ -1499,7 +1502,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "zenity/19.000",
-      "total": 29,
+      "total": 28,
       "matches": 0
     },
     {
@@ -1556,7 +1559,7 @@
     {
       "feed": "google",
       "status": "ok",
-      "total": 7,
+      "total": 5,
       "matches": 5,
       "added": 2,
       "duplicates": 3,
@@ -1571,14 +1574,15 @@
       "links": [
         "https://il.linkedin.com/jobs/view/game-ui-designer-at-good-luck-studio-4502659683",
         "https://www.linkedin.com/jobs/isa-design-jobs-worldwide?f_C=5818702",
-        "https://il.linkedin.com/jobs/view/fashion-designer-6272-at-terminal-x-4501149897"
+        "https://www.linkedin.com/jobs/elios-ai-jobs-worldwide?f_C=105623313"
       ]
     },
     {
       "q": "site:linkedin.com/posts hiring \"product designer\" Israel",
-      "results": 1,
+      "results": 2,
       "links": [
-        "https://www.linkedin.com/posts/lazeedev_lazeedev-jobs-activity-7537194856809537536-CDi5"
+        "https://www.linkedin.com/posts/phena_you-could-find-30-potential-clients-this-activity-7538120682375741440-vzlg",
+        "https://www.linkedin.com/posts/cryptojobzone_web3jobs-cryptocareers-blockchainhiring-activity-7539001681100042241-XRrn"
       ]
     },
     {
@@ -1604,7 +1608,7 @@
       "results": 10,
       "links": [
         "https://il.linkedin.com/jobs/view/game-ui-designer-at-good-luck-studio-4502659683",
-        "https://www.linkedin.com/jobs/userwise-jobs-worldwide?f_C=68556716",
+        "https://www.linkedin.com/jobs/userwise-jobs-worldwide",
         "https://www.linkedin.com/jobs/peanut-app-jobs-worldwide"
       ]
     },
@@ -1613,8 +1617,8 @@
       "results": 10,
       "links": [
         "https://il.linkedin.com/jobs/view/game-ui-designer-at-good-luck-studio-4502659683",
-        "https://il.linkedin.com/jobs/view/fashion-designer-6272-at-terminal-x-4501149897",
-        "https://dk.linkedin.com/jobs/view/senior-experience-designer-at-manyone-4501959796"
+        "https://dk.linkedin.com/jobs/view/senior-experience-designer-at-manyone-4501959796",
+        "https://www.linkedin.com/jobs/human-factor-jobs-worldwide?f_C=103145052"
       ]
     }
   ],
@@ -1635,7 +1639,7 @@
   },
   "summary": {
     "companies": 196,
-    "boardsOk": 160,
+    "boardsOk": 161,
     "notFound": [
       "90min",
       "Anecdotes",
@@ -1664,7 +1668,6 @@
     "errors": [
       "Applied Materials: HTTP 429 for workday amat/wd1/External",
       "Ask-AI: comeet askai/1A.00C: positions data not found on page",
-      "CrowdStrike: HTTP 429 for workday crowdstrike/wd5/crowdstrikecareers",
       "eToro: comeet etoro/41.009: positions data not found on page",
       "Fireblocks: comeet fireblocks/B4.00F: positions data not found on page",
       "HPE: HTTP 429 for workday hpe/wd5/Jobsathpe",
@@ -1695,8 +1698,8 @@
       "checked": 5,
       "closed": []
     },
-    "openJobs": 40,
-    "newToday": 2
+    "openJobs": 39,
+    "newToday": 0
   },
   "logos": {
     "checked": 4,
