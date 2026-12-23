@@ -13,6 +13,13 @@
       "id": "matia",
       "foundAt": "2026-11-20T14:05:08.772Z",
       "from": "probe"
+    },
+    {
+      "name": "GitLab",
+      "ats": "greenhouse",
+      "id": "gitlab",
+      "foundAt": "2026-12-23T12:23:19.392Z",
+      "from": "probe"
     }
   ]
 }

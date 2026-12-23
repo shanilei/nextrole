@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-12-22T12:45:31.627Z",
+  "updatedAt": "2026-12-23T12:23:19.392Z",
   "jobs": [
+    {
+      "key": "linkedin:https://uk.linkedin.com/jobs/view/staff-product-designer-ai-models-at-gitlab-4505437952",
+      "title": "Staff Product Designer, AI Models",
+      "company": "GitLab - Jobs",
+      "location": "Israel",
+      "url": "https://uk.linkedin.com/jobs/view/staff-product-designer-ai-models-at-gitlab-4505437952",
+      "postedAt": null,
+      "description": "Apply for Staff Product Designer, AI Models at GitLab in United Kingdom ... The role is open to candidates in the UK, Poland, and Israel, and reports to the ...",
+      "via": "LinkedIn",
+      "source": "feed:google",
+      "level": "Senior+",
+      "minYears": null,
+      "firstSeen": "2026-12-23T12:23:19.392Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
+      "status": "open"
+    },
+    {
+      "key": "linkedin:https://uk.linkedin.com/jobs/view/staff-product-designer-ai-automations-and-events-at-gitlab-4505445806",
+      "title": "Staff Product Designer, AI Automations and Events",
+      "company": "GitLab",
+      "location": "Israel",
+      "url": "https://uk.linkedin.com/jobs/view/staff-product-designer-ai-automations-and-events-at-gitlab-4505445806",
+      "postedAt": null,
+      "description": "Apply for Staff Product Designer, AI Automations and Events at GitLab in United Kingdom ... The role is open to candidates in the UK, Poland, and Israel, and ...",
+      "via": "LinkedIn",
+      "source": "feed:google",
+      "level": "Senior+",
+      "minYears": null,
+      "firstSeen": "2026-12-23T12:23:19.392Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
+      "status": "open"
+    },
+    {
+      "key": "post:https://www.linkedin.com/posts/julieturgeon_rare-product-design-opportunity-at-the-activity-7538975147551215616-hkH5",
+      "kind": "post",
+      "title": "Product Designer",
+      "company": "",
+      "author": "Julieturgeon",
+      "location": "Israel",
+      "url": "https://www.linkedin.com/posts/julieturgeon_rare-product-design-opportunity-at-the-activity-7538975147551215616-hkH5",
+      "postedAt": null,
+      "description": "✨ My team is hiring a contract product designer to help bring an art history learning platform to life. We're looking for someone to join us in the coming ...",
+      "via": "פוסט ב-LinkedIn",
+      "source": "feed:google",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-12-23T12:23:19.392Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
+      "status": "open"
+    },
+    {
+      "key": "post:https://www.linkedin.com/posts/meiramarin_%D7%90%D7%AA-%D7%90%D7%99%D7%99%D7%91%D7%99-%D7%90%D7%A0%D7%99-%D7%9E%D7%9B%D7%99%D7%A8-%D7%95%D7%90%D7%A0%D7%99-%D7%99%D7%95%D7%93%D7%A2-%D7%A9%D7%99%D7%A9-%D7%9E%D7%90%D7%97%D7%95%D7%A8%D7%99-%D7%94%D7%A4%D7%95%D7%A1%D7%98-activity-7540783141515624448-eCqw",
+      "kind": "post",
+      "title": "Senior Product Designer",
+      "company": "",
+      "author": "Meiramarin",
+      "location": "Israel",
+      "url": "https://www.linkedin.com/posts/meiramarin_%D7%90%D7%AA-%D7%90%D7%99%D7%99%D7%91%D7%99-%D7%90%D7%A0%D7%99-%D7%9E%D7%9B%D7%99%D7%A8-%D7%95%D7%90%D7%A0%D7%99-%D7%99%D7%95%D7%93%D7%A2-%D7%A9%D7%99%D7%A9-%D7%9E%D7%90%D7%97%D7%95%D7%A8%D7%99-%D7%94%D7%A4%D7%95%D7%A1%D7%98-activity-7540783141515624448-eCqw",
+      "postedAt": null,
+      "description": "אם אתם מחפשים Senior Product Designer או UX/UI Lead עם הבנה עמוקה בעולמות ה-Tech, Hardware ו-AI, שווה לכם להכיר אותו. AB Denizel. 1w. יש לי בעיה מקצועית קטנה: ...",
+      "via": "פוסט ב-LinkedIn",
+      "source": "feed:google",
+      "level": "Senior+",
+      "minYears": null,
+      "firstSeen": "2026-12-23T12:23:19.392Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:earnix/93.00B:72.77A",
+      "title": "Product Designer - Maternity Leave Replacement (7 months)",
+      "location": "Ramat Gan, Israel, Ramat Gan, IL",
+      "url": "https://www.comeet.com/jobs/earnix/93.00B/product-designer---maternity-leave-replacement-7-months/72.77A",
+      "postedAt": "2026-12-23T11:04:29.000Z",
+      "remote": true,
+      "description": "Description\nWe are looking for a Senior Product Designer to own a key product at a critical time for the company. Someone who can quickly absorb complex material, make smart design decisions under ambiguity, and deliver high-quality results on a tight timeline. Beyond the product itself, you will contribute to and maintain our design system and help improve the design workflow across the product lifecycle. \n What You Will Do: \n Take end-to-end ownership of a high-priority product, driving its design vision, UX strategy, and delivery. \n Level up the product: identify the highest-impact design gaps, prioritize them analytically, and drive measurable improvements to key user journeys. \n Evolve and maintain the design system, enrich the design language, and ensure consistency and scalability across products. \n Collaborate with the design team, as well as product managers, engineering, and other stakeholders. \n Rapidly comprehend complex domains, systems, and workflows, translating business, customer, and technical needs into clear UX solutions. \n Ground decisions in design methodology, UX research, and best practices, applying them pragmatically. \n Apply critical thinking to AI output, requirements, user data, and stakeholder feedback, alongside a system-level approach to the product, its workflows, and cross-platform elements before committing to a solution.\nRequirements\nYou’ll do it using: \n 3-5 years of product design experience, with a proven track record of owning complex, data-heavy B2B or enterprise products (e.g., fintech, insuretech, analytics). \n Experience leading design end to end, from discovery and testing through iteration, in an agile environment, working closely with product, engineering, and business stakeholders. \n Strong analytical skills, with comfort working with data, models, and domain experts. \n Ability to make sound decisions with incomplete information and iterate quickly. \n Expert-level Figma skills and familiarity with front-end principles. \n Hands-on experience with AI-assisted design, AI prototyping, and builder tools. \n A portfolio demonstrating strong UX methodology: research, information architecture, and a high bar for UI craft and detail. \n You’ll Excel By: \n Working effectively in a fast-paced, growing, and global environment. \n Bringing a creative yet structured approach to problem-solving and prioritization. \n Communicating clearly and professionally with your team lead, product managers, engineering, and business stakeholders. \n Being independent, proactive, and improving design workflows across the product lifecycle.\nPosition Intro\nEarnix is the first AI company purpose-built for insurance decisioning, providing the industry with the intelligence, governance, and decisioning agility to drive profitable growth, improve resilience, and operate with speed and precision in a rapidly changing risk environment. A trusted provider of production-grade AI and decisioning technology, Earnix builds on more than 25 years of experience in artificial intelligence risk, pricing, rating, analytics, and decisioning. Earnix brings vertical AI into the workflows and decisions that shape insurance performance across insurers’ pricing, underwriting, claims, customer engagement, retention, and other insurers high-value insurance moments. Earnix’s AIOS enables insurers to orchestrate intelligence across the insurance decision lifecycle and drive governed, real-time decisions that deliver measurable business outcomes. Earnix is headquartered in Boston, MA and has been innovating for insurers and banks since 2001 with customers in over 35 countries across six continents and offices in the Americas, Europe, Asia Pacific, and Israel.",
+      "company": "Earnix",
+      "source": "comeet:earnix/93.00B",
+      "level": "Mid",
+      "minYears": 3,
+      "firstSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:fiverr/60.002:DF.473",
+      "title": "Senior Product Designer",
+      "location": "Tel Aviv, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/fiverr/60.002/senior-product-designer/DF.473",
+      "postedAt": "2026-12-23T08:29:42.000Z",
+      "remote": true,
+      "description": "Description\nWorking in Product means making bold decisions with the data you have. You're the type that always asks, “Is there a better way?” From product managers to designers to researchers, the people who thrive here are strategic by nature, curious by default, and comfortable sailing without a full map. So if you challenge assumptions and know how to bring multiple stakeholders together, the Fiverr Product team might be your place.\n Fiverr’s design team is growing, and we’re hiring a Senior Product Designer who will shape how millions of buyers and talent experience Fiverr, with a strong focus on mobile. You’ll work in a team that treats AI as a daily design partner, not a side experiment: you’ll use tools like Claude to research, explore, prototype, and ship faster, and help the rest of the team do the same.\n You’re a leading figure without needing a title. You raise the bar through your craft, your clarity, and the way you bring people along.\nWhat am I going to do?\n• Own end-to-end design for key mobile experiences (iOS, Android, mobile web), from problem framing and research to polished, shipped UI. \n• Work AI-first: use Claude and similar tools across your process (synthesizing research, generating and pressure-testing options, building working prototypes, writing specs and edge cases). Share what works so the team learns with you. \n• Lead by influence: set direction in your area, run design critiques, mentor designers, and be the person PMs, engineers, and peers want in the room. \n• Partner closely with PMs, engineers, researchers, and content designers. Communicate early and often, share work in progress, and make decisions visible. \n• Identify pain points across the full user journey and solve them with hypotheses, experiments, and data. \n• Improve existing flows and craft new ones that feel native to mobile: thumb-friendly, fast, clear, and accessible. \n• Build and evolve Penta, our design system, by contributing components, patterns, and feedback that keep our products consistent. \n• Prototype and iterate in the open, from Figma to coded prototypes, until the experience is right. \n• Work with engineering through implementation to make sure what ships matches the design intent.\nRequirements\n• 6+ years as a Product Designer (UX and UI) in consumer, marketplace, or SaaS products, with a strong portfolio of shipped mobile work. \n• Deep mobile craft: platform conventions (iOS HIG, Material), gestures, responsive behavior, performance, and accessibility. \n• Hands-on experience using AI in your design workflow (Claude, Cursor, v0, or similar), and a real point of view on where it helps and where it doesn’t. \n• Strong communication: you explain your thinking clearly, give and receive feedback well, and keep stakeholders aligned without friction. \n• A team-player mindset: you share credit, lift others, and care about the team’s output as much as your own. \n• Experience leading without authority: driving alignment, mentoring peers, or influencing product direction. \n• Strong proficiency in Figma, plus working knowledge of front-end concepts (component libraries, tokens, Lottie, handoff). \n• Analytical thinking, attention to detail, and comfort with ambiguity and complex, fast-moving environments \n• Comfort working with Agile tools (Jira, Monday, etc.). \n Nice to have \n • Experience designing marketplace, two-sided, or transactional products. \n• Quantitative and qualitative research experience, or close work with UX researchers. \n• Experience with design systems at scale. \n• Coded prototyping (React, SwiftUI) or vibe-coding experience. \n• A degree in Design, HCI, Cognitive or Applied Psychology, or a related field. \n ***include a link to your portfolio. For one or two mobile projects, tell us about your role, your decisions, and how AI was part of your process.\nEqual opportunities\nAt Fiverr, we know that talent has no single face. We welcome talent from everywhere and everyone because it makes everything we build better. Need accommodations? Just ask. And if this role excites you but you don't tick every box, apply anyway. The best people rarely fit the mold exactly.",
+      "company": "Fiverr",
+      "source": "comeet:fiverr/60.002",
+      "level": "Senior+",
+      "minYears": 6,
+      "firstSeen": "2026-11-10T13:31:38.454Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:play_perfect/69.001:7D.37C",
+      "title": "Head of UX/UI & Creative",
+      "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
+      "url": "https://www.comeet.com/jobs/play_perfect/69.001/head-of-uxui--creative/7D.37C",
+      "postedAt": "2026-12-22T13:04:57.000Z",
+      "remote": false,
+      "description": "Description\nPlay Perfect is a fast-growing mobile gaming company that provides entertainment to millions of users around the world. The company is headquartered in Tel Aviv. \n With a team of talented and passionate developers, designers, industry experts and gamers, Play Perfect is at the forefront of creating immersive gaming experiences that engage players on a whole new level. \n As we continue to push the boundaries of what is possible in gaming, Play Perfect is poised to shape the future of the industry and redefine what it means to be a skill-based gaming company. \n As we expand, we're seeking an exceptional Head of UX/UI & Creative to join our team! \n You will own the artistic direction and the player experience of all Play Perfect games, and lead the team behind them: our UX/UI designers, monetization designers and tech artists. You will work hand in hand with Product and Business to build and maintain a top-quality game portfolio, set the creative tone for every new game and initiative, and grow a team of professionals. You lead by example, and roll up your sleeves when it counts, mainly to train the team and lift the standard. \n Responsibilities: \n Creative Direction: \n • Own the artistic direction and visual identity of all our games, from concept to live operations \n• Set the creative tone for every new game and initiative, from the first vision board to launch \n• Own the player experience of our key screens and flows, such as the lobby, store and live-ops, and drive bold, well-argued changes where they serve players and the business \n• Take complex new product requirements and crack them from the UX side: turn an open problem into a clear, simple player experience, rather than redoing features we already have \n• Set and uphold the quality bar: review all UX/UI, art and monetization assets for quality and consistency \n Leadership: \n • Lead, mentor and inspire the UX/UI designers, monetization designers and tech artists across all games \n• Hire and grow the team as our portfolio grows \n• Define the team's processes, design system, tools and AI-powered workflows \n• Balance day-to-day delivery with long-term creative strategy \n Partnership: \n • Work hand in hand with Product and Business to develop and maintain a top-quality game portfolio \n• Partner with Product, Monetization, LiveOps, CRM and Marketing to turn business goals into great player experiences \n• Measure the impact of design decisions through A/B tests and data, and iterate on the results \n Hands-on: \n • Lead by example: deliver hands-on work when needed (UX flows, wireframes, polished UI, concept art, vision boards), mainly to train the team and raise the bar\nRequirements\n• At least 7 years of experience in UX/UI, visual design or game art, with at least 3 years leading a design team \n• Proven experience in the mobile games industry, including live-ops and monetization features \n• Outstanding visual and artistic skills, with a sharp eye for detail and style \n• Deep understanding of UX: player flows, information hierarchy, navigation, wireframes and prototyping in Figma \n• Proven ability to solve new, complex product problems from the UX side, from a blank page to a clear concept \n• Strong understanding of game monetization: stores, offers, live-ops events and the economy behind them \n• Data-driven: comfortable with KPIs and A/B tests, and with tying design decisions to business results \n• Solid understanding of tech-art workflows (asset pipelines, animation, VFX and implementation in the game engine), and experience leading tech artists \n• Proven track record of hiring, mentoring and growing designers \n• Experience in matrix management and cross-team leadership \n• Strategic thinker with hands-on execution skills, able to switch between vision and detail \n• Excellent communication and presentation skills: able to sell a vision to leadership and to the team \n• Solid familiarity with Photoshop and game-ready assets \n• Experience integrating AI tools into creative workflows \n Nice to have: \n • Experience with skill-based or real-money games \n• Experience building and maintaining a design system across several games \n Only applications that include a portfolio link will be reviewed",
+      "company": "Play Perfect",
+      "source": "comeet:play_perfect/69.001",
+      "level": "Senior+",
+      "minYears": 7,
+      "firstSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
+      "status": "open"
+    },
     {
       "key": "comeet:play_perfect/69.001:44.47C",
       "title": "Senior UX/UI Designer",
@@ -14,23 +130,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:earnix/93.00B:72.77A",
-      "title": "Product Designer - Maternity Leave Replacement (7 month)",
-      "location": "Ramat Gan, Israel, Ramat Gan, IL",
-      "url": "https://www.comeet.com/jobs/earnix/93.00B/product-designer---maternity-leave-replacement-7-month/72.77A",
-      "postedAt": "2026-12-22T12:15:37.000Z",
-      "remote": true,
-      "description": "Description\nWe are looking for a Senior Product Designer to own a key product at a critical time for the company. Someone who can quickly absorb complex material, make smart design decisions under ambiguity, and deliver high-quality results on a tight timeline. Beyond the product itself, you will contribute to and maintain our design system and help improve the design workflow across the product lifecycle. \n What You Will Do: \n Take end-to-end ownership of a high-priority product, driving its design vision, UX strategy, and delivery. \n Level up the product: identify the highest-impact design gaps, prioritize them analytically, and drive measurable improvements to key user journeys. \n Evolve and maintain the design system, enrich the design language, and ensure consistency and scalability across products. \n Collaborate with the design team, as well as product managers, engineering, and other stakeholders. \n Rapidly comprehend complex domains, systems, and workflows, translating business, customer, and technical needs into clear UX solutions. \n Ground decisions in design methodology, UX research, and best practices, applying them pragmatically. \n Apply critical thinking to AI output, requirements, user data, and stakeholder feedback, alongside a system-level approach to the product, its workflows, and cross-platform elements before committing to a solution.\nRequirements\nYou’ll do it using: \n 6+ years of product design experience, with a proven track record of owning complex, data-heavy B2B or enterprise products (e.g., fintech, insuretech, analytics). \n Experience leading design end to end, from discovery and testing through iteration, in an agile environment, working closely with product, engineering, and business stakeholders. \n Strong analytical skills, with comfort working with data, models, and domain experts. \n Ability to make sound decisions with incomplete information and iterate quickly. \n Expert-level Figma skills and familiarity with front-end principles. \n Hands-on experience with AI-assisted design, AI prototyping, and builder tools. \n A portfolio demonstrating strong UX methodology: research, information architecture, and a high bar for UI craft and detail. \n A bachelor's degree in industrial design, visual design, HCI, or a related field is a plus. \n You’ll Excel By: \n Working effectively in a fast-paced, growing, and global environment. \n Bringing a creative yet structured approach to problem-solving and prioritization. \n Communicating clearly and professionally with your team lead, product managers, engineering, and business stakeholders. \n Being independent, proactive, and improving design workflows across the product lifecycle.\nPosition Intro\nEarnix is the first AI company purpose-built for insurance decisioning, providing the industry with the intelligence, governance, and decisioning agility to drive profitable growth, improve resilience, and operate with speed and precision in a rapidly changing risk environment. A trusted provider of production-grade AI and decisioning technology, Earnix builds on more than 25 years of experience in artificial intelligence risk, pricing, rating, analytics, and decisioning. Earnix brings vertical AI into the workflows and decisions that shape insurance performance across insurers’ pricing, underwriting, claims, customer engagement, retention, and other insurers high-value insurance moments. Earnix’s AIOS enables insurers to orchestrate intelligence across the insurance decision lifecycle and drive governed, real-time decisions that deliver measurable business outcomes. Earnix is headquartered in Boston, MA and has been innovating for insurers and banks since 2001 with customers in over 35 countries across six continents and offices in the Americas, Europe, Asia Pacific, and Israel.",
-      "company": "Earnix",
-      "source": "comeet:earnix/93.00B",
-      "level": "Senior+",
-      "minYears": 6,
-      "firstSeen": "2026-12-22T12:45:31.627Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -46,39 +146,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:play_perfect/69.001:7D.37C",
-      "title": "Head of UX/UI & Creative",
-      "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
-      "url": "https://www.comeet.com/jobs/play_perfect/69.001/head-of-uxui--creative/7D.37C",
-      "postedAt": "2026-12-22T11:26:26.000Z",
-      "remote": false,
-      "description": "Description\nPlay Perfect is a fast-growing mobile gaming company that provides entertainment to millions of users around the world. The company is headquartered in Tel Aviv. \n With a team of talented and passionate developers, designers, industry experts and gamers, Play Perfect is at the forefront of creating immersive gaming experiences that engage players on a whole new level. \n As we continue to push the boundaries of what is possible in gaming, Play Perfect is poised to shape the future of the industry and redefine what it means to be a skill-based gaming company. \n As we expand, we're seeking an exceptional Head of UX/UI & Creative to join our team! \n You will own the artistic direction and the player experience of all Play Perfect games, and lead the team behind them: our UX/UI designers, monetization designers and tech artists. You will work hand in hand with Product and Business to build and maintain a top-quality game portfolio, set the creative tone for every new game and initiative, and grow a team of professionals. You lead by example, and roll up your sleeves when it counts, mainly to train the team and lift the standard. \n Responsibilities: \n Creative Direction: \n • Own the artistic direction and visual identity of all our games, from concept to live operations \n• Set the creative tone for every new game and initiative, from the first vision board to launch \n• Own the player experience of our key screens and flows, such as the lobby, store and live-ops, and drive bold, well-argued changes where they serve players and the business \n• Take complex new product requirements and crack them from the UX side: turn an open problem into a clear, simple player experience, rather than redoing features we already have \n• Set and uphold the quality bar: review all UX/UI, art and monetization assets for quality and consistency \n Leadership: \n • Lead, mentor and inspire the UX/UI designers, monetization designers and tech artists across all games \n• Hire and grow the team as our portfolio grows \n• Define the team's processes, design system, tools and AI-powered workflows \n• Balance day-to-day delivery with long-term creative strategy \n Partnership: \n • Work hand in hand with Product and Business to develop and maintain a top-quality game portfolio \n• Partner with Product, Monetization, LiveOps, CRM and Marketing to turn business goals into great player experiences \n• Measure the impact of design decisions through A/B tests and data, and iterate on the results \n Hands-on: \n • Lead by example: deliver hands-on work when needed (UX flows, wireframes, polished UI, concept art, vision boards), mainly to train the team and raise the bar\nRequirements\n• At least 7 years of experience in UX/UI, visual design or game art, with at least 3 years leading a design team \n• Proven experience in the mobile games industry, including live-ops and monetization features \n• Outstanding visual and artistic skills, with a sharp eye for detail and style \n• Deep understanding of UX: player flows, information hierarchy, navigation, wireframes and prototyping in Figma \n• Proven ability to solve new, complex product problems from the UX side, from a blank page to a clear concept \n• Strong understanding of game monetization: stores, offers, live-ops events and the economy behind them \n• Data-driven: comfortable with KPIs and A/B tests, and with tying design decisions to business results \n• Solid understanding of tech-art workflows (asset pipelines, animation, VFX and implementation in the game engine), and experience leading tech artists \n• Proven track record of hiring, mentoring and growing designers \n• Experience in matrix management and cross-team leadership \n• Strategic thinker with hands-on execution skills, able to switch between vision and detail \n• Excellent communication and presentation skills: able to sell a vision to leadership and to the team \n• Solid familiarity with Photoshop and game-ready assets \n• Experience integrating AI tools into creative workflows \n Nice to have: \n • Experience with skill-based or real-money games \n• Experience building and maintaining a design system across several games \n Only applications that include a portfolio link will be reviewed",
-      "company": "Play Perfect",
-      "source": "comeet:play_perfect/69.001",
-      "level": "Senior+",
-      "minYears": 7,
-      "firstSeen": "2026-12-22T12:45:31.627Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:fiverr/60.002:DF.473",
-      "title": "Senior Product Designer",
-      "location": "Tel Aviv, Tel Aviv-Yafo, IL",
-      "url": "https://www.comeet.com/jobs/fiverr/60.002/senior-product-designer/DF.473",
-      "postedAt": "2026-12-22T11:20:07.000Z",
-      "remote": true,
-      "description": "Description\nWorking in Product means making bold decisions with the data you have. You're the type that always asks, “Is there a better way?” From product managers to designers to researchers, the people who thrive here are strategic by nature, curious by default, and comfortable sailing without a full map. So if you challenge assumptions and know how to bring multiple stakeholders together, the Fiverr Product team might be your place.\n Fiverr’s design team is growing, and we’re hiring a Senior Product Designer who will shape how millions of buyers and talent experience Fiverr, with a strong focus on mobile. You’ll work in a team that treats AI as a daily design partner, not a side experiment: you’ll use tools like Claude to research, explore, prototype, and ship faster, and help the rest of the team do the same.\n You’re a leading figure without needing a title. You raise the bar through your craft, your clarity, and the way you bring people along.\nWhat am I going to do?\n• Own end-to-end design for key mobile experiences (iOS, Android, mobile web), from problem framing and research to polished, shipped UI. \n• Work AI-first: use Claude and similar tools across your process (synthesizing research, generating and pressure-testing options, building working prototypes, writing specs and edge cases). Share what works so the team learns with you. \n• Lead by influence: set direction in your area, run design critiques, mentor designers, and be the person PMs, engineers, and peers want in the room. \n• Partner closely with PMs, engineers, researchers, and content designers. Communicate early and often, share work in progress, and make decisions visible. \n• Identify pain points across the full user journey and solve them with hypotheses, experiments, and data. \n• Improve existing flows and craft new ones that feel native to mobile: thumb-friendly, fast, clear, and accessible. \n• Build and evolve Penta, our design system, by contributing components, patterns, and feedback that keep our products consistent. \n• Prototype and iterate in the open, from Figma to coded prototypes, until the experience is right. \n• Work with engineering through implementation to make sure what ships matches the design intent.\nRequirements\n• 6+ years as a Product Designer (UX and UI) in consumer, marketplace, or SaaS products, with a strong portfolio of shipped mobile work. \n• Deep mobile craft: platform conventions (iOS HIG, Material), gestures, responsive behavior, performance, and accessibility. \n• Hands-on experience using AI in your design workflow (Claude, Cursor, v0, or similar), and a real point of view on where it helps and where it doesn’t. \n• Strong communication: you explain your thinking clearly, give and receive feedback well, and keep stakeholders aligned without friction. \n• A team-player mindset: you share credit, lift others, and care about the team’s output as much as your own. \n• Experience leading without authority: driving alignment, mentoring peers, or influencing product direction. \n• Strong proficiency in Figma, plus working knowledge of front-end concepts (component libraries, tokens, Lottie, handoff). \n• Analytical thinking, attention to detail, and comfort with ambiguity and complex, fast-moving environments \n• Comfort working with Agile tools (Jira, Monday, etc.). \n Nice to have \n • Experience designing marketplace, two-sided, or transactional products. \n• Quantitative and qualitative research experience, or close work with UX researchers. \n• Experience with design systems at scale. \n• Coded prototyping (React, SwiftUI) or vibe-coding experience. \n• A degree in Design, HCI, Cognitive or Applied Psychology, or a related field. \n ***include a link to your portfolio. For one or two mobile projects, tell us about your role, your decisions, and how AI was part of your process.\nEqual opportunities\nAt Fiverr, we know that talent has no single face. We welcome talent from everywhere and everyone because it makes everything we build better. Need accommodations? Just ask. And if this role excites you but you don't tick every box, apply anyway. The best people rarely fit the mold exactly.",
-      "company": "Fiverr",
-      "source": "comeet:fiverr/60.002",
-      "level": "Senior+",
-      "minYears": 6,
-      "firstSeen": "2026-11-10T13:31:38.454Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -94,7 +162,7 @@
       "level": "Mid",
       "minYears": 3,
       "firstSeen": "2026-12-17T11:43:48.647Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -110,7 +178,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-21T13:04:55.808Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -144,7 +212,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -160,7 +228,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-12-18T11:24:26.909Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -176,9 +244,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-11T12:46:02.080Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-22T12:45:31.627Z"
+      "linkCheckedAt": "2026-12-23T12:23:19.392Z"
     },
     {
       "key": "ashby:honeybook:566b1b4f-e48e-4eb9-8ae9-d46b8aee2541",
@@ -193,7 +261,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-12-18T11:24:26.909Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -209,7 +277,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -225,9 +293,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-21T13:04:55.808Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-22T12:45:31.627Z"
+      "linkCheckedAt": "2026-12-23T12:23:19.392Z"
     },
     {
       "key": "linkedin:https://il.linkedin.com/jobs/view/freelance-product-designer-at-salant-id-4487482481",
@@ -290,7 +358,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-16T01:16:47.250Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -356,7 +424,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -372,7 +440,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -388,9 +456,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-22T12:45:31.627Z"
+      "linkCheckedAt": "2026-12-23T12:23:19.392Z"
     },
     {
       "key": "smartrecruiters:Wix2:744000164755712",
@@ -405,7 +473,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -421,7 +489,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-12-01T23:56:57.020Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -437,9 +505,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-22T12:45:31.627Z"
+      "linkCheckedAt": "2026-12-23T12:23:19.392Z"
     },
     {
       "key": "comeet:guardio/57.000:18.571",
@@ -454,7 +522,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -470,7 +538,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -486,7 +554,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -502,7 +570,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -518,7 +586,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -534,7 +602,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -550,7 +618,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -566,7 +634,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -584,7 +652,7 @@
       "firstSeen": "2026-11-03T13:53:11.288Z",
       "lastSeen": "2026-12-17T11:43:48.647Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-22T12:45:31.627Z"
+      "linkCheckedAt": "2026-12-23T12:23:19.392Z"
     },
     {
       "key": "greenhouse:scaleops:4921333101",
@@ -599,7 +667,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {
@@ -615,7 +683,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-23T12:23:19.392Z",
       "status": "open"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-22T12:45:31.627Z",
+  "runAt": "2026-12-23T12:23:19.392Z",
   "companies": [
     {
       "company": "365Scores",
@@ -84,7 +84,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "appsflyer",
-      "total": 44,
+      "total": 43,
       "matches": 0
     },
     {
@@ -108,7 +108,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "artlist/85.003",
-      "total": 24,
+      "total": 25,
       "matches": 0
     },
     {
@@ -153,7 +153,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "axonius",
-      "total": 19,
+      "total": 17,
       "matches": 0
     },
     {
@@ -169,7 +169,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "catonetworks",
-      "total": 113,
+      "total": 108,
       "matches": 1
     },
     {
@@ -177,7 +177,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "ceragon/D3.003",
-      "total": 26,
+      "total": 22,
       "matches": 0
     },
     {
@@ -217,7 +217,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "Claroty/F2.004",
-      "total": 37,
+      "total": 40,
       "matches": 0
     },
     {
@@ -233,7 +233,7 @@
       "status": "ok",
       "ats": "lever",
       "id": "cloudinary",
-      "total": 16,
+      "total": 17,
       "matches": 0
     },
     {
@@ -249,7 +249,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "cognyte/F2.009",
-      "total": 33,
+      "total": 29,
       "matches": 0
     },
     {
@@ -257,7 +257,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "comm-it/76.008",
-      "total": 132,
+      "total": 136,
       "matches": 0
     },
     {
@@ -265,7 +265,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "connecteam",
-      "total": 82,
+      "total": 81,
       "matches": 0
     },
     {
@@ -281,7 +281,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "coralogix/06.004",
-      "total": 61,
+      "total": 58,
       "matches": 0
     },
     {
@@ -302,7 +302,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "cyera/17.008",
-      "total": 240,
+      "total": 241,
       "matches": 0
     },
     {
@@ -318,7 +318,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "datadog",
-      "total": 396,
+      "total": 387,
       "matches": 0
     },
     {
@@ -326,7 +326,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "datarails",
-      "total": 9,
+      "total": 10,
       "matches": 0
     },
     {
@@ -358,7 +358,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "drivenets/72.006",
-      "total": 61,
+      "total": 59,
       "matches": 0
     },
     {
@@ -403,7 +403,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "exodigo/89.005",
-      "total": 35,
+      "total": 21,
       "matches": 0
     },
     {
@@ -419,7 +419,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "finout",
-      "total": 14,
+      "total": 13,
       "matches": 0
     },
     {
@@ -448,7 +448,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "forter",
-      "total": 22,
+      "total": 21,
       "matches": 0
     },
     {
@@ -456,7 +456,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "fullpath/54.002",
-      "total": 16,
+      "total": 14,
       "matches": 0
     },
     {
@@ -488,7 +488,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "gongio",
-      "total": 63,
+      "total": 65,
       "matches": 0
     },
     {
@@ -544,7 +544,7 @@
       "status": "ok",
       "ats": "lever",
       "id": "houzz",
-      "total": 9,
+      "total": 10,
       "matches": 0
     },
     {
@@ -590,7 +590,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "integritylabs/43.009",
-      "total": 8,
+      "total": 7,
       "matches": 0
     },
     {
@@ -611,7 +611,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "jfrog",
-      "total": 85,
+      "total": 84,
       "matches": 0
     },
     {
@@ -627,7 +627,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "kaltura/E2.00D",
-      "total": 23,
+      "total": 24,
       "matches": 0
     },
     {
@@ -648,7 +648,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "lemonade",
-      "total": 56,
+      "total": 57,
       "matches": 2
     },
     {
@@ -709,7 +709,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "medison/67.00A",
-      "total": 64,
+      "total": 63,
       "matches": 0
     },
     {
@@ -725,7 +725,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "mixtiles",
-      "total": 11,
+      "total": 12,
       "matches": 0
     },
     {
@@ -733,7 +733,7 @@
       "status": "ok",
       "ats": "lever_eu",
       "id": "mobileye",
-      "total": 119,
+      "total": 89,
       "matches": 0
     },
     {
@@ -751,7 +751,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "mongodb",
-      "total": 449,
+      "total": 447,
       "matches": 0
     },
     {
@@ -820,7 +820,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "nice",
-      "total": 153,
+      "total": 158,
       "matches": 0
     },
     {
@@ -882,7 +882,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "optimove",
-      "total": 4,
+      "total": 3,
       "matches": 0
     },
     {
@@ -906,7 +906,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "pagaya",
-      "total": 11,
+      "total": 12,
       "matches": 0
     },
     {
@@ -922,7 +922,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "papayagaming/46.00B",
-      "total": 12,
+      "total": 11,
       "matches": 2
     },
     {
@@ -930,7 +930,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "papayaglobal/16.005",
-      "total": 32,
+      "total": 31,
       "matches": 0
     },
     {
@@ -938,7 +938,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "payoneer",
-      "total": 103,
+      "total": 100,
       "matches": 0
     },
     {
@@ -962,7 +962,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "personetics/83.00a",
-      "total": 7,
+      "total": 5,
       "matches": 0
     },
     {
@@ -970,7 +970,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "pi-security",
-      "total": 9,
+      "total": 6,
       "matches": 0
     },
     {
@@ -986,7 +986,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "play_perfect/69.001",
-      "total": 12,
+      "total": 13,
       "matches": 2
     },
     {
@@ -1007,7 +1007,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "port/59.004",
-      "total": 21,
+      "total": 18,
       "matches": 0
     },
     {
@@ -1024,7 +1024,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "quantummachines/D6.000",
-      "total": 94,
+      "total": 93,
       "matches": 0
     },
     {
@@ -1072,7 +1072,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "riskified",
-      "total": 48,
+      "total": 46,
       "matches": 0
     },
     {
@@ -1089,7 +1089,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "rubrik",
-      "total": 239,
+      "total": 233,
       "matches": 0
     },
     {
@@ -1097,7 +1097,7 @@
       "status": "ok",
       "ats": "workday",
       "id": "salesforce/wd12/External_Career_Site",
-      "total": 74,
+      "total": 70,
       "matches": 0
     },
     {
@@ -1105,7 +1105,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "saltsecurity",
-      "total": 13,
+      "total": 12,
       "matches": 0
     },
     {
@@ -1137,7 +1137,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "semperis",
-      "total": 19,
+      "total": 18,
       "matches": 0
     },
     {
@@ -1185,7 +1185,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "similarweb",
-      "total": 41,
+      "total": 37,
       "matches": 0
     },
     {
@@ -1201,7 +1201,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "snowflake",
-      "total": 397,
+      "total": 401,
       "matches": 0
     },
     {
@@ -1209,7 +1209,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "snyk",
-      "total": 37,
+      "total": 39,
       "matches": 0
     },
     {
@@ -1217,7 +1217,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "solaredge/71.00A",
-      "total": 98,
+      "total": 100,
       "matches": 0
     },
     {
@@ -1262,7 +1262,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "taboola",
-      "total": 28,
+      "total": 24,
       "matches": 0
     },
     {
@@ -1278,7 +1278,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "team8/61.003",
-      "total": 46,
+      "total": 47,
       "matches": 0
     },
     {
@@ -1294,7 +1294,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "torq",
-      "total": 40,
+      "total": 39,
       "matches": 0
     },
     {
@@ -1302,7 +1302,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "transmitsecurity",
-      "total": 12,
+      "total": 11,
       "matches": 0
     },
     {
@@ -1342,7 +1342,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "upwind/49.004",
-      "total": 89,
+      "total": 90,
       "matches": 0
     },
     {
@@ -1350,7 +1350,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "uveye/92.00F",
-      "total": 24,
+      "total": 23,
       "matches": 0
     },
     {
@@ -1358,7 +1358,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "vastdata/43.001",
-      "total": 268,
+      "total": 270,
       "matches": 1
     },
     {
@@ -1366,7 +1366,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "vega/C9.009",
-      "total": 30,
+      "total": 32,
       "matches": 0
     },
     {
@@ -1390,7 +1390,7 @@
       "status": "ok",
       "ats": "lever",
       "id": "walkme",
-      "total": 36,
+      "total": 38,
       "matches": 1
     },
     {
@@ -1406,7 +1406,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "waterfall-security/C7.009",
-      "total": 8,
+      "total": 7,
       "matches": 0
     },
     {
@@ -1430,7 +1430,7 @@
       "status": "ok",
       "ats": "smartrecruiters",
       "id": "Wix2",
-      "total": 85,
+      "total": 87,
       "matches": 4
     },
     {
@@ -1438,7 +1438,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "wizinc",
-      "total": 82,
+      "total": 81,
       "matches": 1
     },
     {
@@ -1446,7 +1446,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "wonderful",
-      "total": 137,
+      "total": 136,
       "matches": 1
     },
     {
@@ -1454,7 +1454,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "workiz/f6.006",
-      "total": 6,
+      "total": 4,
       "matches": 0
     },
     {
@@ -1482,14 +1482,16 @@
       "tried": [
         "yad2"
       ],
-      "errors": []
+      "errors": [
+        "workable:yad2 HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/yad2?details=true"
+      ]
     },
     {
       "company": "Yotpo",
       "status": "ok",
       "ats": "greenhouse",
       "id": "yotpo",
-      "total": 5,
+      "total": 7,
       "matches": 0
     },
     {
@@ -1497,7 +1499,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "zenity/19.000",
-      "total": 26,
+      "total": 21,
       "matches": 0
     },
     {
@@ -1529,7 +1531,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "ashleydigital",
-      "total": 12,
+      "total": 11,
       "matches": 1
     },
     {
@@ -1554,10 +1556,10 @@
     {
       "feed": "google",
       "status": "ok",
-      "total": 4,
-      "matches": 3,
-      "added": 2,
-      "duplicates": 1,
+      "total": 10,
+      "matches": 7,
+      "added": 5,
+      "duplicates": 2,
       "notOnCompanyBoard": 0
     }
   ],
@@ -1567,52 +1569,53 @@
       "q": "site:linkedin.com/jobs \"product designer\" Israel",
       "results": 10,
       "links": [
-        "https://il.linkedin.com/jobs/clickhouse-jobs",
-        "https://www.linkedin.com/jobs/uxland-jobs-worldwide",
-        "https://www.linkedin.com/jobs/lowline-jobs-worldwide?f_C=109531378"
+        "https://il.linkedin.com/jobs/clickhouse-jobs-israel",
+        "https://uk.linkedin.com/jobs/view/staff-product-designer-ai-models-at-gitlab-4505437952",
+        "https://www.linkedin.com/jobs/isla-health-b-corp%E2%84%A2-jobs-worldwide"
       ]
     },
     {
       "q": "site:linkedin.com/posts hiring \"product designer\" Israel",
-      "results": 1,
+      "results": 2,
       "links": [
+        "https://www.linkedin.com/posts/julieturgeon_rare-product-design-opportunity-at-the-activity-7538975147551215616-hkH5",
         "https://www.linkedin.com/posts/cryptojobzone_web3jobs-cryptocareers-blockchainhiring-activity-7539001681100042241-XRrn"
       ]
     },
     {
       "q": "site:linkedin.com/jobs \"UX designer\" Israel",
-      "results": 10,
+      "results": 6,
       "links": [
         "https://il.linkedin.com/jobs/view/ui-ux-designer-at-applift-4503374692",
-        "https://www.linkedin.com/jobs/uxland-jobs-worldwide",
+        "https://www.linkedin.com/jobs/isla-health-b-corp%E2%84%A2-jobs-worldwide",
         "https://www.linkedin.com/jobs/lightfox-games-jobs-worldwide?f_C=66299056"
       ]
     },
     {
       "q": "site:linkedin.com/posts (מגייסים OR מחפשים OR דרוש OR דרושה) (UX OR \"מעצב מוצר\" OR \"מעצבת מוצר\" OR \"product designer\")",
-      "results": 5,
+      "results": 8,
       "links": [
+        "https://www.linkedin.com/posts/meiramarin_%D7%90%D7%AA-%D7%90%D7%99%D7%99%D7%91%D7%99-%D7%90%D7%A0%D7%99-%D7%9E%D7%9B%D7%99%D7%A8-%D7%95%D7%90%D7%A0%D7%99-%D7%99%D7%95%D7%93%D7%A2-%D7%A9%D7%99%D7%A9-%D7%9E%D7%90%D7%97%D7%95%D7%A8%D7%99-%D7%94%D7%A4%D7%95%D7%A1%D7%98-activity-7540783141515624448-eCqw",
         "https://www.linkedin.com/posts/rivka-lvov-poduct-designer_opentowork-productdesigner-uxui-activity-7539204542668902401-hdFD",
-        "https://www.linkedin.com/posts/hadas-harel-hypersonnel_%D7%93%D7%A8%D7%95%D7%A9%D7%94-full-stack-developer-react-nodejs-activity-7540686387147304961-3NWp",
-        "https://www.linkedin.com/posts/ued-research-institute-for-user-empowerment_%D7%9C%D7%9E%D7%94-%D7%9C%D7%90-%D7%9B%D7%93%D7%90%D7%99-%D7%9C%D7%91%D7%A7%D7%A9-%D7%9E%D7%94%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9-%D7%9C%D7%96%D7%9B%D7%95%D7%A8-%D7%9E%D7%A9%D7%94%D7%95-activity-7539223148140040192-CoCO"
+        "https://www.linkedin.com/posts/shoval-mizrahi_hmstory-activity-7541144960062939136-pu-H"
       ]
     },
     {
       "q": "site:linkedin.com/jobs \"UI/UX designer\" OR \"UX/UI designer\" Israel",
-      "results": 10,
+      "results": 9,
       "links": [
-        "https://il.linkedin.com/jobs/view/ui-ux-designer-at-applift-4503374692",
-        "https://www.linkedin.com/jobs/uxland-jobs-worldwide",
-        "https://www.linkedin.com/jobs/escalabs-jobs-worldwide?f_C=16225202"
+        "https://www.linkedin.com/jobs/browsi-jobs-worldwide?f_C=10693782",
+        "https://www.linkedin.com/jobs/isla-health-b-corp%E2%84%A2-jobs-worldwide",
+        "https://www.linkedin.com/jobs/itograss-jobs-worldwide"
       ]
     },
     {
       "q": "site:linkedin.com/jobs \"product designer\" \"Tel Aviv\"",
-      "results": 10,
+      "results": 8,
       "links": [
         "https://il.linkedin.com/jobs/clickhouse-jobs-israel",
-        "https://www.linkedin.com/jobs/uxland-jobs-worldwide",
-        "https://www.linkedin.com/jobs/braiins-jobs-worldwide"
+        "https://www.linkedin.com/jobs/isla-health-b-corp%E2%84%A2-jobs-worldwide",
+        "https://www.linkedin.com/jobs/emesent-jobs-worldwide?f_C=18832536"
       ]
     }
   ],
@@ -1624,8 +1627,10 @@
     "unverified": 0
   },
   "probe": {
-    "tried": 0,
-    "found": []
+    "tried": 2,
+    "found": [
+      "GitLab → greenhouse:gitlab"
+    ]
   },
   "linkCheck": {
     "checked": 5,
@@ -1676,7 +1681,7 @@
     ],
     "feeds": [
       "secrettlv: ok +4 (dup 4)",
-      "google: ok +2 (dup 1)"
+      "google: ok +5 (dup 2)"
     ],
     "newBoards": [],
     "manual": {
@@ -1686,18 +1691,20 @@
       "unverified": 0
     },
     "probe": {
-      "tried": 0,
-      "found": []
+      "tried": 2,
+      "found": [
+        "GitLab → greenhouse:gitlab"
+      ]
     },
     "linkCheck": {
       "checked": 5,
       "closed": []
     },
-    "openJobs": 38,
-    "newToday": 2
+    "openJobs": 42,
+    "newToday": 4
   },
   "logos": {
-    "checked": 4,
+    "checked": 135,
     "withLogo": 131,
     "withSiteOnly": 0,
     "total": 159
