@@ -57,7 +57,7 @@
   },
   "axonius": {
     "name": "Axonius",
-    "checkedAt": "2026-12-23T12:23:19.392Z",
+    "checkedAt": "2026-12-24T12:32:44.175Z",
     "error": "HTTP 429"
   },
   "attil": {
@@ -463,7 +463,7 @@
   },
   "lemonade": {
     "name": "Lemonade",
-    "checkedAt": "2026-12-23T12:23:19.392Z",
+    "checkedAt": "2026-12-24T12:32:44.175Z",
     "error": "HTTP 404"
   },
   "lightricks": {
@@ -643,7 +643,7 @@
   },
   "rubrik": {
     "name": "Rubrik",
-    "checkedAt": "2026-12-23T12:23:19.392Z",
+    "checkedAt": "2026-12-24T12:32:44.175Z",
     "error": "HTTP 403"
   },
   "scaleops": {
@@ -928,7 +928,7 @@
   },
   "riskified": {
     "name": "Riskified",
-    "checkedAt": "2026-12-23T12:23:19.392Z",
+    "checkedAt": "2026-12-24T12:32:44.175Z",
     "error": "HTTP 403"
   },
   "payoneer": {
@@ -1257,6 +1257,14 @@
     "via": "json",
     "site": null,
     "checkedAt": "2026-12-23T12:23:19.392Z",
+    "v": 2
+  },
+  "gitlab": {
+    "name": "GitLab",
+    "logo": "https://s2-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/254/300/original/Tanuki_white_square.png?1651072661",
+    "via": "json",
+    "site": null,
+    "checkedAt": "2026-12-24T12:32:44.175Z",
     "v": 2
   }
 }
