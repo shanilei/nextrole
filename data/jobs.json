@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-24T12:32:44.175Z",
+  "updatedAt": "2026-12-25T12:18:24.469Z",
   "jobs": [
+    {
+      "key": "post:https://www.linkedin.com/posts/orin-kaniel_%D7%9E%D7%97%D7%A4%D7%A9%D7%99%D7%9D-%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%95%D7%A8%D7%95%D7%A6%D7%99%D7%9D-%D7%A9%D7%99%D7%95%D7%AA%D7%A8-%D7%90%D7%A0%D7%A9%D7%99%D7%9D-%D7%99%D7%93%D7%A2%D7%95-%D7%9E%D7%96%D7%94-activity-7541463623081213952-1vQR",
+      "kind": "post",
+      "title": "Product Designer",
+      "company": "",
+      "author": "Orin Kaniel",
+      "location": "Israel",
+      "url": "https://www.linkedin.com/posts/orin-kaniel_%D7%9E%D7%97%D7%A4%D7%A9%D7%99%D7%9D-%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%95%D7%A8%D7%95%D7%A6%D7%99%D7%9D-%D7%A9%D7%99%D7%95%D7%AA%D7%A8-%D7%90%D7%A0%D7%A9%D7%99%D7%9D-%D7%99%D7%93%D7%A2%D7%95-%D7%9E%D7%96%D7%94-activity-7541463623081213952-1vQR",
+      "postedAt": null,
+      "description": "איזו יוזמה מקסימה! אני מחפשת את התפקיד הבא שלי כ־Product Designer / UX/UI Designer. אשמח להיות חלק מקהילה שבה נוכל לעזור אחד לשני, לשתף הזדמנויות ולפרגן ...",
+      "via": "פוסט ב-LinkedIn",
+      "source": "feed:google",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:earnix/93.00B:72.77A",
+      "title": "Product Designer - Maternity Leave Replacement (7 months)",
+      "location": "Ramat Gan, Israel, Ramat Gan, IL",
+      "url": "https://www.comeet.com/jobs/earnix/93.00B/product-designer---maternity-leave-replacement-7-months/72.77A",
+      "postedAt": "2026-12-25T12:04:35.000Z",
+      "remote": true,
+      "description": "Description\nWe are looking for a Senior Product Designer to own a key product at a critical time for the company. Someone who can quickly absorb complex material, make smart design decisions under ambiguity, and deliver high-quality results on a tight timeline. Beyond the product itself, you will contribute to and maintain our design system and help improve the design workflow across the product lifecycle. \n What You Will Do: \n Take end-to-end ownership of a high-priority product, driving its design vision, UX strategy, and delivery. \n Level up the product: identify the highest-impact design gaps, prioritize them analytically, and drive measurable improvements to key user journeys. \n Evolve and maintain the design system, enrich the design language, and ensure consistency and scalability across products. \n Collaborate with the design team, as well as product managers, engineering, and other stakeholders. \n Rapidly comprehend complex domains, systems, and workflows, translating business, customer, and technical needs into clear UX solutions. \n Ground decisions in design methodology, UX research, and best practices, applying them pragmatically. \n Apply critical thinking to AI output, requirements, user data, and stakeholder feedback, alongside a system-level approach to the product, its workflows, and cross-platform elements before committing to a solution.\nRequirements\nYou’ll do it using: \n 3-5 years of product design experience, with a proven track record of owning complex, data-heavy B2B or enterprise products (e.g., fintech, insuretech, analytics). \n Experience leading design end to end, from discovery and testing through iteration, in an agile environment, working closely with product, engineering, and business stakeholders. \n Strong analytical skills, with comfort working with data, models, and domain experts. \n Ability to make sound decisions with incomplete information and iterate quickly. \n Expert-level Figma skills and familiarity with front-end principles. \n Hands-on experience with AI-assisted design, AI prototyping, and builder tools. \n A portfolio demonstrating strong UX methodology: research, information architecture, and a high bar for UI craft and detail. \n You’ll Excel By: \n Working effectively in a fast-paced, growing, and global environment. \n Bringing a creative yet structured approach to problem-solving and prioritization. \n Communicating clearly and professionally with your team lead, product managers, engineering, and business stakeholders. \n Being independent, proactive, and improving design workflows across the product lifecycle.\nPosition Intro\nEarnix is the first AI company purpose-built for insurance decisioning, providing the industry with the intelligence, governance, and decisioning agility to drive profitable growth, improve resilience, and operate with speed and precision in a rapidly changing risk environment. A trusted provider of production-grade AI and decisioning technology, Earnix builds on more than 25 years of experience in artificial intelligence risk, pricing, rating, analytics, and decisioning. Earnix brings vertical AI into the workflows and decisions that shape insurance performance across insurers’ pricing, underwriting, claims, customer engagement, retention, and other insurers high-value insurance moments. Earnix’s AIOS enables insurers to orchestrate intelligence across the insurance decision lifecycle and drive governed, real-time decisions that deliver measurable business outcomes. Earnix is headquartered in Boston, MA and has been innovating for insurers and banks since 2001 with customers in over 35 countries across six continents and offices in the Americas, Europe, Asia Pacific, and Israel.",
+      "company": "Earnix",
+      "source": "comeet:earnix/93.00B",
+      "level": "Mid",
+      "minYears": 3,
+      "firstSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:play_perfect/69.001:44.47C",
+      "title": "Senior UX/UI Designer",
+      "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
+      "url": "https://www.comeet.com/jobs/play_perfect/69.001/senior-uxui-designer/44.47C",
+      "postedAt": "2026-12-25T09:06:03.000Z",
+      "remote": false,
+      "description": "Description\nPlay Perfect is a fast-growing mobile gaming company that provides entertainment to millions of users around the world. The company is headquartered in Tel Aviv. With a team of talented and passionate developers, designers, industry experts, and gamers, Play Perfect is at the forefront of creating immersive gaming experiences that engage players on a whole new level. \n As we continue to push the boundaries of what is possible in gaming, Play Perfect is poised to shape the future of the industry and redefine what it means to be a skill-based gaming company. \n As we expand, we're looking for a Senior UX/UI Designer to join our team. \n Responsibilities: \n • Create wireframes using Figma & Photoshop to conceptualize user experiences. \n• Design and produce beautiful and engaging game assets, including popups, buttons and icons. \n• Collaborate closely with cross-functional teams, including Art, Product, and R&D departments. \n• Perform exports and implement visual changes based on product requirements and updates. \n• Take ownership of design tasks from concept to implementation, working independently and proactively driving them forward.\nRequirements\n• Minimum of 5 years of experience in UX/UI design for mobile games and Apps. \n• Expertise in creating detailed and polished 2D UI assets, including icons, buttons, widgets, logos, and other interface elements. \n• Strong understanding of typography for UI design, color theory, color values, and building clear color hierarchies. \n• Comprehensive knowledge of UI/UX principles and best practices. \n• Using AI-powered tools to enhance and accelerate design workflows is must. \n• Skilled in layout design and establishing clean and effective visual hierarchies. \n• Strong ability to receive feedback, collaborate across teams, and continuously learn and grow within the 2D/UI field. \n Only applications that include a portfolio link will be reviewed.",
+      "company": "Play Perfect",
+      "source": "comeet:play_perfect/69.001",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "status": "open"
+    },
     {
       "key": "linkedin:https://se.linkedin.com/jobs/view/ux-designer-at-etraveli-group-4505953835",
       "title": "UX Designer på Etraveli Group",
@@ -36,22 +86,6 @@
       "status": "open"
     },
     {
-      "key": "comeet:earnix/93.00B:72.77A",
-      "title": "Product Designer - Maternity Leave Replacement (7 months)",
-      "location": "Ramat Gan, Israel, Ramat Gan, IL",
-      "url": "https://www.comeet.com/jobs/earnix/93.00B/product-designer---maternity-leave-replacement-7-months/72.77A",
-      "postedAt": "2026-12-24T11:10:45.000Z",
-      "remote": true,
-      "description": "Description\nWe are looking for a Senior Product Designer to own a key product at a critical time for the company. Someone who can quickly absorb complex material, make smart design decisions under ambiguity, and deliver high-quality results on a tight timeline. Beyond the product itself, you will contribute to and maintain our design system and help improve the design workflow across the product lifecycle. \n What You Will Do: \n Take end-to-end ownership of a high-priority product, driving its design vision, UX strategy, and delivery. \n Level up the product: identify the highest-impact design gaps, prioritize them analytically, and drive measurable improvements to key user journeys. \n Evolve and maintain the design system, enrich the design language, and ensure consistency and scalability across products. \n Collaborate with the design team, as well as product managers, engineering, and other stakeholders. \n Rapidly comprehend complex domains, systems, and workflows, translating business, customer, and technical needs into clear UX solutions. \n Ground decisions in design methodology, UX research, and best practices, applying them pragmatically. \n Apply critical thinking to AI output, requirements, user data, and stakeholder feedback, alongside a system-level approach to the product, its workflows, and cross-platform elements before committing to a solution.\nRequirements\nYou’ll do it using: \n 3-5 years of product design experience, with a proven track record of owning complex, data-heavy B2B or enterprise products (e.g., fintech, insuretech, analytics). \n Experience leading design end to end, from discovery and testing through iteration, in an agile environment, working closely with product, engineering, and business stakeholders. \n Strong analytical skills, with comfort working with data, models, and domain experts. \n Ability to make sound decisions with incomplete information and iterate quickly. \n Expert-level Figma skills and familiarity with front-end principles. \n Hands-on experience with AI-assisted design, AI prototyping, and builder tools. \n A portfolio demonstrating strong UX methodology: research, information architecture, and a high bar for UI craft and detail. \n You’ll Excel By: \n Working effectively in a fast-paced, growing, and global environment. \n Bringing a creative yet structured approach to problem-solving and prioritization. \n Communicating clearly and professionally with your team lead, product managers, engineering, and business stakeholders. \n Being independent, proactive, and improving design workflows across the product lifecycle.\nPosition Intro\nEarnix is the first AI company purpose-built for insurance decisioning, providing the industry with the intelligence, governance, and decisioning agility to drive profitable growth, improve resilience, and operate with speed and precision in a rapidly changing risk environment. A trusted provider of production-grade AI and decisioning technology, Earnix builds on more than 25 years of experience in artificial intelligence risk, pricing, rating, analytics, and decisioning. Earnix brings vertical AI into the workflows and decisions that shape insurance performance across insurers’ pricing, underwriting, claims, customer engagement, retention, and other insurers high-value insurance moments. Earnix’s AIOS enables insurers to orchestrate intelligence across the insurance decision lifecycle and drive governed, real-time decisions that deliver measurable business outcomes. Earnix is headquartered in Boston, MA and has been innovating for insurers and banks since 2001 with customers in over 35 countries across six continents and offices in the Americas, Europe, Asia Pacific, and Israel.",
-      "company": "Earnix",
-      "source": "comeet:earnix/93.00B",
-      "level": "Mid",
-      "minYears": 3,
-      "firstSeen": "2026-12-22T12:45:31.627Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
-      "status": "open"
-    },
-    {
       "key": "comeet:fiverr/60.002:DF.473",
       "title": "Senior Product Designer",
       "location": "Tel Aviv, Tel Aviv-Yafo, IL",
@@ -64,7 +98,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-10T13:31:38.454Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -80,7 +114,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-12-22T12:45:31.627Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -96,7 +130,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-12-18T11:24:26.909Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -112,7 +146,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-23T12:23:19.392Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -148,7 +182,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-23T12:23:19.392Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -164,7 +198,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-24T12:32:44.175Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -180,23 +214,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-24T12:32:44.175Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:play_perfect/69.001:44.47C",
-      "title": "Senior UX/UI Designer",
-      "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
-      "url": "https://www.comeet.com/jobs/play_perfect/69.001/senior-uxui-designer/44.47C",
-      "postedAt": "2026-12-22T12:20:27.000Z",
-      "remote": false,
-      "description": "Description\nPlay Perfect is a fast-growing mobile gaming company that provides entertainment to millions of users around the world. The company is headquartered in Tel Aviv. With a team of talented and passionate developers, designers, industry experts, and gamers, Play Perfect is at the forefront of creating immersive gaming experiences that engage players on a whole new level. \n As we continue to push the boundaries of what is possible in gaming, Play Perfect is poised to shape the future of the industry and redefine what it means to be a skill-based gaming company. \n As we expand, we're looking for a Senior UX/UI Designer to join our team. \n Responsibilities: \n • Create wireframes using Figma & Photoshop to conceptualize user experiences. \n• Design and produce beautiful and engaging game assets, including popups, buttons and icons. \n• Collaborate closely with cross-functional teams, including Art, Product, and R&D departments. \n• Perform exports and implement visual changes based on product requirements and updates. \n• Take ownership of design tasks from concept to implementation, working independently and proactively driving them forward.\nRequirements\n• Minimum of 5 years of experience in UX/UI design for mobile games and Apps. \n• Expertise in creating detailed and polished 2D UI assets, including icons, buttons, widgets, logos, and other interface elements. \n• Strong understanding of typography for UI design, color theory, color values, and building clear color hierarchies. \n• Comprehensive knowledge of UI/UX principles and best practices. \n• Using AI-powered tools to enhance and accelerate design workflows is must. \n• Skilled in layout design and establishing clean and effective visual hierarchies. \n• Strong ability to receive feedback, collaborate across teams, and continuously learn and grow within the 2D/UI field. \n Only applications that include a portfolio link will be reviewed.",
-      "company": "Play Perfect",
-      "source": "comeet:play_perfect/69.001",
-      "level": "Senior+",
-      "minYears": 5,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -212,7 +230,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -228,7 +246,7 @@
       "level": "Mid",
       "minYears": 3,
       "firstSeen": "2026-12-17T11:43:48.647Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -278,7 +296,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -294,9 +312,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-11T12:46:02.080Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-24T12:32:44.175Z"
+      "linkCheckedAt": "2026-12-25T12:18:24.469Z"
     },
     {
       "key": "ashby:honeybook:566b1b4f-e48e-4eb9-8ae9-d46b8aee2541",
@@ -311,7 +329,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-12-18T11:24:26.909Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -327,7 +345,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -343,9 +361,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-21T13:04:55.808Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-24T12:32:44.175Z"
+      "linkCheckedAt": "2026-12-25T12:18:24.469Z"
     },
     {
       "key": "linkedin:https://il.linkedin.com/jobs/view/game-ui-designer-at-good-luck-studio-4502659683",
@@ -392,7 +410,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-16T01:16:47.250Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -426,7 +444,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -442,7 +460,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -458,9 +476,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-24T12:32:44.175Z"
+      "linkCheckedAt": "2026-12-25T12:18:24.469Z"
     },
     {
       "key": "smartrecruiters:Wix2:744000164755712",
@@ -475,7 +493,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -491,7 +509,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-12-01T23:56:57.020Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -507,9 +525,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-24T12:32:44.175Z"
+      "linkCheckedAt": "2026-12-25T12:18:24.469Z"
     },
     {
       "key": "comeet:guardio/57.000:18.571",
@@ -524,7 +542,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -540,7 +558,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -556,7 +574,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -572,7 +590,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -588,7 +606,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -604,7 +622,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -620,7 +638,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -636,7 +654,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -652,7 +670,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
@@ -668,7 +686,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-24T12:32:44.175Z",
+      "lastSeen": "2026-12-25T12:18:24.469Z",
       "status": "open"
     },
     {
