@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-25T12:18:24.469Z",
+  "runAt": "2026-12-26T11:44:18.833Z",
   "companies": [
     {
       "company": "365Scores",
@@ -1201,7 +1201,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "snowflake",
-      "total": 399,
+      "total": 398,
       "matches": 0
     },
     {
@@ -1464,7 +1464,9 @@
         "wscsports",
         "wsc-sports"
       ],
-      "errors": []
+      "errors": [
+        "workable:wsc-sports HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/wsc-sports?details=true"
+      ]
     },
     {
       "company": "Xsight Labs",
@@ -1562,10 +1564,10 @@
     {
       "feed": "google",
       "status": "ok",
-      "total": 9,
-      "matches": 6,
+      "total": 15,
+      "matches": 7,
       "added": 3,
-      "duplicates": 3,
+      "duplicates": 4,
       "notOnCompanyBoard": 0
     }
   ],
@@ -1575,9 +1577,9 @@
       "q": "site:linkedin.com/jobs \"product designer\" Israel",
       "results": 10,
       "links": [
-        "https://il.linkedin.com/jobs/clickhouse-jobs-israel",
-        "https://uk.linkedin.com/jobs/view/staff-product-designer-ai-models-at-gitlab-4505437952",
-        "https://www.linkedin.com/jobs/honeybook-jobs-worldwide?f_C=2527444"
+        "https://il.linkedin.com/jobs/clickhouse-jobs",
+        "https://il.linkedin.com/jobs/pacaya-hr-experts-jobs",
+        "https://uk.linkedin.com/jobs/view/staff-product-designer-ai-models-at-gitlab-4505437952"
       ]
     },
     {
@@ -1589,9 +1591,11 @@
     },
     {
       "q": "site:linkedin.com/jobs \"UX designer\" Israel",
-      "results": 1,
+      "results": 8,
       "links": [
-        "https://ie.linkedin.com/jobs/view/staff-product-manager-at-jiga-4500420497"
+        "https://www.linkedin.com/jobs/browsi-jobs-worldwide?f_C=10693782",
+        "https://uk.linkedin.com/jobs/view/staff-product-designer-ai-models-at-gitlab-4505437952",
+        "https://www.linkedin.com/jobs/view/rn-case-manager-at-aura-health-4505255623"
       ]
     },
     {
@@ -1607,18 +1611,18 @@
       "q": "site:linkedin.com/jobs \"UI/UX designer\" OR \"UX/UI designer\" Israel",
       "results": 3,
       "links": [
+        "https://il.linkedin.com/jobs/pacaya-hr-experts-jobs",
         "https://www.linkedin.com/jobs/browsi-jobs-worldwide?f_C=10693782",
-        "https://uk.linkedin.com/jobs/view/staff-product-designer-ai-models-at-gitlab-4505437952",
-        "https://ie.linkedin.com/jobs/view/staff-product-manager-at-jiga-4500420497"
+        "https://uk.linkedin.com/jobs/view/staff-product-designer-ai-models-at-gitlab-4505437952"
       ]
     },
     {
       "q": "site:linkedin.com/jobs \"product designer\" \"Tel Aviv\"",
-      "results": 8,
+      "results": 6,
       "links": [
-        "https://il.linkedin.com/jobs/clickhouse-jobs-israel",
-        "https://il.linkedin.com/jobs/pacaya-hr-experts-jobs",
-        "https://www.linkedin.com/jobs/honeybook-jobs-worldwide?f_C=2527444"
+        "https://il.linkedin.com/jobs/clickhouse-jobs",
+        "https://www.linkedin.com/jobs/honeybook-jobs-worldwide?f_C=2527444",
+        "https://www.linkedin.com/jobs/browsi-jobs-worldwide?f_C=10693782"
       ]
     }
   ],
@@ -1682,7 +1686,7 @@
     ],
     "feeds": [
       "secrettlv: ok +4 (dup 4)",
-      "google: ok +3 (dup 3)"
+      "google: ok +3 (dup 4)"
     ],
     "newBoards": [],
     "manual": {
@@ -1699,8 +1703,8 @@
       "checked": 4,
       "closed": []
     },
-    "openJobs": 42,
-    "newToday": 1
+    "openJobs": 41,
+    "newToday": 0
   },
   "logos": {
     "checked": 4,

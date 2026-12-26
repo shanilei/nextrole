@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-25T12:18:24.469Z",
+  "updatedAt": "2026-12-26T11:44:18.833Z",
   "jobs": [
+    {
+      "key": "comeet:earnix/93.00B:72.77A",
+      "title": "Product Designer - Maternity Leave Replacement (7 months)",
+      "location": "Ramat Gan, Israel, Ramat Gan, IL",
+      "url": "https://www.comeet.com/jobs/earnix/93.00B/product-designer---maternity-leave-replacement-7-months/72.77A",
+      "postedAt": "2026-12-25T21:19:21.000Z",
+      "remote": true,
+      "description": "Description\nWe are looking for a Senior Product Designer to own a key product at a critical time for the company. Someone who can quickly absorb complex material, make smart design decisions under ambiguity, and deliver high-quality results on a tight timeline. Beyond the product itself, you will contribute to and maintain our design system and help improve the design workflow across the product lifecycle. \n What You Will Do: \n Take end-to-end ownership of a high-priority product, driving its design vision, UX strategy, and delivery. \n Level up the product: identify the highest-impact design gaps, prioritize them analytically, and drive measurable improvements to key user journeys. \n Evolve and maintain the design system, enrich the design language, and ensure consistency and scalability across products. \n Collaborate with the design team, as well as product managers, engineering, and other stakeholders. \n Rapidly comprehend complex domains, systems, and workflows, translating business, customer, and technical needs into clear UX solutions. \n Ground decisions in design methodology, UX research, and best practices, applying them pragmatically. \n Apply critical thinking to AI output, requirements, user data, and stakeholder feedback, alongside a system-level approach to the product, its workflows, and cross-platform elements before committing to a solution.\nRequirements\nYou’ll do it using: \n 3-5 years of product design experience, with a proven track record of owning complex, data-heavy B2B or enterprise products (e.g., fintech, insuretech, analytics). \n Experience leading design end to end, from discovery and testing through iteration, in an agile environment, working closely with product, engineering, and business stakeholders. \n Strong analytical skills, with comfort working with data, models, and domain experts. \n Ability to make sound decisions with incomplete information and iterate quickly. \n Expert-level Figma skills and familiarity with front-end principles. \n Hands-on experience with AI-assisted design, AI prototyping, and builder tools. \n A portfolio demonstrating strong UX methodology: research, information architecture, and a high bar for UI craft and detail. \n You’ll Excel By: \n Working effectively in a fast-paced, growing, and global environment. \n Bringing a creative yet structured approach to problem-solving and prioritization. \n Communicating clearly and professionally with your team lead, product managers, engineering, and business stakeholders. \n Being independent, proactive, and improving design workflows across the product lifecycle.\nPosition Intro\nEarnix is the first AI company purpose-built for insurance decisioning, providing the industry with the intelligence, governance, and decisioning agility to drive profitable growth, improve resilience, and operate with speed and precision in a rapidly changing risk environment. A trusted provider of production-grade AI and decisioning technology, Earnix builds on more than 25 years of experience in artificial intelligence risk, pricing, rating, analytics, and decisioning. Earnix brings vertical AI into the workflows and decisions that shape insurance performance across insurers’ pricing, underwriting, claims, customer engagement, retention, and other insurers high-value insurance moments. Earnix’s AIOS enables insurers to orchestrate intelligence across the insurance decision lifecycle and drive governed, real-time decisions that deliver measurable business outcomes. Earnix is headquartered in Boston, MA and has been innovating for insurers and banks since 2001 with customers in over 35 countries across six continents and offices in the Americas, Europe, Asia Pacific, and Israel.",
+      "company": "Earnix",
+      "source": "comeet:earnix/93.00B",
+      "level": "Mid",
+      "minYears": 3,
+      "firstSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
+      "status": "open"
+    },
     {
       "key": "post:https://www.linkedin.com/posts/orin-kaniel_%D7%9E%D7%97%D7%A4%D7%A9%D7%99%D7%9D-%D7%A2%D7%91%D7%95%D7%93%D7%94-%D7%95%D7%A8%D7%95%D7%A6%D7%99%D7%9D-%D7%A9%D7%99%D7%95%D7%AA%D7%A8-%D7%90%D7%A0%D7%A9%D7%99%D7%9D-%D7%99%D7%93%D7%A2%D7%95-%D7%9E%D7%96%D7%94-activity-7541463623081213952-1vQR",
       "kind": "post",
@@ -16,23 +32,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-25T12:18:24.469Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:earnix/93.00B:72.77A",
-      "title": "Product Designer - Maternity Leave Replacement (7 months)",
-      "location": "Ramat Gan, Israel, Ramat Gan, IL",
-      "url": "https://www.comeet.com/jobs/earnix/93.00B/product-designer---maternity-leave-replacement-7-months/72.77A",
-      "postedAt": "2026-12-25T12:04:35.000Z",
-      "remote": true,
-      "description": "Description\nWe are looking for a Senior Product Designer to own a key product at a critical time for the company. Someone who can quickly absorb complex material, make smart design decisions under ambiguity, and deliver high-quality results on a tight timeline. Beyond the product itself, you will contribute to and maintain our design system and help improve the design workflow across the product lifecycle. \n What You Will Do: \n Take end-to-end ownership of a high-priority product, driving its design vision, UX strategy, and delivery. \n Level up the product: identify the highest-impact design gaps, prioritize them analytically, and drive measurable improvements to key user journeys. \n Evolve and maintain the design system, enrich the design language, and ensure consistency and scalability across products. \n Collaborate with the design team, as well as product managers, engineering, and other stakeholders. \n Rapidly comprehend complex domains, systems, and workflows, translating business, customer, and technical needs into clear UX solutions. \n Ground decisions in design methodology, UX research, and best practices, applying them pragmatically. \n Apply critical thinking to AI output, requirements, user data, and stakeholder feedback, alongside a system-level approach to the product, its workflows, and cross-platform elements before committing to a solution.\nRequirements\nYou’ll do it using: \n 3-5 years of product design experience, with a proven track record of owning complex, data-heavy B2B or enterprise products (e.g., fintech, insuretech, analytics). \n Experience leading design end to end, from discovery and testing through iteration, in an agile environment, working closely with product, engineering, and business stakeholders. \n Strong analytical skills, with comfort working with data, models, and domain experts. \n Ability to make sound decisions with incomplete information and iterate quickly. \n Expert-level Figma skills and familiarity with front-end principles. \n Hands-on experience with AI-assisted design, AI prototyping, and builder tools. \n A portfolio demonstrating strong UX methodology: research, information architecture, and a high bar for UI craft and detail. \n You’ll Excel By: \n Working effectively in a fast-paced, growing, and global environment. \n Bringing a creative yet structured approach to problem-solving and prioritization. \n Communicating clearly and professionally with your team lead, product managers, engineering, and business stakeholders. \n Being independent, proactive, and improving design workflows across the product lifecycle.\nPosition Intro\nEarnix is the first AI company purpose-built for insurance decisioning, providing the industry with the intelligence, governance, and decisioning agility to drive profitable growth, improve resilience, and operate with speed and precision in a rapidly changing risk environment. A trusted provider of production-grade AI and decisioning technology, Earnix builds on more than 25 years of experience in artificial intelligence risk, pricing, rating, analytics, and decisioning. Earnix brings vertical AI into the workflows and decisions that shape insurance performance across insurers’ pricing, underwriting, claims, customer engagement, retention, and other insurers high-value insurance moments. Earnix’s AIOS enables insurers to orchestrate intelligence across the insurance decision lifecycle and drive governed, real-time decisions that deliver measurable business outcomes. Earnix is headquartered in Boston, MA and has been innovating for insurers and banks since 2001 with customers in over 35 countries across six continents and offices in the Americas, Europe, Asia Pacific, and Israel.",
-      "company": "Earnix",
-      "source": "comeet:earnix/93.00B",
-      "level": "Mid",
-      "minYears": 3,
-      "firstSeen": "2026-12-22T12:45:31.627Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -48,7 +48,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -98,7 +98,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-10T13:31:38.454Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -114,7 +114,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-12-22T12:45:31.627Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -130,7 +130,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-12-18T11:24:26.909Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -146,7 +146,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-23T12:23:19.392Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -182,7 +182,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-23T12:23:19.392Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -198,7 +198,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-24T12:32:44.175Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -214,7 +214,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-24T12:32:44.175Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -230,7 +230,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -246,7 +246,7 @@
       "level": "Mid",
       "minYears": 3,
       "firstSeen": "2026-12-17T11:43:48.647Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -296,7 +296,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -312,9 +312,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-11T12:46:02.080Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-25T12:18:24.469Z"
+      "linkCheckedAt": "2026-12-26T11:44:18.833Z"
     },
     {
       "key": "ashby:honeybook:566b1b4f-e48e-4eb9-8ae9-d46b8aee2541",
@@ -329,7 +329,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-12-18T11:24:26.909Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -345,7 +345,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -361,9 +361,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-21T13:04:55.808Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-25T12:18:24.469Z"
+      "linkCheckedAt": "2026-12-26T11:44:18.833Z"
     },
     {
       "key": "linkedin:https://il.linkedin.com/jobs/view/game-ui-designer-at-good-luck-studio-4502659683",
@@ -382,22 +382,6 @@
       "status": "open"
     },
     {
-      "key": "linkedin:https://dk.linkedin.com/jobs/view/senior-experience-designer-at-manyone-4501959796",
-      "title": "Senior Experience Designer hos Manyone",
-      "company": "København",
-      "location": "Israel",
-      "url": "https://dk.linkedin.com/jobs/view/senior-experience-designer-at-manyone-4501959796",
-      "postedAt": null,
-      "description": "We're looking for a highly skilled Senior Experience Designer to join the Manyone Experience Design team at our office in Tel Aviv. ... Product designer - Indoor ...",
-      "via": "LinkedIn",
-      "source": "feed:google",
-      "level": "Senior+",
-      "minYears": null,
-      "firstSeen": "2026-12-16T01:16:47.250Z",
-      "lastSeen": "2026-12-19T10:49:29.174Z",
-      "status": "open"
-    },
-    {
       "key": "smartrecruiters:Wix2:744000167110618",
       "title": "AI Creative Designer -Product Design Studio",
       "location": "Tel Aviv, IL",
@@ -410,7 +394,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-16T01:16:47.250Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -444,7 +428,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -460,7 +444,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -476,9 +460,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-25T12:18:24.469Z"
+      "linkCheckedAt": "2026-12-26T11:44:18.833Z"
     },
     {
       "key": "smartrecruiters:Wix2:744000164755712",
@@ -493,7 +477,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -509,7 +493,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-12-01T23:56:57.020Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -525,9 +509,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-25T12:18:24.469Z"
+      "linkCheckedAt": "2026-12-26T11:44:18.833Z"
     },
     {
       "key": "comeet:guardio/57.000:18.571",
@@ -542,7 +526,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -558,7 +542,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -574,7 +558,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -590,7 +574,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -606,7 +590,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -622,7 +606,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -638,7 +622,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -654,7 +638,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -670,7 +654,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -686,7 +670,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-25T12:18:24.469Z",
+      "lastSeen": "2026-12-26T11:44:18.833Z",
       "status": "open"
     },
     {
@@ -740,6 +724,24 @@
       "lastSeen": "2026-12-16T16:01:31.249Z",
       "status": "closed",
       "closedAt": "2026-12-17T11:43:48.647Z"
+    },
+    {
+      "key": "linkedin:https://dk.linkedin.com/jobs/view/senior-experience-designer-at-manyone-4501959796",
+      "title": "Senior Experience Designer hos Manyone",
+      "company": "København",
+      "location": "Israel",
+      "url": "https://dk.linkedin.com/jobs/view/senior-experience-designer-at-manyone-4501959796",
+      "postedAt": null,
+      "description": "We're looking for a highly skilled Senior Experience Designer to join the Manyone Experience Design team at our office in Tel Aviv. ... Product designer - Indoor ...",
+      "via": "LinkedIn",
+      "source": "feed:google",
+      "level": "Senior+",
+      "minYears": null,
+      "firstSeen": "2026-12-16T01:16:47.250Z",
+      "lastSeen": "2026-12-19T10:49:29.174Z",
+      "status": "closed",
+      "closedReason": "not seen for a week",
+      "closedAt": "2026-12-26T11:44:18.833Z"
     },
     {
       "key": "linkedin:https://il.linkedin.com/jobs/view/product-designer-at-scaleops-4488859947",
