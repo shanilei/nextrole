@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-27T11:50:58.951Z",
+  "updatedAt": "2026-12-28T14:25:37.449Z",
   "jobs": [
     {
-      "key": "comeet:papayagaming/46.00B:68.479",
-      "title": "UI/UX Designer Lead",
-      "location": "Tel-Aviv, Tel Aviv-Yafo, IL",
-      "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-designer-lead/68.479",
-      "postedAt": "2026-12-27T11:33:01.000Z",
-      "remote": true,
-      "description": "Description\nAbout the company: \n We are a startup team within Papaya , a successful and established gaming company.\n Our unit runs with full startup energy and agility, while benefiting from the stability and resources of Papaya.\n We’re building a new competitive game platform – where games and challenges come together in one engaging experience.\n About the role: \n We are looking for an experienced UI/UX Designer Lead to join us and help shape innovative mobile gaming experiences.\n This is a senior, hands-on individual contributor role for a designer with a strong background in gaming, exceptional UI/UX skills, and the ability to independently own complex product features from concept to launch.\n You will combine creative problem-solving, strong product thinking, and outstanding visual execution to deliver intuitive, engaging, and polished player experiences.\n We're looking for a fast-moving, highly creative designer who is passionate about gaming, embraces AI-powered workflows, and knows how to turn ambitious ideas into exceptional mobile experiences.\nResponsibilities\n• End-to-End Design Ownership: Independently own product features from concept and UX planning through wireframes, high-fidelity UI, interactive prototypes, and development handoff. \n• Gaming UX: Design engaging player experiences around competitive gameplay, progression systems, rewards, monetization, and retention mechanics. \n• UI Design Excellence: Create polished, playful, and visually compelling mobile interfaces with exceptional attention to detail, consistency, and usability. \n• Advanced Figma Workflow: Build and maintain scalable components, interactive prototypes, and structured design files, leveraging Figma's advanced capabilities to improve quality, consistency, and efficiency. \n• AI-Powered Design: Actively integrate AI tools into the design process to accelerate ideation, visual exploration, prototyping, asset creation, and iteration. \n• Product Optimization: Identify UX challenges, propose creative solutions, and continuously improve player experiences based on product insights, feedback, and performance data. \n• Cross-Functional Collaboration: Work closely with Product Managers, Developers, and Designers to translate product requirements into high-quality experiences and ensure precise implementation.\nRequirements\n• 5+ Years of UI/UX Experience: Proven experience designing complex, mobile-first B2C digital products, with strong end-to-end ownership. \n• Gaming Industry Experience – Required: Hands-on experience designing mobile games or gaming platforms, with a solid understanding of player behavior, game mechanics, progression, engagement, and retention. \n• Expert-Level Figma – Required: Exceptional proficiency in Figma, including advanced Auto Layout, components, variants, variables, design systems, interactive prototyping, and developer handoff. Ability to work efficiently with complex design files and scalable component libraries. \n• AI Proficiency – Required: Demonstrated hands-on experience using AI-powered design tools to enhance creativity, accelerate workflows, generate assets, explore concepts, and improve design efficiency. A proactive approach to experimenting with emerging AI technologies. \n• Outstanding UI & UX Skills: A strong portfolio demonstrating excellent visual craftsmanship, intuitive user flows, and polished mobile experiences. \n• Creative Problem Solving: Ability to think outside the box, challenge conventional solutions, and transform complex product challenges into engaging, user-friendly experiences. \n• Speed & Execution: Ability to move quickly, iterate efficiently, and maintain exceptional design quality in a fast-paced product environment. \n• Independent Ownership: Strong ability to manage complex design tasks autonomously, make informed design decisions, and drive features from initial concept through production. \n• Motion Design – A Plus: Experience with After Effects, Rive, Lottie, or other motion and interaction design tools.",
-      "company": "Papaya Gaming",
-      "source": "comeet:papayagaming/46.00B",
-      "level": "Senior+",
-      "minYears": 5,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "key": "comeet:arpeely/57.001:01.772",
+      "title": "Product Designer (AI)",
+      "location": "Tel Aviv, Israel, Tel Aviv-Jaffa, IL",
+      "url": "https://www.comeet.com/jobs/arpeely/57.001/product-designer-ai/01.772",
+      "postedAt": "2026-12-28T14:05:26.000Z",
+      "remote": false,
+      "description": "Description\nAbout Us \n Arpeely is bootstrapped and has been profitable since day one. We built one of the most efficient programmatic acquisition engines on the planet: processing billions of ad decisions a day, generating terabytes of live behavioral data, and turning it into margins most SaaS companies would kill for. \n At the core of that engine is a team of data scientists and ML engineers running tens of billions of sub-second predictions a day, deciding in milliseconds which impression is worth buying and what it’s worth. \n About Ace AI \n Now we’re taking everything we’ve learned about how people move through the web and putting it into our most innovative consumer product yet: Ace AI, an AI-native browser already reaching millions of people, built to simplify and improve everyday online life with the help of AI. \n This is a rare opportunity: a category that hasn’t meaningfully changed in over a decade, and a profitable company with the data and the acquisition engine to win it on its own terms. \n Come build it with us. \n What You’ll Do \n • Own a product area, from discovery through launch and iteration. \n• Define the full user experience - user journeys, flows, edge cases and every state, from the first touch to everyday use. \n• Explore fast with working prototypes, not just static screens - in Claude, Cursor, or whatever gets an idea into something people can feel. \n• Take your designs all the way to production - build flows in the real product with AI coding tools, side by side with engineering. \n• Design AI-native experiences - shape LLM responses, prompts and agent flows. \n• Run experiments with product and data - design variants, launch A/B tests, and use the results to decide what comes next. \n• Grow and maintain the design system - components, tokens, and the AI skills that keep every surface on-brand.\nRequirements\n• 3+ years designing B2C digital products at scale. \n• You work with AI every day - you use tools like Claude Code or Cursor to explore ideas, build working prototypes and automate the repetitive parts of your work. You know what LLMs can and can't do today. \n• Working with data as part of the design process - checking how a feature performs after launch, reading an A/B test result, and letting the numbers shape the next iteration. \n• A track record of designing complete experiences, from research through every state - whole flows, not single screens. \n• Strong visual and interaction craft - layout, typography, motion and the small details that make a product feel fast and alive. \n• Strong systems thinking - you see the product as one connected experience and design each feature to fit the whole. \n Nice to Have \n • Experience designing AI products - chat interfaces, agents, generative features. \n• Experience designing desktop software - native Windows and macOS patterns, system-level interactions - and mobile. \n How to Apply \n Send your portfolio and a link to something you built - a live prototype or a shipped feature.",
+      "company": "Arpeely",
+      "source": "comeet:arpeely/57.001",
+      "level": "Mid",
+      "minYears": 3,
+      "firstSeen": "2026-12-17T11:43:48.647Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -22,7 +22,7 @@
       "title": "UI/UX Team Lead",
       "location": "Tel-Aviv, Tel Aviv-Yafo, IL",
       "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-team-lead/F0.772",
-      "postedAt": "2026-12-27T11:28:13.000Z",
+      "postedAt": "2026-12-28T13:22:25.000Z",
       "remote": true,
       "description": "Description\nAbout the Company \n Papaya is a leading skill-based mobile gaming company, bringing together fun, competition, and real rewards for millions of players worldwide. \n Driven by our vision to create one of the world’s most exciting player communities, we develop games powered by a large-scale B2C platform that supports tens of millions of daily tournaments. \n Located in the heart of Tel Aviv, we offer a fast-moving environment, professional growth, and the opportunity to make a meaningful impact. \n We are looking for an experienced, hands-on UI/UX Team Lead to manage and grow our UI/UX team, drive design excellence, and establish high professional and production standards across our gaming products. \n The ideal candidate combines exceptional design capabilities with strong people management, creative leadership, and operational ownership, while driving the adoption of AI across design workflows.\nResponsibilities\nTeam Management & Professional Leadership \n • Lead, manage, mentor, and develop a team of UI/UX designers. \n• Own team performance, professional growth, feedback, and accountability. \n• Establish and maintain company-wide UI/UX standards, design methodologies, and best practices. \n• Take responsibility for the quality, consistency, and usability of the team’s deliverables. \n• Manage team priorities, workload, resource allocation, and delivery timelines. \n Design & Creative Ownership \n • Lead end-to-end UI/UX design for complex game features, from concept to implementation. \n• Remain hands-on, producing high-quality UI designs, prototypes, and creative solutions. \n• Provide creative direction, conduct design reviews, and guide key design decisions. \n• Work closely with Product Managers, Game Designers, Art, and Development teams to translate product and business goals into exceptional player experiences. \n Production & AI Integration \n • Own and optimize the UI/UX production pipeline, from brief intake to final implementation. \n• Establish efficient workflows, effort estimations, quality checkpoints, and handoff standards. \n• Identify production bottlenecks and improve team efficiency and scalability. \n• Drive the adoption of AI tools, automation, and AI-assisted workflows across design and asset production. \n• Establish best practices for AI integration while maintaining creative quality and consistency.\nRequirements\n• Requirements – Must Have \n• 6+ years of UI/UX design experience, including significant experience in mobile gaming. \n• Minimum 2 years of direct people management experience, leading and developing a team of UI/UX designers. \n• Exceptional hands-on UI/UX capabilities and a strong gaming-focused portfolio. \n• Strong understanding of mobile gaming UX, player engagement, and visual design principles. \n• Experience in casual, social casino, or real-money gaming. \n• Expert-level proficiency in Figma and Adobe Photoshop. \n• Practical experience with generative AI tools, AI-driven automation, and scalable creative workflows. \n• Experience managing design pipelines, priorities, resources, and production timelines. \n• Experience building design systems and reusable UI component libraries. \n• Familiarity with Unity UI pipelines and production constraints. \n• Experience managing external vendors, freelancers, and production budgets. \n• Strong leadership, decision-making, and cross-functional communication skills. \n• Ability to balance creative excellence, player experience, production efficiency, and business priorities. \n Please Attach Portfolio \n (We will only contact resumes with portfolio links)",
       "company": "Papaya Gaming",
@@ -30,7 +30,39 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-12-18T11:24:26.909Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:team8/61.003:18.777",
+      "title": "Team8 Stealth Cyber Startup – Founding Product Designer",
+      "location": "Tel Aviv, Israel, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/team8/61.003/team8-stealth-cyber-startup--founding-product-designer/18.777",
+      "postedAt": "2026-12-28T12:19:27.000Z",
+      "remote": false,
+      "description": "Description\nWe are a fast-growing stealth cyber startup, backed by Team8, on a mission to solve one of the most critical challenges in the modern cyber landscape. We are looking for a talented Founding Product Designer to join our core team as our first design hire and shape the product experience from the ground up. \n Role description \n We are looking for a strong product designer to join our core team, become a true partner in building the product end-to-end, and own how it looks, feels and works. You will work shoulder to shoulder with the founders, researchers and engineers, turning complex security and agentic AI capabilities into a product that is clear and intuitive to use. \n This is a boots-on-the-ground, hands-on role in a small team, with a lot of responsibility, autonomy, and influence over the product and business direction. \n What you will do \n • Own the end-to-end product design: research, flows, wireframes, high-fidelity UI and interactive prototypes. \n• Translate complex, data-heavy security concepts into simple, intuitive experiences for security practitioners. \n• Work closely with the founders and engineers to define product direction, prioritize and ship fast in tight iteration loops. \n• Build the product's design system and visual language from zero. \n• Work with design partners and early users, test ideas early and iterate based on what you learn. \n• Ship code to production.\nRequirements\n• Background in cybersecurity, with experience designing security B2B products. \n• 3+ years of hands-on experience as a Product Designer (UX/UI), ideally on B2B or technical products. \n• Recent experience as an individual contributor. \n• Comfortable being the sole designer, with ambiguity and zero-to-one work; founding DNA and a strong sense of ownership. \n• High proficiency in English, written and spoken. \n• Advantage: experience shipping code for low-complexity features to production. \n• Advantage: experience at early-stage startups, as the sole or first designer in a company, or designing AI or agent-based products. \n• Based in Tel Aviv, in-person. This is a founding team role.",
+      "company": "Team8",
+      "source": "comeet:team8/61.003",
+      "level": "Mid",
+      "minYears": 3,
+      "firstSeen": "2026-12-28T14:25:37.449Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:papayagaming/46.00B:68.479",
+      "title": "UI/UX Designer Lead",
+      "location": "Tel-Aviv, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/papayagaming/46.00B/uiux-designer-lead/68.479",
+      "postedAt": "2026-12-28T10:12:30.000Z",
+      "remote": true,
+      "description": "Description\nAbout the company: \n We are a startup team within Papaya , a successful and established gaming company.\n Our unit runs with full startup energy and agility, while benefiting from the stability and resources of Papaya.\n We’re building a new competitive game platform – where games and challenges come together in one engaging experience.\n About the role: \n We are looking for an experienced UI/UX Designer Lead to join us and help shape innovative mobile gaming experiences.\n This is a senior, hands-on individual contributor role for a designer with a strong background in gaming, exceptional UI/UX skills, and the ability to independently own complex product features from concept to launch.\n You will combine creative problem-solving, strong product thinking, and outstanding visual execution to deliver intuitive, engaging, and polished player experiences.\n We're looking for a fast-moving, highly creative designer who is passionate about gaming, embraces AI-powered workflows, and knows how to turn ambitious ideas into exceptional mobile experiences.\nResponsibilities\n• End-to-End Design Ownership: Independently own product features from concept and UX planning through wireframes, high-fidelity UI, interactive prototypes, and development handoff. \n• Gaming UX: Design engaging player experiences around competitive gameplay, progression systems, rewards, monetization, and retention mechanics. \n• UI Design Excellence: Create polished, playful, and visually compelling mobile interfaces with exceptional attention to detail, consistency, and usability. \n• Advanced Figma Workflow: Build and maintain scalable components, interactive prototypes, and structured design files, leveraging Figma's advanced capabilities to improve quality, consistency, and efficiency. \n• AI-Powered Design: Actively integrate AI tools into the design process to accelerate ideation, visual exploration, prototyping, asset creation, and iteration. \n• Product Optimization: Identify UX challenges, propose creative solutions, and continuously improve player experiences based on product insights, feedback, and performance data. \n• Cross-Functional Collaboration: Work closely with Product Managers, Developers, and Designers to translate product requirements into high-quality experiences and ensure precise implementation.\nRequirements\n• 5+ Years of UI/UX Experience: Proven experience designing complex, mobile-first B2C digital products, with strong end-to-end ownership. \n• Gaming Industry Experience – Required: Hands-on experience designing mobile games or gaming platforms, with a solid understanding of player behavior, game mechanics, progression, engagement, and retention. \n• Expert-Level Figma – Required: Exceptional proficiency in Figma, including advanced Auto Layout, components, variants, variables, design systems, interactive prototyping, and developer handoff. Ability to work efficiently with complex design files and scalable component libraries. \n• AI Proficiency – Required: Demonstrated hands-on experience using AI-powered design tools to enhance creativity, accelerate workflows, generate assets, explore concepts, and improve design efficiency. A proactive approach to experimenting with emerging AI technologies. \n• Outstanding UI & UX Skills: A strong portfolio demonstrating excellent visual craftsmanship, intuitive user flows, and polished mobile experiences. \n• Creative Problem Solving: Ability to think outside the box, challenge conventional solutions, and transform complex product challenges into engaging, user-friendly experiences. \n• Speed & Execution: Ability to move quickly, iterate efficiently, and maintain exceptional design quality in a fast-paced product environment. \n• Independent Ownership: Strong ability to manage complex design tasks autonomously, make informed design decisions, and drive features from initial concept through production. \n• Motion Design – A Plus: Experience with After Effects, Rive, Lottie, or other motion and interaction design tools.",
+      "company": "Papaya Gaming",
+      "source": "comeet:papayagaming/46.00B",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -38,7 +70,7 @@
       "title": "Product Designer - Maternity Leave Replacement (7 months)",
       "location": "Ramat Gan, Israel, Ramat Gan, IL",
       "url": "https://www.comeet.com/jobs/earnix/93.00B/product-designer---maternity-leave-replacement-7-months/72.77A",
-      "postedAt": "2026-12-27T10:26:00.000Z",
+      "postedAt": "2026-12-28T09:19:18.000Z",
       "remote": true,
       "description": "Description\nWe are looking for a Senior Product Designer to own a key product at a critical time for the company. Someone who can quickly absorb complex material, make smart design decisions under ambiguity, and deliver high-quality results on a tight timeline. Beyond the product itself, you will contribute to and maintain our design system and help improve the design workflow across the product lifecycle. \n What You Will Do: \n Take end-to-end ownership of a high-priority product, driving its design vision, UX strategy, and delivery. \n Level up the product: identify the highest-impact design gaps, prioritize them analytically, and drive measurable improvements to key user journeys. \n Evolve and maintain the design system, enrich the design language, and ensure consistency and scalability across products. \n Collaborate with the design team, as well as product managers, engineering, and other stakeholders. \n Rapidly comprehend complex domains, systems, and workflows, translating business, customer, and technical needs into clear UX solutions. \n Ground decisions in design methodology, UX research, and best practices, applying them pragmatically. \n Apply critical thinking to AI output, requirements, user data, and stakeholder feedback, alongside a system-level approach to the product, its workflows, and cross-platform elements before committing to a solution.\nRequirements\nYou’ll do it using: \n 3-5 years of product design experience, with a proven track record of owning complex, data-heavy B2B or enterprise products (e.g., fintech, insuretech, analytics). \n Experience leading design end to end, from discovery and testing through iteration, in an agile environment, working closely with product, engineering, and business stakeholders. \n Strong analytical skills, with comfort working with data, models, and domain experts. \n Ability to make sound decisions with incomplete information and iterate quickly. \n Expert-level Figma skills and familiarity with front-end principles. \n Hands-on experience with AI-assisted design, AI prototyping, and builder tools. \n A portfolio demonstrating strong UX methodology: research, information architecture, and a high bar for UI craft and detail. \n You’ll Excel By: \n Working effectively in a fast-paced, growing, and global environment. \n Bringing a creative yet structured approach to problem-solving and prioritization. \n Communicating clearly and professionally with your team lead, product managers, engineering, and business stakeholders. \n Being independent, proactive, and improving design workflows across the product lifecycle.\nPosition Intro\nEarnix is the first AI company purpose-built for insurance decisioning, providing the industry with the intelligence, governance, and decisioning agility to drive profitable growth, improve resilience, and operate with speed and precision in a rapidly changing risk environment. A trusted provider of production-grade AI and decisioning technology, Earnix builds on more than 25 years of experience in artificial intelligence risk, pricing, rating, analytics, and decisioning. Earnix brings vertical AI into the workflows and decisions that shape insurance performance across insurers’ pricing, underwriting, claims, customer engagement, retention, and other insurers high-value insurance moments. Earnix’s AIOS enables insurers to orchestrate intelligence across the insurance decision lifecycle and drive governed, real-time decisions that deliver measurable business outcomes. Earnix is headquartered in Boston, MA and has been innovating for insurers and banks since 2001 with customers in over 35 countries across six continents and offices in the Americas, Europe, Asia Pacific, and Israel.",
       "company": "Earnix",
@@ -46,7 +78,39 @@
       "level": "Mid",
       "minYears": 3,
       "firstSeen": "2026-12-22T12:45:31.627Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:play_perfect/69.001:7D.37C",
+      "title": "Head of UX/UI & Creative",
+      "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
+      "url": "https://www.comeet.com/jobs/play_perfect/69.001/head-of-uxui--creative/7D.37C",
+      "postedAt": "2026-12-27T15:54:23.000Z",
+      "remote": false,
+      "description": "Description\nPlay Perfect is a fast-growing mobile gaming company that provides entertainment to millions of users around the world. The company is headquartered in Tel Aviv. \n With a team of talented and passionate developers, designers, industry experts and gamers, Play Perfect is at the forefront of creating immersive gaming experiences that engage players on a whole new level. \n As we continue to push the boundaries of what is possible in gaming, Play Perfect is poised to shape the future of the industry and redefine what it means to be a skill-based gaming company. \n As we expand, we're seeking an exceptional Head of UX/UI & Creative to join our team! \n You will own the artistic direction and the player experience of all Play Perfect games, and lead the team behind them: our UX/UI designers, monetization designers and tech artists. You will work hand in hand with Product and Business to build and maintain a top-quality game portfolio, set the creative tone for every new game and initiative, and grow a team of professionals. You lead by example, and roll up your sleeves when it counts, mainly to train the team and lift the standard. \n Responsibilities: \n Creative Direction: \n • Own the artistic direction and visual identity of all our games, from concept to live operations \n• Set the creative tone for every new game and initiative, from the first vision board to launch \n• Own the player experience of our key screens and flows, such as the lobby, store and live-ops, and drive bold, well-argued changes where they serve players and the business \n• Take complex new product requirements and crack them from the UX side: turn an open problem into a clear, simple player experience, rather than redoing features we already have \n• Set and uphold the quality bar: review all UX/UI, art and monetization assets for quality and consistency \n Leadership: \n • Lead, mentor and inspire the UX/UI designers, monetization designers and tech artists across all games \n• Hire and grow the team as our portfolio grows \n• Define the team's processes, design system, tools and AI-powered workflows \n• Balance day-to-day delivery with long-term creative strategy \n Partnership: \n • Work hand in hand with Product and Business to develop and maintain a top-quality game portfolio \n• Partner with Product, Monetization, LiveOps, CRM and Marketing to turn business goals into great player experiences \n• Measure the impact of design decisions through A/B tests and data, and iterate on the results \n Hands-on: \n • Lead by example: deliver hands-on work when needed (UX flows, wireframes, polished UI, concept art, vision boards), mainly to train the team and raise the bar\nRequirements\n• At least 7 years of experience in UX/UI, visual design or game art, with at least 3 years leading a design team \n• Proven experience in the mobile games industry, including live-ops and monetization features \n• Outstanding visual and artistic skills, with a sharp eye for detail and style \n• Deep understanding of UX: player flows, information hierarchy, navigation, wireframes and prototyping in Figma \n• Proven ability to solve new, complex product problems from the UX side, from a blank page to a clear concept \n• Strong understanding of game monetization: stores, offers, live-ops events and the economy behind them \n• Data-driven: comfortable with KPIs and A/B tests, and with tying design decisions to business results \n• Solid understanding of tech-art workflows (asset pipelines, animation, VFX and implementation in the game engine), and experience leading tech artists \n• Proven track record of hiring, mentoring and growing designers \n• Experience in matrix management and cross-team leadership \n• Strategic thinker with hands-on execution skills, able to switch between vision and detail \n• Excellent communication and presentation skills: able to sell a vision to leadership and to the team \n• Solid familiarity with Photoshop and game-ready assets \n• Experience integrating AI tools into creative workflows \n Nice to have: \n • Experience with skill-based or real-money games \n• Experience building and maintaining a design system across several games \n Only applications that include a portfolio link will be reviewed",
+      "company": "Play Perfect",
+      "source": "comeet:play_perfect/69.001",
+      "level": "Senior+",
+      "minYears": 7,
+      "firstSeen": "2026-12-22T12:45:31.627Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:play_perfect/69.001:44.47C",
+      "title": "Senior UX/UI Designer",
+      "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
+      "url": "https://www.comeet.com/jobs/play_perfect/69.001/senior-uxui-designer/44.47C",
+      "postedAt": "2026-12-27T13:20:20.000Z",
+      "remote": false,
+      "description": "Description\nPlay Perfect is a fast-growing mobile gaming company that provides entertainment to millions of users around the world. The company is headquartered in Tel Aviv. With a team of talented and passionate developers, designers, industry experts, and gamers, Play Perfect is at the forefront of creating immersive gaming experiences that engage players on a whole new level. \n As we continue to push the boundaries of what is possible in gaming, Play Perfect is poised to shape the future of the industry and redefine what it means to be a skill-based gaming company. \n As we expand, we're looking for a Senior UX/UI Designer to join our team. \n Responsibilities: \n • Create wireframes using Figma & Photoshop to conceptualize user experiences. \n• Design and produce beautiful and engaging game assets, including popups, buttons and icons. \n• Collaborate closely with cross-functional teams, including Art, Product, and R&D departments. \n• Perform exports and implement visual changes based on product requirements and updates. \n• Take ownership of design tasks from concept to implementation, working independently and proactively driving them forward.\nRequirements\n• Minimum of 5 years of experience in UX/UI design for mobile games and Apps. \n• Expertise in creating detailed and polished 2D UI assets, including icons, buttons, widgets, logos, and other interface elements. \n• Strong understanding of typography for UI design, color theory, color values, and building clear color hierarchies. \n• Comprehensive knowledge of UI/UX principles and best practices. \n• Using AI-powered tools to enhance and accelerate design workflows is must. \n• Skilled in layout design and establishing clean and effective visual hierarchies. \n• Strong ability to receive feedback, collaborate across teams, and continuously learn and grow within the 2D/UI field. \n Only applications that include a portfolio link will be reviewed.",
+      "company": "Play Perfect",
+      "source": "comeet:play_perfect/69.001",
+      "level": "Senior+",
+      "minYears": 5,
+      "firstSeen": "2026-11-03T13:53:11.288Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -62,7 +126,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-10T13:31:38.454Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -78,7 +142,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-27T11:50:58.951Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -96,23 +160,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-25T12:18:24.469Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:play_perfect/69.001:44.47C",
-      "title": "Senior UX/UI Designer",
-      "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
-      "url": "https://www.comeet.com/jobs/play_perfect/69.001/senior-uxui-designer/44.47C",
-      "postedAt": "2026-12-25T09:06:03.000Z",
-      "remote": false,
-      "description": "Description\nPlay Perfect is a fast-growing mobile gaming company that provides entertainment to millions of users around the world. The company is headquartered in Tel Aviv. With a team of talented and passionate developers, designers, industry experts, and gamers, Play Perfect is at the forefront of creating immersive gaming experiences that engage players on a whole new level. \n As we continue to push the boundaries of what is possible in gaming, Play Perfect is poised to shape the future of the industry and redefine what it means to be a skill-based gaming company. \n As we expand, we're looking for a Senior UX/UI Designer to join our team. \n Responsibilities: \n • Create wireframes using Figma & Photoshop to conceptualize user experiences. \n• Design and produce beautiful and engaging game assets, including popups, buttons and icons. \n• Collaborate closely with cross-functional teams, including Art, Product, and R&D departments. \n• Perform exports and implement visual changes based on product requirements and updates. \n• Take ownership of design tasks from concept to implementation, working independently and proactively driving them forward.\nRequirements\n• Minimum of 5 years of experience in UX/UI design for mobile games and Apps. \n• Expertise in creating detailed and polished 2D UI assets, including icons, buttons, widgets, logos, and other interface elements. \n• Strong understanding of typography for UI design, color theory, color values, and building clear color hierarchies. \n• Comprehensive knowledge of UI/UX principles and best practices. \n• Using AI-powered tools to enhance and accelerate design workflows is must. \n• Skilled in layout design and establishing clean and effective visual hierarchies. \n• Strong ability to receive feedback, collaborate across teams, and continuously learn and grow within the 2D/UI field. \n Only applications that include a portfolio link will be reviewed.",
-      "company": "Play Perfect",
-      "source": "comeet:play_perfect/69.001",
-      "level": "Senior+",
-      "minYears": 5,
-      "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -150,22 +198,6 @@
       "status": "open"
     },
     {
-      "key": "comeet:play_perfect/69.001:7D.37C",
-      "title": "Head of UX/UI & Creative",
-      "location": "Tel Aviv (Azrieli Sarona) office, Israel, Tel Aviv-Jaffa, IL",
-      "url": "https://www.comeet.com/jobs/play_perfect/69.001/head-of-uxui--creative/7D.37C",
-      "postedAt": "2026-12-23T15:29:34.000Z",
-      "remote": false,
-      "description": "Description\nPlay Perfect is a fast-growing mobile gaming company that provides entertainment to millions of users around the world. The company is headquartered in Tel Aviv. \n With a team of talented and passionate developers, designers, industry experts and gamers, Play Perfect is at the forefront of creating immersive gaming experiences that engage players on a whole new level. \n As we continue to push the boundaries of what is possible in gaming, Play Perfect is poised to shape the future of the industry and redefine what it means to be a skill-based gaming company. \n As we expand, we're seeking an exceptional Head of UX/UI & Creative to join our team! \n You will own the artistic direction and the player experience of all Play Perfect games, and lead the team behind them: our UX/UI designers, monetization designers and tech artists. You will work hand in hand with Product and Business to build and maintain a top-quality game portfolio, set the creative tone for every new game and initiative, and grow a team of professionals. You lead by example, and roll up your sleeves when it counts, mainly to train the team and lift the standard. \n Responsibilities: \n Creative Direction: \n • Own the artistic direction and visual identity of all our games, from concept to live operations \n• Set the creative tone for every new game and initiative, from the first vision board to launch \n• Own the player experience of our key screens and flows, such as the lobby, store and live-ops, and drive bold, well-argued changes where they serve players and the business \n• Take complex new product requirements and crack them from the UX side: turn an open problem into a clear, simple player experience, rather than redoing features we already have \n• Set and uphold the quality bar: review all UX/UI, art and monetization assets for quality and consistency \n Leadership: \n • Lead, mentor and inspire the UX/UI designers, monetization designers and tech artists across all games \n• Hire and grow the team as our portfolio grows \n• Define the team's processes, design system, tools and AI-powered workflows \n• Balance day-to-day delivery with long-term creative strategy \n Partnership: \n • Work hand in hand with Product and Business to develop and maintain a top-quality game portfolio \n• Partner with Product, Monetization, LiveOps, CRM and Marketing to turn business goals into great player experiences \n• Measure the impact of design decisions through A/B tests and data, and iterate on the results \n Hands-on: \n • Lead by example: deliver hands-on work when needed (UX flows, wireframes, polished UI, concept art, vision boards), mainly to train the team and raise the bar\nRequirements\n• At least 7 years of experience in UX/UI, visual design or game art, with at least 3 years leading a design team \n• Proven experience in the mobile games industry, including live-ops and monetization features \n• Outstanding visual and artistic skills, with a sharp eye for detail and style \n• Deep understanding of UX: player flows, information hierarchy, navigation, wireframes and prototyping in Figma \n• Proven ability to solve new, complex product problems from the UX side, from a blank page to a clear concept \n• Strong understanding of game monetization: stores, offers, live-ops events and the economy behind them \n• Data-driven: comfortable with KPIs and A/B tests, and with tying design decisions to business results \n• Solid understanding of tech-art workflows (asset pipelines, animation, VFX and implementation in the game engine), and experience leading tech artists \n• Proven track record of hiring, mentoring and growing designers \n• Experience in matrix management and cross-team leadership \n• Strategic thinker with hands-on execution skills, able to switch between vision and detail \n• Excellent communication and presentation skills: able to sell a vision to leadership and to the team \n• Solid familiarity with Photoshop and game-ready assets \n• Experience integrating AI tools into creative workflows \n Nice to have: \n • Experience with skill-based or real-money games \n• Experience building and maintaining a design system across several games \n Only applications that include a portfolio link will be reviewed",
-      "company": "Play Perfect",
-      "source": "comeet:play_perfect/69.001",
-      "level": "Senior+",
-      "minYears": 7,
-      "firstSeen": "2026-12-22T12:45:31.627Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
-      "status": "open"
-    },
-    {
       "key": "linkedin:https://uk.linkedin.com/jobs/view/staff-product-designer-ai-models-at-gitlab-4505437952",
       "title": "Staff Product Designer, AI Models",
       "company": "GitLab - Jobs",
@@ -178,7 +210,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-23T12:23:19.392Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -230,7 +262,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-24T12:32:44.175Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -246,23 +278,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-24T12:32:44.175Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:arpeely/57.001:01.772",
-      "title": "Product Designer (AI)",
-      "location": "Tel Aviv, Israel, Tel Aviv-Jaffa, IL",
-      "url": "https://www.comeet.com/jobs/arpeely/57.001/product-designer-ai/01.772",
-      "postedAt": "2026-12-22T06:09:40.000Z",
-      "remote": false,
-      "description": "Description\nAbout Us \n Arpeely is bootstrapped and has been profitable since day one. We built one of the most efficient programmatic acquisition engines on the planet: processing billions of ad decisions a day, generating terabytes of live behavioral data, and turning it into margins most SaaS companies would kill for. \n At the core of that engine is a team of data scientists and ML engineers running tens of billions of sub-second predictions a day, deciding in milliseconds which impression is worth buying and what it’s worth. \n About Ace AI \n Now we’re taking everything we’ve learned about how people move through the web and putting it into our most innovative consumer product yet: Ace AI, an AI-native browser already reaching millions of people, built to simplify and improve everyday online life with the help of AI. \n This is a rare opportunity: a category that hasn’t meaningfully changed in over a decade, and a profitable company with the data and the acquisition engine to win it on its own terms. \n Come build it with us. \n What You’ll Do \n • Own a product area, from discovery through launch and iteration. \n• Define the full user experience - user journeys, flows, edge cases and every state, from the first touch to everyday use. \n• Explore fast with working prototypes, not just static screens - in Claude, Cursor, or whatever gets an idea into something people can feel. \n• Take your designs all the way to production - build flows in the real product with AI coding tools, side by side with engineering. \n• Design AI-native experiences - shape LLM responses, prompts and agent flows. \n• Run experiments with product and data - design variants, launch A/B tests, and use the results to decide what comes next. \n• Grow and maintain the design system - components, tokens, and the AI skills that keep every surface on-brand.\nRequirements\n• 3+ years designing B2C digital products at scale. \n• You work with AI every day - you use tools like Claude Code or Cursor to explore ideas, build working prototypes and automate the repetitive parts of your work. You know what LLMs can and can't do today. \n• Working with data as part of the design process - checking how a feature performs after launch, reading an A/B test result, and letting the numbers shape the next iteration. \n• A track record of designing complete experiences, from research through every state - whole flows, not single screens. \n• Strong visual and interaction craft - layout, typography, motion and the small details that make a product feel fast and alive. \n• Strong systems thinking - you see the product as one connected experience and design each feature to fit the whole. \n Nice to Have \n • Experience designing AI products - chat interfaces, agents, generative features. \n• Experience designing desktop software - native Windows and macOS patterns, system-level interactions - and mobile. \n How to Apply \n Send your portfolio and a link to something you built - a live prototype or a shipped feature.",
-      "company": "Arpeely",
-      "source": "comeet:arpeely/57.001",
-      "level": "Mid",
-      "minYears": 3,
-      "firstSeen": "2026-12-17T11:43:48.647Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -312,7 +328,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -328,9 +344,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-11T12:46:02.080Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-27T11:50:58.951Z"
+      "linkCheckedAt": "2026-12-28T14:25:37.449Z"
     },
     {
       "key": "ashby:honeybook:566b1b4f-e48e-4eb9-8ae9-d46b8aee2541",
@@ -345,7 +361,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-12-18T11:24:26.909Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -361,7 +377,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -377,9 +393,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-21T13:04:55.808Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-27T11:50:58.951Z"
+      "linkCheckedAt": "2026-12-28T14:25:37.449Z"
     },
     {
       "key": "smartrecruiters:Wix2:744000167110618",
@@ -394,7 +410,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-16T01:16:47.250Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -428,7 +444,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -444,7 +460,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -460,9 +476,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-27T11:50:58.951Z"
+      "linkCheckedAt": "2026-12-28T14:25:37.449Z"
     },
     {
       "key": "smartrecruiters:Wix2:744000164755712",
@@ -477,7 +493,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -493,7 +509,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-12-01T23:56:57.020Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -509,9 +525,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open",
-      "linkCheckedAt": "2026-12-27T11:50:58.951Z"
+      "linkCheckedAt": "2026-12-28T14:25:37.449Z"
     },
     {
       "key": "comeet:guardio/57.000:18.571",
@@ -526,7 +542,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -542,7 +558,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -558,7 +574,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -574,7 +590,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -590,7 +606,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -606,7 +622,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -622,7 +638,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -638,7 +654,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
@@ -654,7 +670,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2026-12-27T11:50:58.951Z",
+      "lastSeen": "2026-12-28T14:25:37.449Z",
       "status": "open"
     },
     {
