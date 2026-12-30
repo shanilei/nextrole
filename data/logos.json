@@ -57,7 +57,7 @@
   },
   "axonius": {
     "name": "Axonius",
-    "checkedAt": "2026-12-29T13:36:54.029Z",
+    "checkedAt": "2026-12-30T12:53:56.000Z",
     "error": "HTTP 429"
   },
   "attil": {
@@ -463,7 +463,7 @@
   },
   "lemonade": {
     "name": "Lemonade",
-    "checkedAt": "2026-12-29T13:36:54.029Z",
+    "checkedAt": "2026-12-30T12:53:56.000Z",
     "error": "HTTP 404"
   },
   "lightricks": {
@@ -643,7 +643,7 @@
   },
   "rubrik": {
     "name": "Rubrik",
-    "checkedAt": "2026-12-29T13:36:54.029Z",
+    "checkedAt": "2026-12-30T12:53:56.000Z",
     "error": "HTTP 403"
   },
   "scaleops": {
@@ -928,7 +928,7 @@
   },
   "riskified": {
     "name": "Riskified",
-    "checkedAt": "2026-12-29T13:36:54.029Z",
+    "checkedAt": "2026-12-30T12:53:56.000Z",
     "error": "HTTP 403"
   },
   "payoneer": {
