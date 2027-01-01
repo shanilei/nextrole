@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-31T13:11:43.523Z",
+  "runAt": "2027-01-01T13:43:35.600Z",
   "companies": [
     {
       "company": "365Scores",
@@ -169,7 +169,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "catonetworks",
-      "total": 100,
+      "total": 98,
       "matches": 1
     },
     {
@@ -201,7 +201,7 @@
       "status": "ok",
       "ats": "smartrecruiters",
       "id": "CheckPointSoftwareTechnologies2",
-      "total": 238,
+      "total": 237,
       "matches": 0
     },
     {
@@ -249,7 +249,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "cognyte/F2.009",
-      "total": 28,
+      "total": 27,
       "matches": 0
     },
     {
@@ -281,7 +281,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "coralogix/06.004",
-      "total": 54,
+      "total": 55,
       "matches": 0
     },
     {
@@ -302,7 +302,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "cyera/17.008",
-      "total": 246,
+      "total": 245,
       "matches": 0
     },
     {
@@ -358,7 +358,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "drivenets/72.006",
-      "total": 52,
+      "total": 51,
       "matches": 0
     },
     {
@@ -403,7 +403,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "exodigo/89.005",
-      "total": 13,
+      "total": 12,
       "matches": 0
     },
     {
@@ -411,7 +411,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "factify/A9.00F",
-      "total": 1,
+      "total": 2,
       "matches": 0
     },
     {
@@ -480,7 +480,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "global-e/62.002",
-      "total": 36,
+      "total": 35,
       "matches": 0
     },
     {
@@ -619,7 +619,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "jifiti/47.005",
-      "total": 2,
+      "total": 1,
       "matches": 0
     },
     {
@@ -627,7 +627,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "kaltura/E2.00D",
-      "total": 29,
+      "total": 30,
       "matches": 0
     },
     {
@@ -635,7 +635,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "kelatechnologies/2A.007",
-      "total": 64,
+      "total": 65,
       "matches": 0
     },
     {
@@ -751,7 +751,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "mongodb",
-      "total": 430,
+      "total": 426,
       "matches": 0
     },
     {
@@ -788,7 +788,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "tripactions",
-      "total": 230,
+      "total": 227,
       "matches": 0
     },
     {
@@ -796,7 +796,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "navina/E6.00C",
-      "total": 14,
+      "total": 15,
       "matches": 0
     },
     {
@@ -914,7 +914,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "pango/59.002",
-      "total": 7,
+      "total": 6,
       "matches": 0
     },
     {
@@ -946,7 +946,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "pentera/C5.00D",
-      "total": 37,
+      "total": 38,
       "matches": 0
     },
     {
@@ -962,7 +962,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "personetics/83.00a",
-      "total": 6,
+      "total": 5,
       "matches": 0
     },
     {
@@ -1089,7 +1089,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "rubrik",
-      "total": 235,
+      "total": 239,
       "matches": 0
     },
     {
@@ -1129,7 +1129,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "sedric/0A.00F",
-      "total": 4,
+      "total": 3,
       "matches": 0
     },
     {
@@ -1209,7 +1209,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "snyk",
-      "total": 31,
+      "total": 32,
       "matches": 0
     },
     {
@@ -1334,7 +1334,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "upstream/E4.003",
-      "total": 4,
+      "total": 5,
       "matches": 0
     },
     {
@@ -1342,7 +1342,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "upwind/49.004",
-      "total": 97,
+      "total": 98,
       "matches": 0
     },
     {
@@ -1350,7 +1350,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "uveye/92.00F",
-      "total": 26,
+      "total": 27,
       "matches": 0
     },
     {
@@ -1358,7 +1358,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "vastdata/43.001",
-      "total": 271,
+      "total": 268,
       "matches": 1
     },
     {
@@ -1446,7 +1446,7 @@
       "status": "ok",
       "ats": "ashby",
       "id": "wonderful",
-      "total": 121,
+      "total": 122,
       "matches": 1
     },
     {
@@ -1473,7 +1473,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "xsightlabs/46.00C",
-      "total": 32,
+      "total": 33,
       "matches": 0
     },
     {
@@ -1482,7 +1482,9 @@
       "tried": [
         "yad2"
       ],
-      "errors": []
+      "errors": [
+        "workable:yad2 HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/yad2?details=true"
+      ]
     },
     {
       "company": "Yotpo",
@@ -1513,7 +1515,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "zipher/4B.00C",
-      "total": 9,
+      "total": 8,
       "matches": 0
     },
     {
@@ -1545,7 +1547,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "gitlab",
-      "total": 243,
+      "total": 242,
       "matches": 2
     }
   ],
@@ -1562,9 +1564,9 @@
     {
       "feed": "google",
       "status": "ok",
-      "total": 11,
-      "matches": 7,
-      "added": 5,
+      "total": 19,
+      "matches": 8,
+      "added": 6,
       "duplicates": 2,
       "notOnCompanyBoard": 0
     }
@@ -1576,8 +1578,8 @@
       "results": 10,
       "links": [
         "https://il.linkedin.com/jobs/view/senior-graphic-designer-at-360up-4504794679",
-        "https://il.linkedin.com/jobs/view/exhibition-designer-at-jeger-4504725553",
-        "https://il.linkedin.com/jobs/instant-teams-jobs"
+        "https://il.linkedin.com/jobs/view/graphic-designer-at-castro-hoodies-group-4507584100",
+        "https://il.linkedin.com/jobs/view/principal-creative-designer-at-papaya-4507562927"
       ]
     },
     {
@@ -1592,14 +1594,14 @@
       "q": "site:linkedin.com/jobs \"UX designer\" Israel",
       "results": 3,
       "links": [
-        "https://www.linkedin.com/jobs/hiwa-design-jobs-worldwide?f_C=10562061&trk=top-card_top-card-primary-button-top-card-primary-cta",
-        "https://www.linkedin.com/jobs/vrcafe-let%E2%80%99s-play%21-jobs-worldwide?f_C=19064163",
-        "https://cl.linkedin.com/jobs/view/practicante-de-dise%C3%B1o-gr%C3%A1fico-y-digital-figma-ui-at-ssi-outsourcing-4505085960"
+        "https://il.linkedin.com/jobs/view/%D7%9E%D7%A2%D7%A6%D7%91-%D7%AA-ui-ux-ui-ux-designer-at-midrag-service-rating-ltd-4505746163",
+        "https://cl.linkedin.com/jobs/view/practicante-de-dise%C3%B1o-gr%C3%A1fico-y-digital-figma-ui-at-ssi-outsourcing-4505085960",
+        "https://www.linkedin.com/jobs/skype%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85%E5%AE%89%E5%8D%93%F0%9F%92%A5%E2%96%9B%E5%AD%A6%E8%B0%B7%E6%AD%8C%E6%8A%80%E6%9C%AF%E2%96%9C%E2%9E%9F%E6%89%BE%E2%9E%9F%EF%BC%88029pf%EF%BD%A1com%EF%BC%89%F0%9F%92%A5%E4%B8%8B%E8%BD%BD%E7%BE%8E%E6%81%B0tv%E7%89%88%E5%88%B0%E7%94%B5%E8%84%91%E5%AE%98%E7%BD%91%E6%80%8E%E4%B9%88%E4%B8%8B%E8%BD%BD%E5%90%91%E6%97%A5%E8%91%B5%E6%A1%8C%E9%9D%A2%E7%89%88-jobs"
       ]
     },
     {
       "q": "site:linkedin.com/posts (מגייסים OR מחפשים OR דרוש OR דרושה) (UX OR \"מעצב מוצר\" OR \"מעצבת מוצר\" OR \"product designer\")",
-      "results": 8,
+      "results": 9,
       "links": [
         "https://www.linkedin.com/posts/shlomit-tagner-88547aa6_hiring-uxui-productdesigner-activity-7543294723839488000-4g4p",
         "https://www.linkedin.com/posts/adva-rave_%D7%90%D7%A0%D7%97%D7%A0%D7%95-%D7%9E%D7%92%D7%99%D7%99%D7%A1%D7%99%D7%9D-%D7%91dream-%D7%A6%D7%95%D7%95%D7%AA%D7%99-%D7%94product-activity-7542971479487823872-2O6p",
@@ -1608,20 +1610,20 @@
     },
     {
       "q": "site:linkedin.com/jobs \"UI/UX designer\" OR \"UX/UI designer\" Israel",
-      "results": 4,
+      "results": 3,
       "links": [
-        "https://www.linkedin.com/jobs/vrcafe-let%E2%80%99s-play%21-jobs-worldwide?f_C=19064163",
-        "https://www.linkedin.com/jobs/hiwa-design-jobs-worldwide?f_C=10562061&trk=top-card_top-card-primary-button-top-card-primary-cta",
-        "https://www.linkedin.com/jobs/catsa%C3%AF-design-jobs-worldwide?f_C=1398319&trk=top-card_top-card-primary-button-top-card-primary-cta"
+        "https://il.linkedin.com/jobs/view/%D7%9E%D7%A2%D7%A6%D7%91-%D7%AA-ui-ux-ui-ux-designer-at-midrag-service-rating-ltd-4505746163",
+        "https://il.linkedin.com/jobs/part-time-jobs-netanya",
+        "https://cl.linkedin.com/jobs/view/practicante-de-dise%C3%B1o-gr%C3%A1fico-y-digital-figma-ui-at-ssi-outsourcing-4505085960"
       ]
     },
     {
       "q": "site:linkedin.com/jobs \"product designer\" \"Tel Aviv\"",
       "results": 10,
       "links": [
+        "https://il.linkedin.com/jobs/view/principal-creative-designer-at-papaya-4507562927",
         "https://il.linkedin.com/jobs/view/senior-graphic-designer-at-360up-4504794679",
-        "https://il.linkedin.com/jobs/view/exhibition-designer-at-jeger-4504725553",
-        "https://il.linkedin.com/jobs/instant-teams-jobs"
+        "https://il.linkedin.com/jobs/view/graphic-designer-at-castro-hoodies-group-4507584100"
       ]
     }
   ],
@@ -1633,7 +1635,7 @@
     "unverified": 0
   },
   "probe": {
-    "tried": 0,
+    "tried": 1,
     "found": []
   },
   "linkCheck": {
@@ -1685,7 +1687,7 @@
     ],
     "feeds": [
       "secrettlv: ok +4 (dup 6)",
-      "google: ok +5 (dup 2)"
+      "google: ok +6 (dup 2)"
     ],
     "newBoards": [],
     "manual": {
@@ -1695,15 +1697,15 @@
       "unverified": 0
     },
     "probe": {
-      "tried": 0,
+      "tried": 1,
       "found": []
     },
     "linkCheck": {
       "checked": 4,
       "closed": []
     },
-    "openJobs": 44,
-    "newToday": 2
+    "openJobs": 45,
+    "newToday": 1
   },
   "logos": {
     "checked": 4,
