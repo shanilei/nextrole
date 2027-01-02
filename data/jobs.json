@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2027-01-01T13:43:35.600Z",
+  "updatedAt": "2027-01-02T12:19:17.767Z",
   "jobs": [
+    {
+      "key": "post:https://www.linkedin.com/posts/giselle-wright-atx88_shes-not-biased-were-hiring-and-i-can-activity-7543206112431579136-xKKv",
+      "kind": "post",
+      "title": "Product Designer",
+      "company": "",
+      "author": "Giselle Wright posted on the ...",
+      "location": "Israel",
+      "url": "https://www.linkedin.com/posts/giselle-wright-atx88_shes-not-biased-were-hiring-and-i-can-activity-7543206112431579136-xKKv",
+      "postedAt": null,
+      "description": "We're hiring and I can't rave enough about what it's like to work ... Product Designer (Israel) If one of these Polaroids looks a little too much ...",
+      "via": "פוסט ב-LinkedIn",
+      "source": "feed:google",
+      "level": "Mid",
+      "minYears": null,
+      "firstSeen": "2027-01-02T12:19:17.767Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
+      "status": "open"
+    },
+    {
+      "key": "comeet:team8/61.003:18.777",
+      "title": "Team8 Stealth Cyber Startup – Founding Product Designer",
+      "location": "Tel Aviv, Israel, Tel Aviv-Yafo, IL",
+      "url": "https://www.comeet.com/jobs/team8/61.003/team8-stealth-cyber-startup--founding-product-designer/18.777",
+      "postedAt": "2027-01-02T10:15:45.000Z",
+      "remote": false,
+      "description": "Description\nWe are a fast-growing stealth cyber startup, backed by Team8, on a mission to solve one of the most critical challenges in the modern cyber landscape. We are looking for a talented Founding Product Designer to join our core team as our first design hire and shape the product experience from the ground up. \n Role description \n We are looking for a strong product designer to join our core team, become a true partner in building the product end-to-end, and own how it looks, feels and works. You will work shoulder to shoulder with the founders, researchers and engineers, turning complex security and agentic AI capabilities into a product that is clear and intuitive to use. \n This is a boots-on-the-ground, hands-on role in a small team, with a lot of responsibility, autonomy, and influence over the product and business direction. \n What you will do \n • Own the end-to-end product design: research, flows, wireframes, high-fidelity UI and interactive prototypes. \n• Translate complex, data-heavy security concepts into simple, intuitive experiences for security practitioners. \n• Work closely with the founders and engineers to define product direction, prioritize and ship fast in tight iteration loops. \n• Build the product's design system and visual language from zero. \n• Work with design partners and early users, test ideas early and iterate based on what you learn. \n• Ship code to production.\nRequirements\n• Background in cybersecurity, with experience designing security B2B products. \n• 3+ years of hands-on experience as a Product Designer (UX/UI), ideally on B2B or technical products. \n• Recent experience as an individual contributor. \n• Comfortable being the sole designer, with ambiguity and zero-to-one work; founding DNA and a strong sense of ownership. \n• High proficiency in English, written and spoken. \n• Advantage: experience shipping code for low-complexity features to production. \n• Advantage: experience at early-stage startups, as the sole or first designer in a company, or designing AI or agent-based products. \n• Based in Tel Aviv, in-person. This is a founding team role.",
+      "company": "Team8",
+      "source": "comeet:team8/61.003",
+      "level": "Mid",
+      "minYears": 3,
+      "firstSeen": "2026-12-28T14:25:37.449Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
+      "status": "open"
+    },
     {
       "key": "linkedin:https://il.linkedin.com/jobs/view/%D7%9E%D7%A2%D7%A6%D7%91-%D7%AA-ui-ux-ui-ux-designer-at-midrag-service-rating-ltd-4505746163",
       "title": "מעצב/ת UI/UX (UI/UX Designer)",
@@ -14,23 +48,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2027-01-01T13:43:35.600Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
-      "status": "open"
-    },
-    {
-      "key": "comeet:team8/61.003:18.777",
-      "title": "Team8 Stealth Cyber Startup – Founding Product Designer",
-      "location": "Tel Aviv, Israel, Tel Aviv-Yafo, IL",
-      "url": "https://www.comeet.com/jobs/team8/61.003/team8-stealth-cyber-startup--founding-product-designer/18.777",
-      "postedAt": "2027-01-01T09:31:46.000Z",
-      "remote": false,
-      "description": "Description\nWe are a fast-growing stealth cyber startup, backed by Team8, on a mission to solve one of the most critical challenges in the modern cyber landscape. We are looking for a talented Founding Product Designer to join our core team as our first design hire and shape the product experience from the ground up. \n Role description \n We are looking for a strong product designer to join our core team, become a true partner in building the product end-to-end, and own how it looks, feels and works. You will work shoulder to shoulder with the founders, researchers and engineers, turning complex security and agentic AI capabilities into a product that is clear and intuitive to use. \n This is a boots-on-the-ground, hands-on role in a small team, with a lot of responsibility, autonomy, and influence over the product and business direction. \n What you will do \n • Own the end-to-end product design: research, flows, wireframes, high-fidelity UI and interactive prototypes. \n• Translate complex, data-heavy security concepts into simple, intuitive experiences for security practitioners. \n• Work closely with the founders and engineers to define product direction, prioritize and ship fast in tight iteration loops. \n• Build the product's design system and visual language from zero. \n• Work with design partners and early users, test ideas early and iterate based on what you learn. \n• Ship code to production.\nRequirements\n• Background in cybersecurity, with experience designing security B2B products. \n• 3+ years of hands-on experience as a Product Designer (UX/UI), ideally on B2B or technical products. \n• Recent experience as an individual contributor. \n• Comfortable being the sole designer, with ambiguity and zero-to-one work; founding DNA and a strong sense of ownership. \n• High proficiency in English, written and spoken. \n• Advantage: experience shipping code for low-complexity features to production. \n• Advantage: experience at early-stage startups, as the sole or first designer in a company, or designing AI or agent-based products. \n• Based in Tel Aviv, in-person. This is a founding team role.",
-      "company": "Team8",
-      "source": "comeet:team8/61.003",
-      "level": "Mid",
-      "minYears": 3,
-      "firstSeen": "2026-12-28T14:25:37.449Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -46,7 +64,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -62,7 +80,7 @@
       "level": "Mid",
       "minYears": 3,
       "firstSeen": "2026-12-22T12:45:31.627Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -78,7 +96,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-12-18T11:24:26.909Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -96,7 +114,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-31T13:11:43.523Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -114,7 +132,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-31T13:11:43.523Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -130,7 +148,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-10T13:31:38.454Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -140,13 +158,13 @@
       "location": "Israel",
       "url": "https://cl.linkedin.com/jobs/view/practicante-de-dise%C3%B1o-gr%C3%A1fico-y-digital-figma-ui-at-ssi-outsourcing-4505085960",
       "postedAt": null,
-      "description": "Israel Jordano Vial Araya. En SSI Outsourcing nos encontramos en búsqueda ... UX Designer Expert. Grupo Falabella. Gran Santiago, Región Metropolitana de ...",
+      "description": "Israel Jordano Vial Araya. En SSI Outsourcing nos encontramos en búsqueda de un/a ... Product Designer UI/UX. Empresa confidencial. Gran Santiago, Región ...",
       "via": "LinkedIn",
       "source": "feed:google",
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-30T12:53:56.000Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -180,7 +198,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-12-22T12:45:31.627Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -230,7 +248,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-29T13:36:54.029Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -246,7 +264,7 @@
       "level": "Mid",
       "minYears": 3,
       "firstSeen": "2026-12-17T11:43:48.647Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -262,7 +280,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -278,7 +296,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-27T11:50:58.951Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -382,7 +400,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-24T12:32:44.175Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -398,7 +416,7 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-24T12:32:44.175Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -432,7 +450,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -448,9 +466,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-11-11T12:46:02.080Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open",
-      "linkCheckedAt": "2027-01-01T13:43:35.600Z"
+      "linkCheckedAt": "2027-01-02T12:19:17.767Z"
     },
     {
       "key": "ashby:honeybook:566b1b4f-e48e-4eb9-8ae9-d46b8aee2541",
@@ -465,7 +483,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-12-18T11:24:26.909Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -481,7 +499,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -497,9 +515,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-21T13:04:55.808Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open",
-      "linkCheckedAt": "2027-01-01T13:43:35.600Z"
+      "linkCheckedAt": "2027-01-02T12:19:17.767Z"
     },
     {
       "key": "smartrecruiters:Wix2:744000167110618",
@@ -514,7 +532,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-16T01:16:47.250Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -530,7 +548,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-08T16:48:18.304Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -546,9 +564,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-09T19:01:34.095Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open",
-      "linkCheckedAt": "2027-01-01T13:43:35.600Z"
+      "linkCheckedAt": "2027-01-02T12:19:17.767Z"
     },
     {
       "key": "smartrecruiters:Wix2:744000164755712",
@@ -563,7 +581,7 @@
       "level": "Mid",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -579,7 +597,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-12-01T23:56:57.020Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -595,9 +613,9 @@
       "level": "Senior+",
       "minYears": null,
       "firstSeen": "2026-12-03T05:07:40.014Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open",
-      "linkCheckedAt": "2027-01-01T13:43:35.600Z"
+      "linkCheckedAt": "2027-01-02T12:19:17.767Z"
     },
     {
       "key": "comeet:guardio/57.000:18.571",
@@ -612,7 +630,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-19T14:28:43.201Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -628,7 +646,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-21T13:30:47.581Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -644,7 +662,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -660,7 +678,7 @@
       "level": "Senior+",
       "minYears": 7,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -676,7 +694,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -692,7 +710,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-04T13:02:17.859Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -708,7 +726,7 @@
       "level": "Senior+",
       "minYears": 5,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -724,7 +742,7 @@
       "level": "Senior+",
       "minYears": 6,
       "firstSeen": "2026-11-03T13:53:11.288Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {
@@ -740,7 +758,7 @@
       "level": "Mid",
       "minYears": 4,
       "firstSeen": "2026-11-03T12:42:26.263Z",
-      "lastSeen": "2027-01-01T13:43:35.600Z",
+      "lastSeen": "2027-01-02T12:19:17.767Z",
       "status": "open"
     },
     {

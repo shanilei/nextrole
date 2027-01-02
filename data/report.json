@@ -1,5 +1,5 @@
 {
-  "runAt": "2027-01-01T13:43:35.600Z",
+  "runAt": "2027-01-02T12:19:17.767Z",
   "companies": [
     {
       "company": "365Scores",
@@ -201,7 +201,7 @@
       "status": "ok",
       "ats": "smartrecruiters",
       "id": "CheckPointSoftwareTechnologies2",
-      "total": 237,
+      "total": 235,
       "matches": 0
     },
     {
@@ -358,7 +358,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "drivenets/72.006",
-      "total": 51,
+      "total": 50,
       "matches": 0
     },
     {
@@ -709,7 +709,7 @@
       "status": "ok",
       "ats": "comeet",
       "id": "medison/67.00A",
-      "total": 60,
+      "total": 66,
       "matches": 0
     },
     {
@@ -1097,7 +1097,7 @@
       "status": "ok",
       "ats": "workday",
       "id": "salesforce/wd12/External_Career_Site",
-      "total": 64,
+      "total": 63,
       "matches": 0
     },
     {
@@ -1294,7 +1294,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "torq",
-      "total": 43,
+      "total": 42,
       "matches": 0
     },
     {
@@ -1482,9 +1482,7 @@
       "tried": [
         "yad2"
       ],
-      "errors": [
-        "workable:yad2 HTTP 429 for https://apply.workable.com/api/v1/widget/accounts/yad2?details=true"
-      ]
+      "errors": []
     },
     {
       "company": "Yotpo",
@@ -1547,7 +1545,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "id": "gitlab",
-      "total": 242,
+      "total": 240,
       "matches": 2
     }
   ],
@@ -1564,10 +1562,10 @@
     {
       "feed": "google",
       "status": "ok",
-      "total": 19,
-      "matches": 8,
+      "total": 16,
+      "matches": 10,
       "added": 6,
-      "duplicates": 2,
+      "duplicates": 4,
       "notOnCompanyBoard": 0
     }
   ],
@@ -1578,16 +1576,17 @@
       "results": 10,
       "links": [
         "https://il.linkedin.com/jobs/view/senior-graphic-designer-at-360up-4504794679",
-        "https://il.linkedin.com/jobs/view/graphic-designer-at-castro-hoodies-group-4507584100",
-        "https://il.linkedin.com/jobs/view/principal-creative-designer-at-papaya-4507562927"
+        "https://il.linkedin.com/jobs/view/principal-creative-designer-at-papaya-4507562927",
+        "https://il.linkedin.com/jobs/part-time-jobs-netanya"
       ]
     },
     {
       "q": "site:linkedin.com/posts hiring \"product designer\" Israel",
-      "results": 2,
+      "results": 4,
       "links": [
         "https://www.linkedin.com/posts/huntly-jobs_huntly-%D7%9B%D7%9C-%D7%94%D7%9E%D7%A9%D7%A8%D7%95%D7%AA-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%A2%D7%9D-%D7%A6%D7%99%D7%95%D7%9F-%D7%94%D7%AA%D7%90%D7%9E%D7%94-activity-7542993291475095552-5PX_",
-        "https://www.linkedin.com/posts/israel-shenkar-7b011541_job-opportunities-at-arpeely-activity-7543220556377014272-LfKQ"
+        "https://www.linkedin.com/posts/israel-shenkar-7b011541_job-opportunities-at-arpeely-activity-7543220556377014272-LfKQ",
+        "https://www.linkedin.com/posts/giselle-wright-atx88_shes-not-biased-were-hiring-and-i-can-activity-7543206112431579136-xKKv"
       ]
     },
     {
@@ -1610,11 +1609,11 @@
     },
     {
       "q": "site:linkedin.com/jobs \"UI/UX designer\" OR \"UX/UI designer\" Israel",
-      "results": 3,
+      "results": 4,
       "links": [
         "https://il.linkedin.com/jobs/view/%D7%9E%D7%A2%D7%A6%D7%91-%D7%AA-ui-ux-ui-ux-designer-at-midrag-service-rating-ltd-4505746163",
         "https://il.linkedin.com/jobs/part-time-jobs-netanya",
-        "https://cl.linkedin.com/jobs/view/practicante-de-dise%C3%B1o-gr%C3%A1fico-y-digital-figma-ui-at-ssi-outsourcing-4505085960"
+        "https://www.linkedin.com/jobs/launchsquad-jobs-worldwide?f_C=32850"
       ]
     },
     {
@@ -1623,7 +1622,7 @@
       "links": [
         "https://il.linkedin.com/jobs/view/principal-creative-designer-at-papaya-4507562927",
         "https://il.linkedin.com/jobs/view/senior-graphic-designer-at-360up-4504794679",
-        "https://il.linkedin.com/jobs/view/graphic-designer-at-castro-hoodies-group-4507584100"
+        "https://il.linkedin.com/jobs/part-time-jobs-netanya"
       ]
     }
   ],
@@ -1635,7 +1634,7 @@
     "unverified": 0
   },
   "probe": {
-    "tried": 1,
+    "tried": 0,
     "found": []
   },
   "linkCheck": {
@@ -1687,7 +1686,7 @@
     ],
     "feeds": [
       "secrettlv: ok +4 (dup 6)",
-      "google: ok +6 (dup 2)"
+      "google: ok +6 (dup 4)"
     ],
     "newBoards": [],
     "manual": {
@@ -1697,14 +1696,14 @@
       "unverified": 0
     },
     "probe": {
-      "tried": 1,
+      "tried": 0,
       "found": []
     },
     "linkCheck": {
       "checked": 4,
       "closed": []
     },
-    "openJobs": 45,
+    "openJobs": 46,
     "newToday": 1
   },
   "logos": {
